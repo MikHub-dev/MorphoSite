@@ -10,3 +10,11 @@ Complément du livre *Les Mathématiques des Transformations* : 32 projets concr
 - `_source/` : générateur (`python3 build.py`, lancé depuis `_source/`) et contenu des projets (`projets/p1.py` à `p7.py`). Le générateur lit le PDF de `livre/` pour retrouver les numéros de page.
 
 Progression liée au code élève : `famzak-progres.js` (même fichier sur les sites FamZakSites) envoie les progrès des jeux au serveur de suivi de RoutineSite (routes `/progres/…`, Worker 1.6) sous le code de l'élève, saisi une fois (bouton 👤 en bas à droite). Sans code, tout reste sur l'appareil.
+
+## Les défis (projets personnels corrigés par Claude)
+
+Chaque page de projet se termine par un **défi** : le « Projet personnel » du chapitre correspondant de l'annexe C du livre. L'élève écrit son travail et colle jusqu'à 5 liens (tableur, captures, dessin…), puis clique sur « Rendre mon défi et demander la correction ». Claude lit le texte et les liens, commente, propose des pistes et note sur 20.
+
+- Énoncés : `defis.json` (32 entrées, `n` = numéro du chapitre). Page : `_source/build.py` (`render_defi`), script : `assets/defi.js`.
+- Circuit (le même que « Préparations aux autres matières » de MathSite) : page → Worker `routinesite-suivi` (routes `/defi/envoyer`, `/defi/etat`, code `RoutineSite/worker/src/defis.js`) → dépôt privé `RoutineSite-audio` (`defis-morphosite/reponses/…`) → Action « Corriger les défis MorphoSite » → `defis-morphosite/corrections/…` → affichage sur la page.
+- Il faut le code élève (bouton 👤). Le brouillon reste dans l'onglet (clé `morphodefi:brouillon:<n>`).

@@ -117,6 +117,21 @@
 <section class="play"><div class="qlab">À toi de jouer</div><h2>Une maladie moins rare</h2>
 <p class="answer" style="font-size:16px">Même test (99 % et 5 % de faux positifs), mais la maladie touche 10 % de la population. Quelle est la probabilité d'être malade si l'on est positif ?</p>
 <details><summary>Voir la réponse</summary><p>Sur 10 000 personnes : 1 000 malades → 990 positifs ; 9 000 sains → 450 faux positifs. P(M|+) = 990 / 1 440 ≈ 68,75 %. Le même test devient bien plus parlant.</p></details></section>
+<section class="defi" id="defi" data-n="16" data-titre="Apprendre du hasard">
+<div class="qlab">Défi · à rendre</div><h2>Ton défi : le projet personnel du chapitre 16</h2>
+<blockquote class="defi-enonce">Rechercher la prévalence et la fiabilité annoncée d&#x27;un test de dépistage réel (test rapide, test génétique) et calculer sa fiabilité effective par la formule de Bayes.</blockquote>
+<div class="defi-regle"><b>Comment rendre ton travail.</b> Décris-le dans la case ci-dessous : ce que tu as fait, ce que tu as trouvé, ce que tu en conclus. Si ton travail contient autre chose que du texte (un tableur, des captures d'écran, un dessin, une photo de ta feuille, un document), <b>mets-le en ligne et colle ici le lien (l'adresse web, qui commence par https://)</b>. Claude ne peut lire que le texte et les liens : sans lien, il ne verra pas tes compléments. Vérifie que chaque lien s'ouvre sans mot de passe (choisis « toute personne disposant du lien peut consulter »).</div>
+<div class="defi-form">
+<label>Ton travail <span class="defi-compte"></span></label>
+<textarea rows="8" maxlength="8000" placeholder="Écris ici ce que tu as fait, tes résultats et ce que tu en conclus…"></textarea>
+<label>Tes liens (jusqu'à 5)</label>
+<div class="defi-liens"></div>
+<button type="button" class="defi-ajout">+ ajouter un lien</button>
+<div class="defi-actions"><button type="button" class="defi-envoyer">Rendre mon défi et demander la correction</button><span class="defi-msg" role="status"></span></div>
+<p class="defi-bareme">Claude lit ton texte et tes liens, puis te donne des commentaires, des pistes pour l'améliorer et une note sur 20 : consigne réalisée (8), justesse mathématique (6), lien avec le chapitre (4), clarté et soin (2). Tu peux corriger ton travail et le rendre à nouveau. Il te faut ton code : bouton 👤 en bas à droite.</p>
+</div>
+<div class="defi-etat" aria-live="polite"></div>
+</section>
 <div class="next"><a href="17-route-braess.html"><small>Projet suivant · ch. 17</small>🚦 Ouvrir une nouvelle route en ville →</a><a href="15-risque-boursier.html"><small>Projet précédent · ch. 15</small>← 📈 Mesurer le risque d&#x27;une action en bourse</a><a href="32-ia-qui-complete.html"><small>Une IA qui calcule des probabilités</small>💬 Comprendre comment une IA complète une phrase →</a></div>
 </main></div></div>
 <footer class="footer"><div class="wrap"><span>MorphoSite · complément du livre <i>Les Mathématiques des Transformations</i></span><span>Un site de la famille <a href="https://famzak.github.io/" style="color:var(--muted);font-weight:600">FamZakSites</a></span></div></footer>
@@ -180,5 +195,6 @@ window.addEventListener('scroll',upd,{passive:true});upd();
 })();
 </script>
 <script src="../famzak-progres.js" data-site="morphosite"></script>
+<script src="../assets/defi.js"></script>
 </body>
 </html>

@@ -117,6 +117,21 @@
 <section class="play"><div class="qlab">À toi de jouer</div><h2>La pièce chauffe jusqu&#x27;à 30 °C</h2>
 <p class="answer" style="font-size:16px">Calcule la tension U, l'entier N, puis la température affichée en °C et en °F.</p>
 <details><summary>Voir la réponse</summary><p>U = 0,5 + 0,30 = 0,8 V ; N = arrondi(310 × 0,8) = 248 ; T̂ = 248 ÷ 3,1 − 50 = 30,0 °C ; en Fahrenheit, 1,8 × 30 + 32 = 86,0 °F. Ici, aucun arrondi ne fausse le résultat.</p></details></section>
+<section class="defi" id="defi" data-n="1" data-titre="Pourquoi transformer ?">
+<div class="qlab">Défi · à rendre</div><h2>Ton défi : le projet personnel du chapitre 1</h2>
+<blockquote class="defi-enonce">Pendant une journée, notez au moins dix transformations rencontrées (téléphone, transport, paiement, musique, météo). Pour chacune, indiquez l&#x27;entrée, la sortie, si elle est réversible et la structure qu&#x27;elle respecte. Classez-les en deux colonnes : celles qui perdent de l&#x27;information et celles qui n&#x27;en perdent pas.</blockquote>
+<div class="defi-regle"><b>Comment rendre ton travail.</b> Décris-le dans la case ci-dessous : ce que tu as fait, ce que tu as trouvé, ce que tu en conclus. Si ton travail contient autre chose que du texte (un tableur, des captures d'écran, un dessin, une photo de ta feuille, un document), <b>mets-le en ligne et colle ici le lien (l'adresse web, qui commence par https://)</b>. Claude ne peut lire que le texte et les liens : sans lien, il ne verra pas tes compléments. Vérifie que chaque lien s'ouvre sans mot de passe (choisis « toute personne disposant du lien peut consulter »).</div>
+<div class="defi-form">
+<label>Ton travail <span class="defi-compte"></span></label>
+<textarea rows="8" maxlength="8000" placeholder="Écris ici ce que tu as fait, tes résultats et ce que tu en conclus…"></textarea>
+<label>Tes liens (jusqu'à 5)</label>
+<div class="defi-liens"></div>
+<button type="button" class="defi-ajout">+ ajouter un lien</button>
+<div class="defi-actions"><button type="button" class="defi-envoyer">Rendre mon défi et demander la correction</button><span class="defi-msg" role="status"></span></div>
+<p class="defi-bareme">Claude lit ton texte et tes liens, puis te donne des commentaires, des pistes pour l'améliorer et une note sur 20 : consigne réalisée (8), justesse mathématique (6), lien avec le chapitre (4), clarté et soin (2). Tu peux corriger ton travail et le rendre à nouveau. Il te faut ton code : bouton 👤 en bas à droite.</p>
+</div>
+<div class="defi-etat" aria-live="polite"></div>
+</section>
 <div class="next"><a href="02-suggestions-amis.html"><small>Projet suivant · ch. 2</small>👥 Construire les suggestions d&#x27;amis →</a><a href="20-compresser-musique.html"><small>Le même problème, côté son</small>🎧 Compresser une chanson en MP3 →</a><a href="../index.html"><small>Tous les projets</small>Revenir aux 32 projets →</a></div>
 </main></div></div>
 <footer class="footer"><div class="wrap"><span>MorphoSite · complément du livre <i>Les Mathématiques des Transformations</i></span><span>Un site de la famille <a href="https://famzak.github.io/" style="color:var(--muted);font-weight:600">FamZakSites</a></span></div></footer>
@@ -180,5 +195,6 @@ window.addEventListener('scroll',upd,{passive:true});upd();
 })();
 </script>
 <script src="../famzak-progres.js" data-site="morphosite"></script>
+<script src="../assets/defi.js"></script>
 </body>
 </html>

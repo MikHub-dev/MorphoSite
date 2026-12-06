@@ -127,6 +127,21 @@
 <section class="play"><div class="qlab">À toi de jouer</div><h2>À toi de chiffrer</h2>
 <p class="answer" style="font-size:16px">Avec la clé publique (n = 33, e = 3), chiffre le message m = 2. Puis vérifie qu'en élevant le résultat à la puissance 7 modulo 33, on retrouve 2.</p>
 <details><summary>Voir la réponse</summary><p>c = 2³ = 8. Déchiffrer : 8² = 64 ≡ 31 ; 8⁴ ≡ 31² = 961 ≡ 4 ; 8⁷ = 8⁴ × 8² × 8 ≡ 4 × 31 × 8 = 992 ≡ 2 (mod 33). Le message est retrouvé.</p></details></section>
+<section class="defi" id="defi" data-n="19" data-titre="Le secret et la confiance">
+<div class="qlab">Défi · à rendre</div><h2>Ton défi : le projet personnel du chapitre 19</h2>
+<blockquote class="defi-enonce">Refaire, avec p = 5 et q = 11 (n = 55), tout le calcul du chapitre : trouver φ(n), choisir un e valide, calculer d, puis chiffrer et déchiffrer un petit message de votre choix.</blockquote>
+<div class="defi-regle"><b>Comment rendre ton travail.</b> Décris-le dans la case ci-dessous : ce que tu as fait, ce que tu as trouvé, ce que tu en conclus. Si ton travail contient autre chose que du texte (un tableur, des captures d'écran, un dessin, une photo de ta feuille, un document), <b>mets-le en ligne et colle ici le lien (l'adresse web, qui commence par https://)</b>. Claude ne peut lire que le texte et les liens : sans lien, il ne verra pas tes compléments. Vérifie que chaque lien s'ouvre sans mot de passe (choisis « toute personne disposant du lien peut consulter »).</div>
+<div class="defi-form">
+<label>Ton travail <span class="defi-compte"></span></label>
+<textarea rows="8" maxlength="8000" placeholder="Écris ici ce que tu as fait, tes résultats et ce que tu en conclus…"></textarea>
+<label>Tes liens (jusqu'à 5)</label>
+<div class="defi-liens"></div>
+<button type="button" class="defi-ajout">+ ajouter un lien</button>
+<div class="defi-actions"><button type="button" class="defi-envoyer">Rendre mon défi et demander la correction</button><span class="defi-msg" role="status"></span></div>
+<p class="defi-bareme">Claude lit ton texte et tes liens, puis te donne des commentaires, des pistes pour l'améliorer et une note sur 20 : consigne réalisée (8), justesse mathématique (6), lien avec le chapitre (4), clarté et soin (2). Tu peux corriger ton travail et le rendre à nouveau. Il te faut ton code : bouton 👤 en bas à droite.</p>
+</div>
+<div class="defi-etat" aria-live="polite"></div>
+</section>
 <div class="next"><a href="20-compresser-musique.html"><small>Projet suivant · ch. 20</small>🎧 Compresser une chanson en MP3 →</a><a href="18-qr-code.html"><small>Projet précédent · ch. 18</small>← 🔳 Créer un QR code (et compresser une chanson)</a><a href="27-chiffrement-post-quantique.html"><small>Après RSA : la cryptographie post-quantique</small>🛡️ Protéger ses messages contre l&#x27;ordinateur quantique →</a></div>
 </main></div></div>
 <footer class="footer"><div class="wrap"><span>MorphoSite · complément du livre <i>Les Mathématiques des Transformations</i></span><span>Un site de la famille <a href="https://famzak.github.io/" style="color:var(--muted);font-weight:600">FamZakSites</a></span></div></footer>
@@ -190,5 +205,6 @@ window.addEventListener('scroll',upd,{passive:true});upd();
 })();
 </script>
 <script src="../famzak-progres.js" data-site="morphosite"></script>
+<script src="../assets/defi.js"></script>
 </body>
 </html>

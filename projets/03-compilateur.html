@@ -117,6 +117,21 @@
 <section class="play"><div class="qlab">À toi de jouer</div><h2>Écris la contraposée</h2>
 <p class="answer" style="font-size:16px">Énoncé : « Si un programme compile, alors il n'a pas d'erreur de type. » Écris sa contraposée, puis sa réciproque. Laquelle est toujours vraie ?</p>
 <details><summary>Voir la réponse</summary><p>Contraposée : « Si un programme a une erreur de type, alors il ne compile pas. » Elle est équivalente à l'énoncé, donc vraie. Réciproque : « Si un programme n'a pas d'erreur de type, alors il compile. » Elle n'est pas garantie (il peut y avoir d'autres erreurs de syntaxe, par exemple).</p></details></section>
+<section class="defi" id="defi" data-n="3" data-titre="Preuves et programmes">
+<div class="qlab">Défi · à rendre</div><h2>Ton défi : le projet personnel du chapitre 3</h2>
+<blockquote class="defi-enonce">Choisir un petit programme (même de dix lignes) dans un langage typé (Python avec annotations, TypeScript, Rust). Provoquer volontairement une erreur de type et noter le message du compilateur ou de l&#x27;analyseur : à quelle proposition logique refusée correspond-il ?</blockquote>
+<div class="defi-regle"><b>Comment rendre ton travail.</b> Décris-le dans la case ci-dessous : ce que tu as fait, ce que tu as trouvé, ce que tu en conclus. Si ton travail contient autre chose que du texte (un tableur, des captures d'écran, un dessin, une photo de ta feuille, un document), <b>mets-le en ligne et colle ici le lien (l'adresse web, qui commence par https://)</b>. Claude ne peut lire que le texte et les liens : sans lien, il ne verra pas tes compléments. Vérifie que chaque lien s'ouvre sans mot de passe (choisis « toute personne disposant du lien peut consulter »).</div>
+<div class="defi-form">
+<label>Ton travail <span class="defi-compte"></span></label>
+<textarea rows="8" maxlength="8000" placeholder="Écris ici ce que tu as fait, tes résultats et ce que tu en conclus…"></textarea>
+<label>Tes liens (jusqu'à 5)</label>
+<div class="defi-liens"></div>
+<button type="button" class="defi-ajout">+ ajouter un lien</button>
+<div class="defi-actions"><button type="button" class="defi-envoyer">Rendre mon défi et demander la correction</button><span class="defi-msg" role="status"></span></div>
+<p class="defi-bareme">Claude lit ton texte et tes liens, puis te donne des commentaires, des pistes pour l'améliorer et une note sur 20 : consigne réalisée (8), justesse mathématique (6), lien avec le chapitre (4), clarté et soin (2). Tu peux corriger ton travail et le rendre à nouveau. Il te faut ton code : bouton 👤 en bas à droite.</p>
+</div>
+<div class="defi-etat" aria-live="polite"></div>
+</section>
 <div class="next"><a href="04-moteur-de-recherche.html"><small>Projet suivant · ch. 4</small>🔎 Construire un moteur de recherche →</a><a href="02-suggestions-amis.html"><small>Projet précédent · ch. 2</small>← 👥 Construire les suggestions d&#x27;amis</a><a href="28-prouver-sans-reveler.html"><small>Prouver, version cryptographie</small>🕵️ Prouver qu&#x27;on a 18 ans sans dire son âge →</a></div>
 </main></div></div>
 <footer class="footer"><div class="wrap"><span>MorphoSite · complément du livre <i>Les Mathématiques des Transformations</i></span><span>Un site de la famille <a href="https://famzak.github.io/" style="color:var(--muted);font-weight:600">FamZakSites</a></span></div></footer>
@@ -180,5 +195,6 @@ window.addEventListener('scroll',upd,{passive:true});upd();
 })();
 </script>
 <script src="../famzak-progres.js" data-site="morphosite"></script>
+<script src="../assets/defi.js"></script>
 </body>
 </html>

@@ -1,0 +1,162 @@
+[
+ {
+  "n": 1,
+  "chapitre": "Pourquoi transformer ?",
+  "enonce": "Pendant une journée, notez au moins dix transformations rencontrées (téléphone, transport, paiement, musique, météo). Pour chacune, indiquez l'entrée, la sortie, si elle est réversible et la structure qu'elle respecte. Classez-les en deux colonnes : celles qui perdent de l'information et celles qui n'en perdent pas."
+ },
+ {
+  "n": 2,
+  "chapitre": "Des relations aux réseaux",
+  "enonce": "Construire le graphe de dix personnes de votre choix (famille, amis, camarades de classe) et ses relations. Calculer A² à la main ou au tableur, et identifier la meilleure suggestion d'ami que ferait une application."
+ },
+ {
+  "n": 3,
+  "chapitre": "Preuves et programmes",
+  "enonce": "Choisir un petit programme (même de dix lignes) dans un langage typé (Python avec annotations, TypeScript, Rust). Provoquer volontairement une erreur de type et noter le message du compilateur ou de l'analyseur : à quelle proposition logique refusée correspond-il ?"
+ },
+ {
+  "n": 4,
+  "chapitre": "Ensembles, logique et circuits",
+  "enonce": "À l'aide d'un moteur de recherche, tester une requête avec ET (espace ou « + »), OU et l'exclusion (« - »), et vérifier que le nombre de résultats varie dans le sens attendu par les opérations ensemblistes."
+ },
+ {
+  "n": 5,
+  "chapitre": "Déplacer sans déformer",
+  "enonce": "Sur papier ou au tableur, simuler cinq pas d'un personnage combinant une translation et une légère rotation (par exemple 5° autour de l'axe vertical) en appliquant à chaque fois la même matrice homogène au point précédent."
+ },
+ {
+  "n": 6,
+  "chapitre": "Tourner, symétriser",
+  "enonce": "Rechercher, dans la documentation d'un contrôleur de vol open-source (par exemple Betaflight ou ArduPilot), comment l'orientation est représentée en mémoire, et vérifier qu'il s'agit bien de quaternions plutôt que d'angles."
+ },
+ {
+  "n": 7,
+  "chapitre": "Déformer sans déchirer",
+  "enonce": "Dessiner un nuage d'une quinzaine de points sur une feuille, représentant par exemple un réseau simplifié. Faire croître mentalement un rayon autour de chaque point et noter à quel moment apparaissent des boucles, et combien de temps elles persistent avant de se refermer."
+ },
+ {
+  "n": 8,
+  "chapitre": "Courber l'espace et le temps",
+  "enonce": "Rechercher la différence d'altitude entre un GPS de smartphone et un satellite GPS, et discuter si un effet relativiste comparable (bien que négligeable) s'applique aussi à un avion de ligne équipé d'une horloge atomique de précision."
+ },
+ {
+  "n": 9,
+  "chapitre": "Modéliser le temps",
+  "enonce": "Simuler, au tableur, dix jours du modèle SIR du chapitre, et repérer le jour où le nombre d'infectés I atteint son maximum."
+ },
+ {
+  "n": 10,
+  "chapitre": "Calculer sans résoudre",
+  "enonce": "Rechercher la résolution spatiale (en kilomètres) d'un modèle météo grand public que vous consultez, et son horizon de prévision (nombre de jours) : discuter le lien entre finesse du maillage et fiabilité de la prévision."
+ },
+ {
+  "n": 11,
+  "chapitre": "Trouver le meilleur chemin",
+  "enonce": "Formuler un petit problème d'optimisation de votre quotidien (répartir un budget, organiser un emploi du temps) sous forme de deux contraintes linéaires, et identifier laquelle des deux limite réellement votre situation."
+ },
+ {
+  "n": 12,
+  "chapitre": "Comment apprend une IA ?",
+  "enonce": "Refaire à la main, avec une calculatrice, deux itérations complètes (propagation avant, rétropropagation, mise à jour) du neurone du chapitre, et observer si l'erreur L diminue bien d'une itération à l'autre."
+ },
+ {
+  "n": 13,
+  "chapitre": "Piloter un système",
+  "enonce": "Observer, sur un thermostat réel ou un radiateur électrique, le temps mis pour atteindre une température cible depuis une pièce froide, et comparer qualitativement à une courbe exponentielle du type de celle du chapitre."
+ },
+ {
+  "n": 14,
+  "chapitre": "Mesurer le hasard",
+  "enonce": "Chercher la fréquence historique d'un risque climatique dans votre région (crue, canicule, tempête) et estimer, sur le modèle du chapitre, la probabilité qu'il survienne au moins une fois sur les dix prochaines années."
+ },
+ {
+  "n": 15,
+  "chapitre": "Le hasard qui évolue",
+  "enonce": "Simuler, au tableur, une marche aléatoire de 100 pas de ±1 %, en partant de 100 €, et observer la trajectoire obtenue. Répéter la simulation plusieurs fois et comparer les trajectoires."
+ },
+ {
+  "n": 16,
+  "chapitre": "Apprendre du hasard",
+  "enonce": "Rechercher la prévalence et la fiabilité annoncée d'un test de dépistage réel (test rapide, test génétique) et calculer sa fiabilité effective par la formule de Bayes."
+ },
+ {
+  "n": 17,
+  "chapitre": "Décider à plusieurs",
+  "enonce": "Rechercher un exemple réel de paradoxe de Braess observé dans une ville (fermeture de route ayant amélioré le trafic), et décrire le mécanisme en une phrase."
+ },
+ {
+  "n": 18,
+  "chapitre": "Coder l'information",
+  "enonce": "Calculer l'entropie des lettres d'un court texte français (en comptant la fréquence de chaque lettre), et la comparer aux 4,7 bits par lettre nécessaires à un codage à longueur fixe sur 26 lettres (log₂ 26 ≈ 4,7)."
+ },
+ {
+  "n": 19,
+  "chapitre": "Le secret et la confiance",
+  "enonce": "Refaire, avec p = 5 et q = 11 (n = 55), tout le calcul du chapitre : trouver φ(n), choisir un e valide, calculer d, puis chiffrer et déchiffrer un petit message de votre choix."
+ },
+ {
+  "n": 20,
+  "chapitre": "Décomposer un signal",
+  "enonce": "Comparer, à l'oreille, un même morceau encodé à différents débits MP3 (128, 192, 320 kbps) et noter à partir de quel débit la différence devient imperceptible pour vous."
+ },
+ {
+  "n": 21,
+  "chapitre": "Mouvement et conservation",
+  "enonce": "Rechercher l'altitude et la vitesse orbitale d'un satellite réel (GPS, météo, Station spatiale internationale) et vérifier, avec la formule du chapitre, que la vitesse annoncée correspond bien à une orbite circulaire à cette altitude."
+ },
+ {
+  "n": 22,
+  "chapitre": "Chaleur, ondes et champs",
+  "enonce": "Rechercher la diffusivité thermique de deux matériaux isolants courants (laine de verre, béton) et comparer, à épaisseur égale, leur temps caractéristique de réponse thermique."
+ },
+ {
+  "n": 23,
+  "chapitre": "Remonter de l'effet à la cause",
+  "enonce": "Construire, sur une grille de 3×3 cases avec des valeurs numériques de votre choix, l'ensemble des sommes de lignes et de colonnes, puis essayer de retrouver la grille de départ à partir de ces seules sommes : constater qu'elles ne suffisent généralement pas, et qu'il faut au moins une diagonale supplémentaire."
+ },
+ {
+  "n": 24,
+  "chapitre": "Du bit au qubit",
+  "enonce": "Rechercher un simulateur de circuit quantique gratuit en ligne (plusieurs grandes entreprises technologiques en proposent), y préparer l'état (1/√2)|0⟩+(1/√2)|1⟩, et vérifier expérimentalement que la mesure donne bien 0 ou 1 avec des fréquences proches de 50 % chacune sur de nombreuses répétitions."
+ },
+ {
+  "n": 25,
+  "chapitre": "Portes et circuits quantiques",
+  "enonce": "Sur un simulateur de circuit quantique en ligne, reproduire le circuit du chapitre (Hadamard puis CNOT), et vérifier que les mesures répétées donnent toujours 00 ou 11, jamais 01 ni 10."
+ },
+ {
+  "n": 26,
+  "chapitre": "Du qubit à l'ordinateur",
+  "enonce": "Rechercher le nombre de qubits physiques annoncé par les plus grands ordinateurs quantiques actuels, et comparer cette valeur aux estimations de ressources nécessaires pour Shor citées dans le chapitre."
+ },
+ {
+  "n": 27,
+  "chapitre": "Après RSA : la cryptographie post-",
+  "enonce": "Rechercher, sur le site officiel du NIST, les trois normes finalisées en août 2024 (ML-KEM, ML-DSA, SLH-DSA) et noter, pour chacune, si elle sert au chiffrement ou à la signature numérique."
+ },
+ {
+  "n": 28,
+  "chapitre": "Prouver sans révéler",
+  "enonce": "Rechercher un exemple concret d'authentification « preuve de connaissance d'un mot de passe » sans transmission du mot de passe lui-même, et comparer son principe à celui présenté dans ce chapitre."
+ },
+ {
+  "n": 29,
+  "chapitre": "Les mathématiques de la finance",
+  "enonce": "Rechercher le prix coté d'une option réelle sur un marché financier, et comparer son prix à une estimation obtenue avec la formule du chapitre, en utilisant les paramètres publiés (volatilité implicite, taux sans risque)."
+ },
+ {
+  "n": 30,
+  "chapitre": "Le cerveau qui calcule",
+  "enonce": "Rechercher un article de vulgarisation récent sur une interface cerveau-machine, en identifiant la vitesse de communication annoncée et le nombre de patients ayant participé à l'essai clinique décrit."
+ },
+ {
+  "n": 31,
+  "chapitre": "Voyager entre les mondes",
+  "enonce": "Rechercher la durée réelle de croisière d'une mission martienne existante et la comparer aux 259 jours du transfert de Hohmann théorique calculé dans ce chapitre."
+ },
+ {
+  "n": 32,
+  "chapitre": "Les frontières de l'intelligence artificielle",
+  "enonce": "Choisir une phrase courte, imaginer des scores de similarité plausibles entre un mot central et les autres mots, puis calculer à la main les poids d'attention obtenus par softmax, sur le modèle exact du chapitre."
+ }
+]
