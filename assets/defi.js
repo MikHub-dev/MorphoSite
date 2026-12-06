@@ -29,6 +29,7 @@
 
   /* ---------- Formulaire ---------- */
   function champLien(valeur) {
+    if (liensBox.querySelectorAll("input").length >= MAX_LIENS) return liensBox.lastElementChild;
     var i = el("input"); i.type = "url"; i.placeholder = "https://… (tableur, captures, dessin, document en ligne)"; i.autocomplete = "off"; i.maxLength = 500; i.value = valeur || "";
     i.addEventListener("input", sauver); liensBox.appendChild(i); return i;
   }
@@ -126,5 +127,5 @@
       .catch(function () { minuterie = setTimeout(rafraichir, 20000); });
   }
   rafraichir();
-  window.addEventListener("focus", function () { if (session() && !minuterie) rafraichir(); });
+  window.addEventListener("focus", function () { if (session()) rafraichir(); });
 })();
