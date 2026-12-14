@@ -214,11 +214,13 @@ async function chercherParcours(){const brut=q.value.trim(),mots=norm(brut).spli
 if(!mots.length){hits.hidden=true;hits.innerHTML='';return}
 const l=await charger();if(q.value.trim()!==brut)return;
 const res=l.map(e=>{let s=0;for(const m of mots){const t=e.nt.includes(m),x=e.nx.includes(m);if(!t&&!x)return null;s+=t?10:1}return{e,s}}).filter(Boolean).sort((a,b)=>b.s-a.s);
-if(!res.length){hits.hidden=true;hits.innerHTML='';return}
 const vus=res.slice(0,12);
-hits.innerHTML='<div class="hits-tete">Dans les parcours · '+res.length+(res.length>1?' passages':' passage')+(res.length>vus.length?' (les '+vus.length+' premiers)':'')+'</div>'+
-vus.map(({e})=>'<a class="hit" href="'+escH(e.u)+'"><span class="hit-t">'+escH(e.t)+'</span><span class="hit-p">'+escH(e.p)+(e.l?' · '+escH(e.l):'')+'</span><span class="hit-x">'+extrait(e,mots)+'</span></a>').join('');
-hits.hidden=false}
+hits.innerHTML=res.length?'<div class="hits-tete">Dans les parcours · '+res.length+(res.length>1?' passages':' passage')+(res.length>vus.length?' (les '+vus.length+' premiers)':'')+'</div>'+
+vus.map(({e})=>'<a class="hit" href="'+escH(e.u)+'"><span class="hit-t">'+escH(e.t)+'</span><span class="hit-p">'+escH(e.p)+(e.l?' · '+escH(e.l):'')+'</span><span class="hit-x">'+extrait(e,mots)+'</span></a>').join('')
+:'<div class="hits-tete">Dans les parcours · aucun passage</div>';
+hits.hidden=false;
+/* Recherche commune FamZakSites : les autres sites, à la suite (famzak-recherche.js, servi par RoutineSite). */
+if(window.FamZakRecherche)window.FamZakRecherche.completer(hits,brut)}
 q.addEventListener('input',chercherParcours);
 q.addEventListener('focus',charger,{once:true});
 btns.forEach(b=>b.addEventListener('click',()=>{part=b.dataset.f;btns.forEach(x=>x.setAttribute('aria-pressed',x===b));apply()}));
@@ -242,6 +244,7 @@ return '<a href="'+c.getAttribute('href')+'" title="'+escH(c.querySelector('h4')
 box.hidden=false})();
 </script>
 <script src="assets/tasse-donut-3d.js" defer></script>
+<script src="https://mikhub-dev.github.io/RoutineSite/famzak-recherche.js?v=1" defer></script>
 <script src="famzak-progres.js" data-site="morphosite"></script>
 </body>
 </html>
