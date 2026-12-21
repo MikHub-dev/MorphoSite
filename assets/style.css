@@ -283,3 +283,9 @@ td:first-child{color:var(--acc)}
   .prog-table tbody th,.prog-table td{display:block;border:0;width:auto;padding:4px 6px}
   .prog-table td::before{content:attr(data-niveau) " · ";color:var(--faint);font-size:12.5px}
 }
+.programme .etiquettes{font-size:13.5px;color:var(--faint);margin:12px 0 6px}
+.programme .exo-titre{font-size:18px;margin:22px 0 4px;padding-top:16px;border-top:1px dashed var(--line)}
+.exo-sup{background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-top:12px}
+.exo-sup .exo-tete{font-size:14px;color:var(--violet2);letter-spacing:.02em}
+.exo-sup p{color:#cfd4ee;margin:6px 0}
+.exo-sup sup,.exo-sup sub{font-size:.72em;line-height:0}

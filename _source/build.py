@@ -465,11 +465,24 @@ def render_programme(ch):
         blocs.append(f'''<details class="niveau"{" open" if k == 0 else ""}><summary>{titre} <small>{esc(sous)}</small></summary>
 <div class="prog-table"><table><thead><tr><th>Thème</th>{tete}</tr></thead><tbody>{lignes}</tbody></table></div></details>''')
     intro = f"<p>{esc(pr['intro'])}</p>" if pr.get("intro") else ""
+    exos = []
+    for e in pr.get("exercices", []):
+        exos.append(f'''<div class="exo-sup"><div class="exo-tete"><b>Exercice {esc(e["id"])}</b> · niveau {esc(e["niveau"].lower())}</div>
+<p>{e["enonce"]}</p>
+<details><summary>Voir le corrigé</summary><p>{e["corrige"]}</p></details>
+<span class="book">📖 Dans le livre : annexe C, exercice {esc(e["id"])}, p. {e["page"]} (corrigé p. {e["page_corrige"]})</span></div>''')
+    if exos:
+        exos_html = ('<h3 class="exo-titre">Pour aller plus loin : ' + ("l'exercice" if len(exos) == 1 else "les exercices")
+                     + " de licence et de master du livre</h3>" + "".join(exos))
+    else:
+        exos_html = ""
     return f'''<section class="programme" id="programme"><div class="qlab">Au programme</div>
 <h2>Où retrouver ces maths en cours</h2>
 <p class="answer" style="font-size:16px">Les notions de ce projet ne sont pas réservées aux ingénieurs : on les rencontre déjà en classe. Le livre les range thème par thème, du lycée au master. La ligne <b>Morphisme</b> dit, à chaque niveau, quelle structure la transformation respecte.</p>
 {intro}{"".join(blocs)}
+<p class="etiquettes">Les étiquettes sont celles du livre : <b>[T]</b> théorème précis, <b>[C]</b> correspondance établie (avec ses conditions), <b>[A]</b> analogie pour l'intuition, <b>[P]</b> état des lieux daté, « situation en 2026 », à lire avec prudence.</p>
 <span class="book">📖 Dans le livre : <b>ch. {ch}</b>, Station 2 — {esc(pr["titre"])}, p. {pr["page"]}</span>
+{exos_html}
 </section>'''
 
 

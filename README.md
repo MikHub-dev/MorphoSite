@@ -8,7 +8,7 @@ Complément du livre *Les Mathématiques des Transformations* : 32 projets concr
 - `assets/style.css` : feuille de style commune
 - `livre/` : le livre en PDF, version 11.6 (lien « Le livre (PDF) » du menu ; son nom est la constante `LIVRE` de `_source/build.py`)
 - `_source/` : générateur (`python3 build.py`, lancé depuis `_source/`) et contenu des projets (`projets/p1.py` à `p7.py`). Le générateur lit le PDF de `livre/` pour retrouver les numéros de page.
-- Section « Au programme » de chaque projet : les tableaux « Station 2 — Ouverture » du livre (où l'on retrouve ces maths au lycée, en licence et en master, avec la ligne Morphisme). Ils sont tirés du PDF par `_source/extraire_programme.py` (pdfplumber) dans `_source/programme.json`.
+- Section « Au programme » de chaque projet : les tableaux « Station 2 — Ouverture » du livre (où l'on retrouve ces maths au lycée, en licence et en master, avec la ligne Morphisme). La même section reprend les « Exercices de niveau Licence et Master » de l'annexe C (énoncé + corrigé replié) sur les projets de leur chapitre. Le tout est tiré du PDF par `_source/extraire_programme.py` (pdfplumber) dans `_source/programme.json`.
 
 ### Nouvelle version du livre
 1. Remplacer le PDF de `livre/` et changer `LIVRE` dans `_source/build.py`.

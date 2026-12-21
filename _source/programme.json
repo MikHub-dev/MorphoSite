@@ -135,7 +135,18 @@
      ]
     ]
    }
-  }
+  },
+  "exercices": [
+   {
+    "id": "L1",
+    "niveau": "Licence",
+    "ch": 1,
+    "page": 442,
+    "enonce": "Soit f : ℝ<sup>2</sup> → ℝ<sup>2</sup> définie par f(x, y) = (x + 2y, 2x + 4y). Montrer que f est linéaire, déterminer son noyau et son image, puis vérifier le théorème du rang. L'application f est-elle injective ? surjective ?",
+    "corrige": "Les deux coordonnées de f(x, y) sont des combinaisons linéaires de x et de y, donc f(λu + v) = λf(u) + f(v). On a f(x, y) = (x + 2y)·(1, 2) : le noyau est la droite d'équation x + 2y = 0, engendrée par (−2, 1), et l'image est la droite engendrée par (1, 2). Dimensions : 1 + 1 = 2 = dim ℝ<sup>2</sup> (théorème du rang). Le noyau n'est pas réduit à {0} : f n'est pas injective ; l'image n'est pas ℝ<sup>2</sup> : f n'est pas surjective.",
+    "page_corrige": 445
+   }
+  ]
  },
  "2": {
   "titre": "Ouverture : compter, classer, transformer",
@@ -273,7 +284,27 @@
      ]
     ]
    }
-  }
+  },
+  "exercices": [
+   {
+    "id": "L2",
+    "niveau": "Licence",
+    "ch": 2,
+    "page": 442,
+    "enonce": "Un graphe orienté a quatre sommets 1, 2, 3, 4 et cinq arêtes : 1 → 2, 2 → 3, 3 → 1, 3 → 4 et 4 → 1. Écrire sa matrice d'adjacence A, calculer A<sup>3</sup>, puis en déduire le nombre de chemins de longueur 3 de 1 vers 4 et de 1 vers 1. Les citer.",
+    "corrige": "Les lignes de A sont (0, 1, 0, 0), (0, 0, 1, 0), (1, 0, 0, 1) et (1, 0, 0, 0). La première ligne de A<sup>3</sup> est (1, 0, 0, 1) : (A<sup>3</sup>)<sub>14</sub> = 1, par le seul chemin 1 → 2 → 3 → 4, et (A<sup>3</sup>)<sub>11</sub> = 1, par le seul chemin 1 → 2 → 3 → 1. En général, (A<sup>k</sup>)<sub>ij</sub> est le nombre de chemins de longueur k de i vers j.",
+    "page_corrige": 445
+   },
+   {
+    "id": "M1",
+    "niveau": "Master",
+    "ch": 2,
+    "page": 443,
+    "enonce": "Soit P<sub>3</sub> le graphe non orienté à trois sommets 1 — 2 — 3 (deux arêtes), A sa matrice d'adjacence, D la matrice diagonale de ses degrés et L = D − A son laplacien. Calculer les valeurs propres de L. Montrer que x<sup>T</sup>Lx = Σ (x<sub>i</sub> − x<sub>j</sub>)² (somme sur les arêtes {i, j}) pour tout vecteur x, puis que le noyau de L est la droite des vecteurs constants : la multiplicité de la valeur propre 0 est le nombre de composantes connexes.",
+    "corrige": "La matrice L a pour lignes (1, −1, 0), (−1, 2, −1) et (0, −1, 1). Son polynôme caractéristique est λ(λ − 1)(λ − 3), d'où les valeurs propres 0, 1 et 3. Le développement donne x<sup>T</sup>Lx = (x<sub>1</sub> − x<sub>2</sub>)² + (x<sub>2</sub> − x<sub>3</sub>)² ≥ 0 : L est positive. Cette somme est nulle si et seulement si x<sub>1</sub> = x<sub>2</sub> = x<sub>3</sub> : le noyau est la droite des vecteurs constants, de dimension 1, égale au nombre de composantes connexes de P<sub>3</sub>.",
+    "page_corrige": 446
+   }
+  ]
  },
  "3": {
   "titre": "Ouverture : logique et calcul",
@@ -687,7 +718,18 @@
      ]
     ]
    }
-  }
+  },
+  "exercices": [
+   {
+    "id": "L3",
+    "niveau": "Licence",
+    "ch": 5,
+    "page": 442,
+    "enonce": "Dans le plan, r est la rotation de centre C = (1, 0) et d'angle 90° dans le sens direct. Écrire la matrice 3 × 3 de r en coordonnées homogènes (x, y, 1), puis calculer l'image du point (2, 1) et vérifier que C est un point fixe.",
+    "corrige": "On a r(P) = R(P − C) + C, où R est la rotation d'angle 90° de matrice (0 −1 ; 1 0). Donc r(P) = RP + t avec t = C − RC = (1, −1), et la matrice homogène a pour lignes (0, −1, 1), (1, 0, −1) et (0, 0, 1). L'image de (2, 1, 1) est (0, 1, 1), c'est-à-dire le point (0, 1). L'image de C = (1, 0, 1) est (1, 0, 1) = C : le centre est fixe.",
+    "page_corrige": 445
+   }
+  ]
  },
  "6": {
   "titre": "Ouverture : le cercle comme groupe",
@@ -825,7 +867,18 @@
      ]
     ]
    }
-  }
+  },
+  "exercices": [
+   {
+    "id": "L4",
+    "niveau": "Licence",
+    "ch": 6,
+    "page": 442,
+    "enonce": "Soit R(θ) la matrice de rotation de lignes (cos θ, −sin θ) et (sin θ, cos θ). Montrer que θ ↦ R(θ) est un morphisme du groupe (ℝ, +) dans le groupe des matrices inversibles 2 × 2 muni du produit. Déterminer son noyau et calculer R(π/3)<sup>6</sup>.",
+    "corrige": "Les formules d'addition de cos et de sin donnent R(a)R(b) = R(a + b). Le noyau est l'ensemble des θ tels que R(θ) = I, soit cos θ = 1 et sin θ = 0, donc θ ∈ 2πℤ : le morphisme n'est pas injectif, il identifie deux angles égaux à 2π près. Enfin R(π/3)<sup>6</sup> = R(6π/3) = R(2π) = I.",
+    "page_corrige": 445
+   }
+  ]
  },
  "7": {
   "titre": "Ouverture : la forme sans les longueurs",
@@ -1239,7 +1292,18 @@
      ]
     ]
    }
-  }
+  },
+  "exercices": [
+   {
+    "id": "L5",
+    "niveau": "Licence",
+    "ch": 9,
+    "page": 442,
+    "enonce": "Le flot de y′ = ay est φ<sub>t</sub>(y<sub>0</sub>) = y<sub>0</sub> e<sup>at</sup>. Vérifier que φ<sub>t+s</sub> = φ<sub>t</sub> ∘ φ<sub>s</sub>. Pour a = −0,3 j<sup>−1</sup>, calculer le temps au bout duquel la quantité est divisée par 2, puis comparer e<sup>−0,3</sup> à (1 − 0,3/10)<sup>10</sup>.",
+    "corrige": "On a φ<sub>t</sub>(φ<sub>s</sub>(y<sub>0</sub>)) = y<sub>0</sub> e<sup>as</sup> e<sup>at</sup> = y<sub>0</sub> e<sup>a(t+s)</sup> = φ<sub>t+s</sub>(y<sub>0</sub>) : le flot est un morphisme de (ℝ, +) vers les transformations de l'espace des phases. Temps de division par 2 : e<sup>−0,3t</sup> = 1/2 donne t = ln 2 / 0,3 ≈ 2,31 jours. Enfin e<sup>−0,3</sup> ≈ 0,7408 et 0,97<sup>10</sup> ≈ 0,7374 : l'écart est d'environ 0,003, et il tend vers 0 quand on augmente le nombre de pas.",
+    "page_corrige": 445
+   }
+  ]
  },
  "10": {
   "titre": "Ouverture : discrétiser l'impossible",
@@ -1377,7 +1441,18 @@
      ]
     ]
    }
-  }
+  },
+  "exercices": [
+   {
+    "id": "L6",
+    "niveau": "Licence",
+    "ch": 10,
+    "page": 442,
+    "enonce": "On approche la solution de y′ = −y, y(0) = 1 par la méthode d'Euler. Calculer y(1) avec le pas h = 0,1 puis avec h = 0,05, et comparer à la valeur exacte e<sup>−1</sup>. Que devient l'erreur quand on divise le pas par 2 ?",
+    "corrige": "Un pas d'Euler multiplie par (1 − h). Avec h = 0,1 : 0,9<sup>10</sup> ≈ 0,3487, erreur ≈ 0,0192 (la valeur exacte est e<sup>−1</sup> ≈ 0,3679). Avec h = 0,05 : 0,95<sup>20</sup> ≈ 0,3585, erreur ≈ 0,0094. L'erreur est divisée par 2,04 environ : elle est proportionnelle à h, la méthode est d'ordre 1.",
+    "page_corrige": 445
+   }
+  ]
  },
  "11": {
   "titre": "Ouverture : optimiser, dualiser",
@@ -1515,7 +1590,27 @@
      ]
     ]
    }
-  }
+  },
+  "exercices": [
+   {
+    "id": "L7",
+    "niveau": "Licence",
+    "ch": 11,
+    "page": 443,
+    "enonce": "Maximiser 3x + 2y sous les contraintes x + y ≤ 4, x + 3y ≤ 6, x ≥ 0 et y ≥ 0, en comparant les sommets du domaine. Écrire ensuite le problème dual (minimiser 4u + 6v sous u + v ≥ 3, u + 3v ≥ 2, u ≥ 0, v ≥ 0) et vérifier que les deux valeurs optimales coïncident.",
+    "corrige": "Valeurs aux sommets : (0, 0) → 0 ; (4, 0) → 12 ; (3, 1) → 11 ; (0, 2) → 4. Le maximum est 12, atteint en (4, 0). Pour le dual, (u, v) = (3, 0) est admissible (3 ≥ 3 et 3 ≥ 2) et donne 4 × 3 = 12. Toute valeur primale admissible est inférieure ou égale à toute valeur duale admissible : 12 ≤ 12 prouve que les deux optimums valent 12. Le multiplicateur u = 3 est le prix de la contrainte x + y ≤ 4 (une unité de plus rapporterait 3) ; v = 0 car la seconde contrainte n'est pas saturée en (4, 0).",
+    "page_corrige": 445
+   },
+   {
+    "id": "M2",
+    "niveau": "Master",
+    "ch": 11,
+    "page": 443,
+    "enonce": "Pour f(x) = x⁴/4, calculer la conjuguée f<sup>∗</sup>(y) = sup<sub>x</sub> (xy − f(x)). Vérifier l'inégalité de Fenchel–Young xy ≤ f(x) + f<sup>∗</sup>(y) pour (x, y) = (2, 1), l'égalité pour (x, y) = (1, 1), puis montrer que la conjuguée de f<sup>∗</sup> est f.",
+    "corrige": "La fonction x ↦ xy − x⁴/4 est concave et maximale quand y = x³, soit x = y<sup>1/3</sup> (pour y ≥ 0 ; le cas y &lt; 0 est symétrique). Alors f<sup>∗</sup>(y) = y<sup>4/3</sup> − y<sup>4/3</sup>/4 = (3/4)|y|<sup>4/3</sup>. Pour (2, 1) : xy = 2 ≤ f(2) + f<sup>∗</sup>(1) = 4 + 3/4 = 4,75. Pour (1, 1), on a y = x³ : xy = 1 = f(1) + f<sup>∗</sup>(1) = 1/4 + 3/4, c'est le cas d'égalité. Enfin, sup<sub>y</sub> (xy − (3/4)|y|<sup>4/3</sup>) est atteint pour |y| = |x|³ et vaut |x|⁴ − (3/4)|x|⁴ = x⁴/4 = f(x) : la conjuguée de la conjuguée redonne f, c'est une dualité au sens du livre.",
+    "page_corrige": 446
+   }
+  ]
  },
  "12": {
   "titre": "Ouverture : apprendre, c'est optimiser une composition",
@@ -1653,7 +1748,18 @@
      ]
     ]
    }
-  }
+  },
+  "exercices": [
+   {
+    "id": "M3",
+    "niveau": "Master",
+    "ch": 12,
+    "page": 444,
+    "enonce": "Soit W la matrice de lignes (1, 2) et (0, 1), x = (1, −1) et E(x) = L(σ(Wx)), avec σ(u) = (u<sub>1</sub>², u<sub>2</sub>²) et L(y) = y<sub>1</sub> + y<sub>2</sub>. Calculer le gradient de E en x directement, puis par rétropropagation : ∇E = W<sup>T</sup>(σ′(u) ⊙ ∇L), où u = Wx et ⊙ est le produit coordonnée par coordonnée.",
+    "corrige": "Directement : E(x) = (x<sub>1</sub> + 2x<sub>2</sub>)² + x<sub>2</sub>², d'où ∇E = (2(x<sub>1</sub> + 2x<sub>2</sub>), 4(x<sub>1</sub> + 2x<sub>2</sub>) + 2x<sub>2</sub>), soit (−2, −6) en x = (1, −1). Par rétropropagation : u = Wx = (−1, −1) ; σ′(u) = 2u = (−2, −2) ; ∇L = (1, 1), donc σ′(u) ⊙ ∇L = (−2, −2) ; puis W<sup>T</sup>(−2, −2) = (−2, 2 × (−2) + (−2)) = (−2, −6). Les deux calculs coïncident : le calcul retour utilise la transposée de la matrice du calcul aller.",
+    "page_corrige": 446
+   }
+  ]
  },
  "13": {
   "titre": "Ouverture : commander un système",
@@ -1929,7 +2035,18 @@
      ]
     ]
    }
-  }
+  },
+  "exercices": [
+   {
+    "id": "L8",
+    "niveau": "Licence",
+    "ch": 14,
+    "page": 443,
+    "enonce": "X suit la loi uniforme sur {1, …, 6} (un dé) et Y = (X − 3)². Déterminer la loi de Y (loi image de la loi de X), puis calculer E[Y] de deux façons.",
+    "corrige": "Pour X = 1, …, 6, la variable Y prend les valeurs 4, 1, 0, 1, 4, 9, donc P(Y = 0) = 1/6, P(Y = 1) = 1/3, P(Y = 4) = 1/3 et P(Y = 9) = 1/6. Avec la loi de Y : E[Y] = 0 × 1/6 + 1 × 1/3 + 4 × 1/3 + 9 × 1/6 = 19/6 ≈ 3,17. Avec la formule de transfert : E[Y] = (1/6) Σ (x − 3)² = (4 + 1 + 0 + 1 + 4 + 9)/6 = 19/6, le même résultat.",
+    "page_corrige": 446
+   }
+  ]
  },
  "15": {
   "titre": "Ouverture : le hasard dans le temps",
@@ -2067,7 +2184,18 @@
      ]
     ]
    }
-  }
+  },
+  "exercices": [
+   {
+    "id": "M4",
+    "niveau": "Master",
+    "ch": 15,
+    "page": 444,
+    "enonce": "Soit W un mouvement brownien standard. Appliquer la formule d'Itô à f(x) = x² pour exprimer W<sub>t</sub>², en déduire E[W<sub>t</sub>²], puis montrer que W<sub>t</sub>² − t est une martingale.",
+    "corrige": "Avec f′(x) = 2x et f″(x) = 2, la formule d'Itô donne d(W<sub>t</sub>²) = 2W<sub>t</sub> dW<sub>t</sub> + dt, soit W<sub>t</sub>² = 2 ∫ W<sub>s</sub> dW<sub>s</sub> + t (intégrale de 0 à t). L'intégrale d'Itô d'un processus de carré intégrable est d'espérance nulle, donc E[W<sub>t</sub>²] = t. De plus W<sub>t</sub>² − t = 2 ∫ W<sub>s</sub> dW<sub>s</sub> est elle-même une intégrale d'Itô : c'est une martingale, c'est-à-dire que sa meilleure prévision future est sa valeur présente.",
+    "page_corrige": 447
+   }
+  ]
  },
  "16": {
   "titre": "Ouverture : mettre à jour une croyance",
@@ -2205,7 +2333,27 @@
      ]
     ]
    }
-  }
+  },
+  "exercices": [
+   {
+    "id": "L9",
+    "niveau": "Licence",
+    "ch": 16,
+    "page": 443,
+    "enonce": "Une maladie touche 2 % d'une population. Un test est positif pour 90 % des malades et pour 5 % des personnes saines. Quelle est la probabilité d'être malade sachant que le test est positif ? Et après un second test positif, indépendant du premier ?",
+    "corrige": "Par la formule de Bayes : P(malade | +) = 0,9 × 0,02 / (0,9 × 0,02 + 0,05 × 0,98) = 0,018 / 0,067 ≈ 0,269, soit 27 % seulement : la maladie est rare, et les faux positifs dominent. Pour le second test, l'a priori devient 0,269 : P = 0,9 × 0,269 / (0,9 × 0,269 + 0,05 × 0,731) ≈ 0,869, soit 87 %.",
+    "page_corrige": 446
+   },
+   {
+    "id": "M5",
+    "niveau": "Master",
+    "ch": 16,
+    "page": 444,
+    "enonce": "Un noyau de Markov sur {1, 2} est donné par la matrice P de lignes (0,9 ; 0,1) et (0,5 ; 0,5), la ligne i étant la loi du prochain état quand on part de i. (a) Calculer le noyau composé P². (b) Déterminer la loi stationnaire π, telle que πP = π. (c) Montrer que P<sup>n</sup> converge vers la matrice dont les deux lignes valent π (indication : les valeurs propres de P sont 1 et 0,4).",
+    "corrige": "(a) P² a pour lignes (0,86 ; 0,14) et (0,70 ; 0,30) : composer le noyau avec lui-même, c'est enchaîner deux tirages. (b) πP = π donne 0,1π<sub>1</sub> = 0,5π<sub>2</sub> ; avec π<sub>1</sub> + π<sub>2</sub> = 1, on obtient π = (5/6, 1/6). (c) P est diagonalisable, de valeurs propres 1 et 0,4 : P<sup>n</sup> = Π + 0,4<sup>n</sup> N, où Π est la projection associée à la valeur propre 1, dont les deux lignes valent π, et N une matrice fixe. Comme 0,4<sup>n</sup> → 0, P<sup>n</sup> → Π : quel que soit l'état de départ, la loi tend vers π.",
+    "page_corrige": 447
+   }
+  ]
  },
  "17": {
   "titre": "Ouverture : la théorie des jeux",
@@ -2619,7 +2767,18 @@
      ]
     ]
    }
-  }
+  },
+  "exercices": [
+   {
+    "id": "L10",
+    "niveau": "Licence",
+    "ch": 19,
+    "page": 443,
+    "enonce": "Avec p = 11, q = 17 et e = 7, calculer n = pq et φ(n) = (p − 1)(q − 1), trouver l'inverse d de e modulo φ(n), chiffrer le message m = 5, puis le déchiffrer.",
+    "corrige": "On a n = 187 et φ(n) = 10 × 16 = 160. On cherche d tel que 7d ≡ 1 (mod 160) : d = 23, car 7 × 23 = 161 = 160 + 1. Chiffrement : c = 5<sup>7</sup> mod 187 = 78 125 mod 187 = 146 (78 125 = 417 × 187 + 146). Déchiffrement : 146<sup>23</sup> mod 187 = 5, on retrouve bien m (calcul par carrés successifs).",
+    "page_corrige": 446
+   }
+  ]
  },
  "20": {
   "titre": "Ouverture : décomposer en fréquences",
@@ -2757,7 +2916,18 @@
      ]
     ]
    }
-  }
+  },
+  "exercices": [
+   {
+    "id": "L11",
+    "niveau": "Licence",
+    "ch": 20,
+    "page": 443,
+    "enonce": "Calculer la transformée de Fourier discrète à 4 points du signal x = (1, 2, 3, 4), définie par X<sub>k</sub> = Σ x<sub>n</sub> (−i)<sup>kn</sup> (somme sur n = 0, …, 3), puis vérifier la formule de Parseval : Σ |x<sub>n</sub>|² = (1/4) Σ |X<sub>k</sub>|².",
+    "corrige": "On trouve X<sub>0</sub> = 1 + 2 + 3 + 4 = 10 ; X<sub>1</sub> = 1 − 2i − 3 + 4i = −2 + 2i ; X<sub>2</sub> = 1 − 2 + 3 − 4 = −2 ; X<sub>3</sub> = 1 + 2i − 3 − 4i = −2 − 2i. Côté signal : Σ |x<sub>n</sub>|² = 1 + 4 + 9 + 16 = 30. Côté spectre : (1/4)(100 + 8 + 4 + 8) = 30. La transformation conserve l'énergie.",
+    "page_corrige": 446
+   }
+  ]
  },
  "21": {
   "titre": "Ouverture : ce qui reste identique",
@@ -3309,7 +3479,18 @@
      ]
     ]
    }
-  }
+  },
+  "exercices": [
+   {
+    "id": "L12",
+    "niveau": "Licence",
+    "ch": 24,
+    "page": 443,
+    "enonce": "Un qubit est dans l'état |ψ⟩ = cos(π/8)|0⟩ + sin(π/8)|1⟩. On mesure l'observable σ<sub>x</sub>, de vecteurs propres |±⟩ = (|0⟩ ± |1⟩)/√2 et de valeurs propres ±1. Calculer les probabilités de chaque résultat, puis la valeur moyenne de σ<sub>x</sub>.",
+    "corrige": "On a ⟨+|ψ⟩ = (cos(π/8) + sin(π/8))/√2, donc P(+1) = (1 + 2 sin(π/8) cos(π/8))/2 = (1 + sin(π/4))/2 ≈ 0,854 (règle de Born). De même P(−1) = (1 − sin(π/4))/2 ≈ 0,146, et P(+1) + P(−1) = 1. La valeur moyenne est ⟨σ<sub>x</sub>⟩ = P(+1) − P(−1) = sin(π/4) = √2/2 ≈ 0,707.",
+    "page_corrige": 446
+   }
+  ]
  },
  "25": {
   "titre": "Ouverture : transformer sans perdre",
@@ -3585,7 +3766,18 @@
      ]
     ]
    }
-  }
+  },
+  "exercices": [
+   {
+    "id": "M6",
+    "niveau": "Master",
+    "ch": 26,
+    "page": 444,
+    "enonce": "Écrire la matrice F<sub>4</sub> de la transformée de Fourier discrète à 4 points, de coefficients (1/2) ω<sup>jk</sup> avec ω = i et j, k = 0, …, 3. Montrer qu'elle est unitaire, puis calculer F<sub>4</sub>|1⟩ avec |1⟩ = (0, 1, 0, 0). Quelle fréquence cet état représente-t-il ?",
+    "corrige": "F<sub>4</sub> a pour lignes (1, 1, 1, 1)/2, (1, i, −1, −i)/2, (1, −1, 1, −1)/2 et (1, −i, −1, i)/2. Le produit scalaire des colonnes j et l vaut (1/4) Σ ω<sup>m(l−j)</sup> (somme sur m = 0, …, 3), c'est-à-dire 1 si j = l et 0 sinon, car la somme des racines quatrièmes de l'unité est nulle : les colonnes sont orthonormées, donc F<sub>4</sub><sup>†</sup>F<sub>4</sub> = I. Enfin F<sub>4</sub>|1⟩ = (1, i, −1, −i)/2 : c'est l'onde de fréquence 1, dont la phase fait un tour complet sur les 4 points. La transformation envoie la base « position » sur la base « fréquence ».",
+    "page_corrige": 447
+   }
+  ]
  },
  "27": {
   "titre": "Ouverture : la géométrie des nombres",
@@ -3723,7 +3915,18 @@
      ]
     ]
    }
-  }
+  },
+  "exercices": [
+   {
+    "id": "M7",
+    "niveau": "Master",
+    "ch": 27,
+    "page": 444,
+    "enonce": "Le réseau Λ de ℝ² a pour base b<sub>1</sub> = (2, 1) et b<sub>2</sub> = (5, 4). (a) Calculer son déterminant. (b) Appliquer l'algorithme de Gauss, version à deux dimensions de LLL, pour obtenir une base réduite. (c) En déduire le plus court vecteur non nul de Λ et le comparer à la borne de Minkowski λ ≤ √n (det Λ)<sup>1/n</sup>.",
+    "corrige": "(a) det Λ = 2 × 4 − 1 × 5 = 3. (b) On a b<sub>1</sub>·b<sub>2</sub> = 14 et |b<sub>1</sub>|² = 5 : le coefficient 14/5 = 2,8 est arrondi à 3 et b<sub>2</sub> − 3b<sub>1</sub> = (−1, 1), de norme² 2 &lt; 5 ; on échange les deux vecteurs et l'on obtient la base (−1, 1), (2, 1), dont le coefficient de projection vaut −1/2, de valeur absolue au plus 1/2 : la base est réduite. (c) Le plus court vecteur non nul est (−1, 1), de longueur √2 ≈ 1,41. La borne de Minkowski vaut √2 × √3 = √6 ≈ 2,45 : elle est bien respectée.",
+    "page_corrige": 447
+   }
+  ]
  },
  "28": {
   "titre": "Ouverture : prouver sans montrer",
@@ -4275,7 +4478,18 @@
      ]
     ]
    }
-  }
+  },
+  "exercices": [
+   {
+    "id": "M8",
+    "niveau": "Master",
+    "ch": 31,
+    "page": 444,
+    "enonce": "Une sonde passe de l'orbite de la Terre (rayon r<sub>1</sub> = 1,496 × 10<sup>8</sup> km) à celle de Mars (r<sub>2</sub> = 2,279 × 10<sup>8</sup> km) par une ellipse de Hohmann autour du Soleil (μ = 1,327 × 10<sup>11</sup> km³/s²). En négligeant l'attraction des planètes, calculer les variations de vitesse Δv<sub>1</sub> au départ et Δv<sub>2</sub> à l'arrivée (indication : sur une orbite de demi-grand axe a, v² = μ(2/r − 1/a)). Avec l'équation de Tsiolkovski et une vitesse d'éjection de 4,4 km/s, calculer ensuite le rapport m<sub>0</sub>/m<sub>f</sub> nécessaire pour fournir Δv<sub>1</sub> + Δv<sub>2</sub>.",
+    "corrige": "Sur l'ellipse, a = (r<sub>1</sub> + r<sub>2</sub>)/2 ≈ 1,888 × 10<sup>8</sup> km. Les vitesses circulaires valent √(μ/r<sub>1</sub>) ≈ 29,78 km/s et √(μ/r<sub>2</sub>) ≈ 24,13 km/s. Au départ : Δv<sub>1</sub> = 29,78 × (√(2r<sub>2</sub>/(r<sub>1</sub> + r<sub>2</sub>)) − 1) ≈ 2,94 km/s. À l'arrivée : Δv<sub>2</sub> = 24,13 × (1 − √(2r<sub>1</sub>/(r<sub>1</sub> + r<sub>2</sub>))) ≈ 2,65 km/s. Le total est d'environ 5,59 km/s. Tsiolkovski : m<sub>0</sub>/m<sub>f</sub> = e<sup>Δv/v</sup><sup>e</sup> = e<sup>5,59/4,4</sup> ≈ 3,56, soit plus de 70 % de la masse initiale en carburant.",
+    "page_corrige": 447
+   }
+  ]
  },
  "32": {
   "titre": "Ouverture : le langage comme calcul",

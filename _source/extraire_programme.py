@@ -20,8 +20,8 @@ t11 = [0] + [build.CHAPTERS[n][1] for n in sorted(build.CHAPTERS)] + [build.CHAP
 pdf = pdfplumber.open(str(PDF))
 HDR={'Seconde':'lycee','L1':'licence','M1':'master'}
 STARTS=('Algèbre','Logique','Analyse','Géométrie','Mesure','Morphisme')
-def page_lines(page):
-    ws=page.extract_words(extra_attrs=['size'],keep_blank_chars=False)
+def page_lines(page, xtol=3):
+    ws=page.extract_words(extra_attrs=['size'],keep_blank_chars=False,x_tolerance=xtol)
     ws=[w for w in ws if w['top']<page.height-45]
     lines=[]
     for w in sorted(ws,key=lambda w:w['bottom']):
@@ -48,12 +48,12 @@ def page_lines(page):
     for L in mains: L['w'].sort(key=lambda w:w['x0'])
     mains.sort(key=lambda L:L['b'])
     return mains
-def cell_text(ws):
+def cell_text(ws, glue_max=1.0):
     out=''; prev=None
     for w in ws:
         t=html.escape(w['text'],quote=False)
         if w.get('kind'): t=f"<{w['kind']}>{t}</{w['kind']}>"
-        glue = '' if prev is not None and prev['line']==w['line'] and w['x0']-prev['x1']<1.0 else ' '
+        glue = '' if prev is not None and prev['line']==w['line'] and w['x0']-prev['x1']<glue_max else ' '
         out += ('' if not out else glue) + t
         prev=w
     return out
@@ -110,5 +110,39 @@ for ch in range(1,33):
                 c=re.sub(r'</(sup|sub)>\s?<\1>','',c)
                 r[i]=c
     res[ch]={'titre':titre,'page':page,'intro':' '.join(intro),'tables':tables}
+# Annexe C : « Exercices de niveau Licence et Master » (énoncés + corrigés), rattachés à leur chapitre
+def exercices_sup():
+    debut = next(i for i in range(t11[33], len(pdf.pages))
+                 if "Exercices de niveau Licence et Master" in (pdf.pages[i].extract_text() or ""))
+    enonces, corriges, cur, dans_corriges, page_ex = [], {}, None, False, debut
+    for pi in range(debut, min(debut + 10, len(pdf.pages))):
+        for L in page_lines(pdf.pages[pi], 1.2):
+            lw = L["w"]; s = " ".join(w["text"] for w in lw); t = cell_text(lw, 0.6)
+            if s.startswith("ANNEXE D"):
+                return enonces, corriges, page_ex
+            if not dans_corriges:
+                if s == "Corrigés":
+                    dans_corriges = True; continue
+                m = re.match(r"Exercice ([LM]\d+) \((Licence|Master), ch\. (\d+)\)\.\s*(.*)", t)
+                if m:
+                    enonces.append({"id": m.group(1), "niveau": m.group(2), "ch": int(m.group(3)), "page": pi, "enonce": m.group(4)})
+                elif enonces and not s.startswith("Niveau "):
+                    enonces[-1]["enonce"] += " " + t
+            else:
+                if s in ("Exercice Corrigé", "Exercice", "Corrigé"):
+                    continue
+                if re.fullmatch(r"[LM]\d+", lw[0]["text"]) and lw[0]["x0"] < 70:
+                    cur = lw[0]["text"]; corriges[cur] = {"texte": cell_text(lw[1:], 0.6), "page": pi}
+                elif cur:
+                    corriges[cur]["texte"] += " " + t
+    return enonces, corriges, page_ex
+
+
+enonces, corriges, page_ex = exercices_sup()
+for e in enonces:
+    c = corriges.get(e["id"], {})
+    e["corrige"], e["page_corrige"] = c.get("texte", ""), c.get("page")
+    res[e["ch"]].setdefault("exercices", []).append(e)
+print(len(enonces), "exercices Licence / Master,", sum(1 for e in enonces if e["corrige"]), "corrigés")
 (SRC / "programme.json").write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
 print(len(res), "chapitres extraits dans programme.json")
