@@ -45,7 +45,7 @@ PROJETS = [
             'f': '<span class="v">P</span>₁ + <span class="v">P</span>₂ + <span class="v">P</span>₃ + <span class="v">P</span>₄ + <span class="v">Poids</span> '
                  '= <span class="v">0',
             'mp': "Une force a une direction et une intensité : c'est un vecteur. En vol stationnaire, la somme de toutes les forces est le vecteur nul.",
-            'book': {'ch': 5, 'label': 'Déplacer sans déformer (vecteurs)', 'p': 54},
+            'book': {'ch': 5, 'label': 'Déplacer sans déformer (vecteurs)', 'p': 63},
             'more': ('Aller plus loin',
                      '<p>Un drone de 1 kg pèse environ 10 newtons : chaque hélice doit donc fournir environ 2,5 N. Pour monter, le contrôleur augmente un peu '
                      'la vitesse des quatre moteurs en même temps.</p>'),
@@ -69,7 +69,7 @@ PROJETS = [
             'mp': "Quand un système n'a rien pour « s'accrocher », sa quantité de rotation totale (le moment cinétique) ne change pas : si les hélices "
                   "tournent plus d'un côté, le corps du drone compense de l'autre. C'est le théorème de Noether.",
             'morph': 'une symétrie donne un invariant',
-            'book': {'ch': 21, 'label': 'Mouvement et conservation', 'p': 190},
+            'book': {'ch': 21, 'label': 'Mouvement et conservation', 'p': 237},
             'art': {'type': 'svg',
                     'svg': '<svg viewBox="0 0 200 200" aria-label="Drone vu de dessus, sens de rotation des hélices"><line x1="50" y1="50" x2="150" y2="150" '
                            'stroke="#c4b5fd" stroke-width="3"/><line x1="150" y1="50" x2="50" y2="150" stroke="#c4b5fd" stroke-width="3"/><rect x="85" y="85" '
@@ -89,7 +89,7 @@ PROJETS = [
             'mp': "Une translation ou une rotation conserve les distances (une isométrie). En informatique, on l'écrit comme une seule matrice appliquée à "
                   'tous les points, exactement comme un moteur de jeu vidéo.',
             'morph': 'conserver les distances',
-            'book': {'ch': 5, 'label': 'Déplacer sans déformer', 'p': 54},
+            'book': {'ch': 5, 'label': 'Déplacer sans déformer', 'p': 63},
             'art': {'type': 'svg',
                     'svg': '<svg viewBox="0 0 220 170" aria-label="Translation d\'un objet rigide"><g stroke="#7c85ab" stroke-width="1.5"><line x1="20" '
                            'y1="150" x2="210" y2="150"/><line x1="20" y1="150" x2="20" y2="10"/></g>\n'
@@ -107,7 +107,7 @@ PROJETS = [
             'f': 'e<sup>iα</sup> × e<sup>iβ</sup> = e<sup>i(α+β)</sup>',
             'mp': "Tourner de α puis de β, c'est tourner de α + β. L'exponentielle transforme une addition d'angles en multiplication de rotations.",
             'morph': 'θ ↦ e<sup>iθ</sup>, des angles vers les rotations',
-            'book': {'ch': 6, 'label': 'Tourner, symétriser', 'p': 62},
+            'book': {'ch': 6, 'label': 'Tourner, symétriser', 'p': 74},
             'art': {'type': 'svg',
                     'svg': '<svg viewBox="0 0 200 190" aria-label="Rotation sur le cercle unité"><circle cx="100" cy="100" r="70" fill="none" stroke="#7c85ab" '
                            'stroke-width="1.5"/><line x1="20" y1="100" x2="180" y2="100" stroke="#7c85ab"/><line x1="100" y1="20" x2="100" y2="180" '
@@ -128,7 +128,7 @@ PROJETS = [
             'mp': "Un quaternion prolonge les nombres complexes en dimension 4, avec i² = j² = k² = ijk = −1. Combiner deux rotations, c'est multiplier deux "
                   'quaternions : quelques microsecondes de calcul.',
             'morph': 'chaque rotation correspond à deux quaternions, q et −q',
-            'book': {'ch': 6, 'label': 'cas concret « stabiliser un drone »', 'p': 69},
+            'book': {'ch': 6, 'label': 'cas concret « stabiliser un drone »', 'p': 83},
             'more': ('Aller plus loin : le calcul pour 10°',
                      '<p>Le drone penche de 10° en roulis (axe x). Avec θ/2 = 5° : q ≈ 0,9962 + 0,0872 i. Pour le remettre à plat, le contrôleur calcule la '
                      'rotation inverse (même axe, −10°), q<sub>corr</sub> ≈ 0,9962 − 0,0872 i, et multiplie : q<sub>corr</sub> × q = 1, la position « à plat '
@@ -148,7 +148,7 @@ PROJETS = [
             'f': 'mouvement ⟼ tension ⟼ nombre ⟼ angle',
             'mp': "On enchaîne des fonctions. Celles qui arrondissent ne sont pas injectives : deux mouvements très proches donnent le même nombre. C'est là "
                   'que se joue la précision.',
-            'book': {'ch': 1, 'label': 'cas concret « le thermomètre connecté »', 'p': 20},
+            'book': {'ch': 1, 'label': 'cas concret « le thermomètre connecté »', 'p': 22},
             'art': {'type': 'svg',
                     'svg': '<svg viewBox="0 0 220 120" aria-label="Chaîne de mesure"><g font-family="Jost" font-size="12" text-anchor="middle">\n'
                            '        <rect x="4" y="40" width="58" height="34" rx="8" fill="#121839" stroke="#5fd4f0"/><text x="33" y="61" '
@@ -170,7 +170,7 @@ PROJETS = [
             'mp': 'Tout signal se décompose en fréquences pures. On passe du temps aux fréquences, on supprime le bruit, puis on revient au temps : un filtre '
                   'passe-bas.',
             'morph': 'passer du temps aux fréquences, et revenir',
-            'book': {'ch': 20, 'label': 'Décomposer un signal', 'p': 182},
+            'book': {'ch': 20, 'label': 'Décomposer un signal', 'p': 226},
             'art': {'type': 'svg',
                     'svg': '<svg viewBox="0 0 220 130" aria-label="Signal bruité et signal filtré"><path d="M5 70 L12 58 L19 80 L26 52 L33 76 L40 50 L47 72 '
                            'L54 46 L61 68 L68 42 L75 64 L82 40 L89 62 L96 40 L103 60 L110 42 L117 62 L124 44 L131 66 L138 48 L145 70 L152 54 L159 76 L166 58 '
@@ -189,7 +189,7 @@ PROJETS = [
             'mp': 'Le mouvement du drone obéit à une équation différentielle, difficile à résoudre. La transformée de Laplace la change en simple calcul '
                   'algébrique ; les ingénieurs règlent K sur cette version facile, puis reviennent au temps réel.',
             'morph': 'une équation différentielle devient une fraction',
-            'book': {'ch': 13, 'label': 'Piloter un système', 'p': 122},
+            'book': {'ch': 13, 'label': 'Piloter un système', 'p': 152},
             'more': ('Aller plus loin : le régulateur PID',
                      "<p>Un vrai contrôleur de vol combine trois termes : <b>P</b> (proportionnel à l'écart actuel), <b>I</b> (qui rattrape un petit écart qui "
                      "dure, par exemple un vent constant) et <b>D</b> (qui freine si l'écart se réduit trop vite, pour éviter de dépasser).</p>"),
@@ -217,7 +217,7 @@ PROJETS = [
             'mp': "Là-haut, les horloges des satellites avancent d'environ 38 microsecondes par jour (45,7 μs dues à la gravité, moins 7,2 μs dues à la "
                   'vitesse). Multipliées par la vitesse de la lumière, ces microsecondes donnent des kilomètres.',
             'morph': "les transformations qui conservent l'espace-temps",
-            'book': {'ch': 8, 'label': 'cas concret « la correction relativiste du GPS »', 'p': 86},
+            'book': {'ch': 8, 'label': 'cas concret « la correction relativiste du GPS »', 'p': 105},
             'art': {'type': 'svg',
                     'svg': '<svg viewBox="0 0 220 170" aria-label="Trois satellites et leurs distances"><g fill="none" stroke-width="1.6" stroke-dasharray="5 '
                            '5"><circle cx="40" cy="40" r="105" stroke="#5fd4f0"/><circle cx="180" cy="30" r="110" stroke="#a78bfa"/><circle cx="200" cy="150" '
@@ -234,7 +234,7 @@ PROJETS = [
             'f': 'effets mesurés ⟶ cause cachée',
             'mp': "Aller de la cause à l'effet est facile ; remonter de l'effet à la cause est délicat, car une petite erreur de mesure peut tout fausser. On "
                   "résout un système d'équations, en filtrant pour rester stable.",
-            'book': {'ch': 23, 'label': "Remonter de l'effet à la cause", 'p': 206},
+            'book': {'ch': 23, 'label': "Remonter de l'effet à la cause", 'p': 259},
             'art': {'type': 'svg',
                     'svg': '<svg viewBox="0 0 200 150" aria-label="Plusieurs mesures convergent vers une cause"><g font-family="Jost" font-size="12" '
                            'text-anchor="middle">\n'
