@@ -6,8 +6,14 @@ Complément du livre *Les Mathématiques des Transformations* : 32 projets concr
 - `index.html` : page d'accueil (recherche et filtres par partie ; la recherche liste aussi les questions des parcours où le mot apparaît, avec un lien direct vers la question)
 - `projets/` : une page par projet. Chaque question est d'abord cachée (« Devine d'abord », désactivable dans la marge) : l'élève réfléchit, découvre la réponse et dit s'il avait trouvé. Les étapes atteintes, ces réponses et la fin du parcours sont gardées sur l'appareil (`localStorage`, clé `famzak:morpho:<page>`). L'accueil en tire « Mes projets terminés » (grille des 32 projets, badges 1, 8, 16, 32)
 - `assets/style.css` : feuille de style commune
-- `livre/` : le livre en PDF (lien « Le livre (PDF) » du menu)
+- `livre/` : le livre en PDF, version 11.6 (lien « Le livre (PDF) » du menu ; son nom est la constante `LIVRE` de `_source/build.py`)
 - `_source/` : générateur (`python3 build.py`, lancé depuis `_source/`) et contenu des projets (`projets/p1.py` à `p7.py`). Le générateur lit le PDF de `livre/` pour retrouver les numéros de page.
+- Section « Au programme » de chaque projet : les tableaux « Station 2 — Ouverture » du livre (où l'on retrouve ces maths au lycée, en licence et en master, avec la ligne Morphisme). La même section reprend les « Exercices de niveau Licence et Master » de l'annexe C (énoncé + corrigé replié) sur les projets de leur chapitre. Le tout est tiré du PDF par `_source/extraire_programme.py` (pdfplumber) dans `_source/programme.json`.
+
+### Nouvelle version du livre
+1. Remplacer le PDF de `livre/` et changer `LIVRE` dans `_source/build.py`.
+2. Mettre à jour `CHAPTERS` (page de début et page du cas concret de chaque chapitre, d'après la table des matières) et les renvois à page fixe (`"p": …`) de `_source/projets/`.
+3. `python3 extraire_programme.py` puis `python3 build.py` (depuis `_source/`).
 
 Progression liée au code élève : `famzak-progres.js` (même fichier sur les sites FamZakSites) envoie les progrès des jeux au serveur de suivi de RoutineSite (routes `/progres/…`, Worker 1.6) sous le code de l'élève, saisi une fois (bouton 👤 en bas à droite). Sans code, tout reste sur l'appareil.
 

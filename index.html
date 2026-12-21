@@ -14,7 +14,7 @@
 <body>
 <header class="nav"><div class="wrap">
   <a class="brand" href="index.html"><span class="dot">φ</span><span>Morpho<b>Site</b></span></a>
-  <nav class="menu"><a href="index.html" class="cur">Projets</a><a href="index.html#comment">Comment lire</a><a href="livre/Les_Mathematiques_des_Transformations_v8.0.pdf" target="_blank" rel="noopener">Le livre (PDF)</a><a href="https://famzak.github.io/">FamZakSites</a></nav>
+  <nav class="menu"><a href="index.html" class="cur">Projets</a><a href="index.html#comment">Comment lire</a><a href="livre/Les_Mathematiques_des_Transformations_v11.6.pdf" target="_blank" rel="noopener">Le livre (PDF)</a><a href="https://famzak.github.io/">FamZakSites</a></nav>
 </div></header>
 <div id="famzak-mur-bandeau" hidden></div>
 <section class="sky"><div class="wrap home-hero">
@@ -200,7 +200,7 @@ charge=Promise.all(urls.map(u=>fetch(u).then(r=>r.ok?r.text():'').catch(()=>'').
 const d=new DOMParser().parseFromString(h,'text/html'),proj=(d.title||'').split(' · ')[0];
 d.querySelectorAll('svg,script,style').forEach(n=>n.remove());
 d.querySelectorAll('p,div,h2,li,td,th,span,em').forEach(n=>n.after(' '));
-return[...d.querySelectorAll('article.step[id],section.recap[id]')].map(b=>{const h=b.querySelector('h2'),lab=b.querySelector('.qlab'),
+return[...d.querySelectorAll('article.step[id],section.recap[id],section.programme[id]')].map(b=>{const h=b.querySelector('h2'),lab=b.querySelector('.qlab'),
 x=b.textContent.replace(/\s+/g,' ').trim(),t=h?h.textContent.trim():proj;
 return{u:u+'#'+b.id,t,p:proj,l:lab?lab.textContent.trim():'',x,nt:norm(t),nx:norm(x)}})}))).then(l=>{idx=l.flat();return idx});
 return charge}

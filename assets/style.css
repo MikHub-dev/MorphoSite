@@ -257,3 +257,35 @@ td:first-child{color:var(--acc)}
 .defi-criteres td{padding:6px 8px;border-top:1px solid var(--line);vertical-align:top}.defi-criteres .pts{white-space:nowrap;font-weight:700}
 .defi-attente{color:var(--muted)}
 @media(max-width:700px){.defi{padding:18px}}
+/* Au programme : tableaux « Station 2 — Ouverture » du livre (lycée, licence, master) */
+.programme{background:var(--card);border:1px solid rgba(110,168,255,.35);border-radius:18px;padding:24px 30px;margin-bottom:22px}
+.programme h2{margin:0 0 8px;font-size:22px}
+.programme .qlab{color:var(--blue,#6ea8ff)}
+.programme > p{color:#cfd4ee}
+.programme details.niveau{margin-top:12px}
+.programme details.niveau summary{font-size:17px}
+.programme details.niveau summary small{color:var(--faint);font-size:13.5px;font-weight:400;margin-left:6px}
+.prog-table{overflow-x:auto;margin:10px 0 4px}
+.prog-table table{font-size:14px;min-width:560px;width:100%;table-layout:fixed}
+.prog-table thead th:first-child,.prog-table tbody th{width:128px}
+.prog-table thead th{color:var(--muted);font-weight:600;white-space:nowrap}
+.prog-table tbody th{color:var(--ink);font-weight:600}
+.prog-table td{color:#cfd4ee;line-height:1.45}
+.prog-table sup,.prog-table sub{font-size:.72em;line-height:0}
+.prog-table tr.ligne-morph th,.prog-table tr.ligne-morph td{background:rgba(167,139,250,.10)}
+.prog-table tr.ligne-morph th{color:var(--violet2,#c4b5fd)}
+.programme .book{margin-top:12px}
+@media (max-width:640px){
+  .programme{padding:20px 18px}
+  .prog-table table{min-width:0}
+  .prog-table thead{display:none}
+  .prog-table tr{display:block;border-bottom:1px solid var(--line);padding:8px 0}
+  .prog-table tbody th,.prog-table td{display:block;border:0;width:auto;padding:4px 6px}
+  .prog-table td::before{content:attr(data-niveau) " · ";color:var(--faint);font-size:12.5px}
+}
+.programme .etiquettes{font-size:13.5px;color:var(--faint);margin:12px 0 6px}
+.programme .exo-titre{font-size:18px;margin:22px 0 4px;padding-top:16px;border-top:1px dashed var(--line)}
+.exo-sup{background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-top:12px}
+.exo-sup .exo-tete{font-size:14px;color:var(--violet2);letter-spacing:.02em}
+.exo-sup p{color:#cfd4ee;margin:6px 0}
+.exo-sup sup,.exo-sup sub{font-size:.72em;line-height:0}

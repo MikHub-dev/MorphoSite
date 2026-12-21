@@ -10,8 +10,11 @@ import html, math, importlib.util, pathlib, re
 
 SRC = pathlib.Path(__file__).resolve().parent
 OUT = SRC.parent
+LIVRE = "Les_Mathematiques_des_Transformations_v11.6.pdf"  # le PDF de livre/ (à changer à chaque nouvelle version du livre)
 import json
 DEFIS = {d['n']: d for d in json.loads((OUT / 'defis.json').read_text(encoding='utf-8'))}
+# Tableaux « Station 2 — Ouverture » du livre (lycée, licence, master), tirés du PDF par extraire_programme.py
+PROGRAMME = {int(k): v for k, v in json.loads((SRC / 'programme.json').read_text(encoding='utf-8')).items()}
 
 COL = {"cyan": "#5fd4f0", "violet": "#a78bfa", "violet2": "#c4b5fd", "teal": "#5fd1b3", "orange": "#f5a65b",
        "pink": "#f0719a", "gold": "#f3cf7a", "blue": "#6ea8ff", "muted": "#7c85ab", "ink": "#eef1fb"}
@@ -27,18 +30,18 @@ PARTS = {
 }
 
 CHAPTERS = {  # numéro : (titre, page de début, page du cas concret)
-    1: ("Pourquoi transformer ?", 10, 20), 2: ("Des relations aux réseaux", 24, 31), 3: ("Preuves et programmes", 34, 41),
-    4: ("Ensembles, logique et circuits", 43, 50), 5: ("Déplacer sans déformer", 54, 60), 6: ("Tourner, symétriser", 62, 69),
-    7: ("Déformer sans déchirer", 71, 78), 8: ("Courber l'espace et le temps", 80, 86), 9: ("Modéliser le temps", 89, 95),
-    10: ("Calculer sans résoudre", 97, 104), 11: ("Trouver le meilleur chemin", 106, 112), 12: ("Comment apprend une IA ?", 114, 120),
-    13: ("Piloter un système", 122, 128), 14: ("Mesurer le hasard", 132, 138), 15: ("Le hasard qui évolue", 140, 146),
-    16: ("Apprendre du hasard", 148, 154), 17: ("Décider à plusieurs", 156, 162), 18: ("Coder l'information", 165, 171),
-    19: ("Le secret et la confiance", 173, 179), 20: ("Décomposer un signal", 182, 188), 21: ("Mouvement et conservation", 190, 196),
-    22: ("Chaleur, ondes et champs", 198, 204), 23: ("Remonter de l'effet à la cause", 206, 212), 24: ("Du bit au qubit", 216, 222),
-    25: ("Portes et circuits quantiques", 224, 230), 26: ("Du qubit à l'ordinateur", 234, 240),
-    27: ("Après RSA : la cryptographie post-quantique", 242, 248), 28: ("Prouver sans révéler", 250, 256),
-    29: ("Les mathématiques de la finance", 258, 264), 30: ("Le cerveau qui calcule", 266, 272),
-    31: ("Voyager entre les mondes", 274, 280), 32: ("Les frontières de l'intelligence artificielle", 283, 289),
+    1: ("Pourquoi transformer ?", 10, 22), 2: ("Des relations aux réseaux", 26, 36), 3: ("Preuves et programmes", 39, 48),
+    4: ("Ensembles, logique et circuits", 50, 59), 5: ("Déplacer sans déformer", 63, 72), 6: ("Tourner, symétriser", 74, 83),
+    7: ("Déformer sans déchirer", 85, 94), 8: ("Courber l'espace et le temps", 96, 105), 9: ("Modéliser le temps", 108, 117),
+    10: ("Calculer sans résoudre", 119, 128), 11: ("Trouver le meilleur chemin", 130, 139), 12: ("Comment apprend une IA ?", 141, 150),
+    13: ("Piloter un système", 152, 161), 14: ("Mesurer le hasard", 164, 173), 15: ("Le hasard qui évolue", 175, 184),
+    16: ("Apprendre du hasard", 186, 193), 17: ("Décider à plusieurs", 194, 202), 18: ("Coder l'information", 204, 212),
+    19: ("Le secret et la confiance", 214, 223), 20: ("Décomposer un signal", 226, 235), 21: ("Mouvement et conservation", 237, 246),
+    22: ("Chaleur, ondes et champs", 248, 257), 23: ("Remonter de l'effet à la cause", 259, 266), 24: ("Du bit au qubit", 269, 278),
+    25: ("Portes et circuits quantiques", 280, 289), 26: ("Du qubit à l'ordinateur", 293, 302),
+    27: ("Après RSA : la cryptographie post-quantique", 304, 313), 28: ("Prouver sans révéler", 315, 324),
+    29: ("Les mathématiques de la finance", 326, 335), 30: ("Le cerveau qui calcule", 337, 346),
+    31: ("Voyager entre les mondes", 348, 357), 32: ("Les frontières de l'intelligence artificielle", 359, 368),
 }
 
 
@@ -330,7 +333,7 @@ HEAD = """<!doctype html>
 <body{bodyattr}>
 <header class="nav"><div class="wrap">
   <a class="brand" href="{root}index.html"><span class="dot">φ</span><span>Morpho<b>Site</b></span></a>
-  <nav class="menu"><a href="{root}index.html"{cur_home}>Projets</a><a href="{root}index.html#comment">Comment lire</a><a href="{root}livre/Les_Mathematiques_des_Transformations_v8.0.pdf" target="_blank" rel="noopener">Le livre (PDF)</a><a href="https://famzak.github.io/">FamZakSites</a></nav>
+  <nav class="menu"><a href="{root}index.html"{cur_home}>Projets</a><a href="{root}index.html#comment">Comment lire</a><a href="{root}livre/{livre}" target="_blank" rel="noopener">Le livre (PDF)</a><a href="https://famzak.github.io/">FamZakSites</a></nav>
 </div></header>
 """
 
@@ -406,17 +409,20 @@ def slug_file(p):
 _PAGES = None
 
 
-def find_page(phrase):
-    """Page imprimée du livre où apparaît la phrase (page PDF − 1)."""
+def find_page(phrase, ch=None):
+    """Page imprimée du livre où apparaît la phrase (page PDF − 1), cherchée d'abord dans le chapitre ch."""
     global _PAGES
     if _PAGES is None:
         import subprocess
-        pdf = OUT / "livre" / "Les_Mathematiques_des_Transformations_v8.0.pdf"
-        if not pdf.exists():
-            pdf = OUT.parent / "Les_Mathematiques_des_Transformations_v8.0.pdf"
+        pdf = OUT / "livre" / LIVRE
         txt = subprocess.run(["pdftotext", str(pdf), "-"], capture_output=True, text=True).stdout
         _PAGES = [" ".join(p.split()) for p in txt.split("\f")]
     ph = " ".join(phrase.split())
+    if ch in CHAPTERS:
+        fin = CHAPTERS[ch + 1][1] if ch + 1 in CHAPTERS else len(_PAGES)
+        for i in range(CHAPTERS[ch][1], fin):
+            if ph in _PAGES[i]:
+                return i
     for i, p in enumerate(_PAGES):
         if ph in p:
             return i  # index 0-based = numéro de page PDF − 1 = page imprimée
@@ -431,9 +437,53 @@ def book_chip(b, ch_default):
         b = {"ch": b}
     ch = b.get("ch", ch_default)
     title, p0, pc = CHAPTERS[ch]
-    page = b.get("p") or (find_page(b["find"]) if b.get("find") else None) or (pc if b.get("cas") else p0)
+    page = b.get("p") or (find_page(b["find"], ch) if b.get("find") else None) or (pc if b.get("cas") else p0)
     label = b.get("label") or title
     return f'<span class="book">📖 Dans le livre : <b>ch. {ch}</b>, {esc(label) if not b.get("raw") else label}, p. {page}</span>'
+
+
+NIVEAUX = (("lycee", "Au lycée", "Seconde, Première, Terminale"), ("licence", "En licence", "L1 (ou prépa), L2, L3"),
+           ("master", "En master", "M1, M2 ou école d'ingénieur"))
+
+
+def render_programme(ch):
+    """Section « Au programme » : où l'on retrouve les maths du projet, du lycée au master (Station 2 du livre)."""
+    pr = PROGRAMME.get(ch)
+    if not pr or not pr.get("tables"):
+        return ""
+    blocs = []
+    for k, (cle, titre, sous) in enumerate(NIVEAUX):
+        t = pr["tables"].get(cle)
+        if not t:
+            continue
+        cols = t["cols"][1:]
+        tete = "".join(f"<th>{esc(c)}</th>" for c in cols)
+        lignes = "".join(
+            f'<tr{" class=\"ligne-morph\"" if r[0].startswith("Morphisme") else ""}><th scope="row">{esc(r[0])}</th>'
+            + "".join(f'<td data-niveau="{esc(cols[i])}">{v}</td>' for i, v in enumerate(r[1:]))
+            + "</tr>" for r in t["rows"])
+        blocs.append(f'''<details class="niveau"{" open" if k == 0 else ""}><summary>{titre} <small>{esc(sous)}</small></summary>
+<div class="prog-table"><table><thead><tr><th>Thème</th>{tete}</tr></thead><tbody>{lignes}</tbody></table></div></details>''')
+    intro = f"<p>{esc(pr['intro'])}</p>" if pr.get("intro") else ""
+    exos = []
+    for e in pr.get("exercices", []):
+        exos.append(f'''<div class="exo-sup"><div class="exo-tete"><b>Exercice {esc(e["id"])}</b> · niveau {esc(e["niveau"].lower())}</div>
+<p>{e["enonce"]}</p>
+<details><summary>Voir le corrigé</summary><p>{e["corrige"]}</p></details>
+<span class="book">📖 Dans le livre : annexe C, exercice {esc(e["id"])}, p. {e["page"]} (corrigé p. {e["page_corrige"]})</span></div>''')
+    if exos:
+        exos_html = ('<h3 class="exo-titre">Pour aller plus loin : ' + ("l'exercice" if len(exos) == 1 else "les exercices")
+                     + " de licence et de master du livre</h3>" + "".join(exos))
+    else:
+        exos_html = ""
+    return f'''<section class="programme" id="programme"><div class="qlab">Au programme</div>
+<h2>Où retrouver ces maths en cours</h2>
+<p class="answer" style="font-size:16px">Les notions de ce projet ne sont pas réservées aux ingénieurs : on les rencontre déjà en classe. Le livre les range thème par thème, du lycée au master. La ligne <b>Morphisme</b> dit, à chaque niveau, quelle structure la transformation respecte.</p>
+{intro}{"".join(blocs)}
+<p class="etiquettes">Les étiquettes sont celles du livre : <b>[T]</b> théorème précis, <b>[C]</b> correspondance établie (avec ses conditions), <b>[A]</b> analogie pour l'intuition, <b>[P]</b> état des lieux daté, « situation en 2026 », à lire avec prudence.</p>
+<span class="book">📖 Dans le livre : <b>ch. {ch}</b>, Station 2 — {esc(pr["titre"])}, p. {pr["page"]}</span>
+{exos_html}
+</section>'''
 
 
 def render_defi(ch):
@@ -515,7 +565,7 @@ def render_project(p, prev, nxt, all_projects):
     title_html = esc(p["title"])
     if p.get("em"):
         title_html = title_html.replace(esc(p["em"]), f'<em>{esc(p["em"])}</em>', 1)
-    doc = HEAD.format(title=esc(p["card"]) + " · MorphoSite", desc=esc(p["desc"]), root="../", bodyattr=f' style="--acc:{acc}"', cur_home="")
+    doc = HEAD.format(title=esc(p["card"]) + " · MorphoSite", desc=esc(p["desc"]), root="../", bodyattr=f' style="--acc:{acc}"', cur_home="", livre=LIVRE)
     doc += f'''<section class="sky"><div class="wrap hero">
 <div class="crumb"><a href="../index.html">Projets</a> › {esc(PARTS[part][0])} › Chapitre {ch}</div>
 <div class="hero-grid"><div>
@@ -535,6 +585,7 @@ def render_project(p, prev, nxt, all_projects):
 <table><thead><tr><th>Transformation</th><th>Ce qui est conservé</th><th>Ce qui change</th></tr></thead><tbody>{rows}</tbody></table>
 </section>
 {play_html}
+{render_programme(ch)}
 {render_defi(ch)}
 <div class="next">{"".join(nexts[:3])}</div>
 </main></div></div>
@@ -561,7 +612,7 @@ def render_index(projects):
         cards.append(f'''<section class="part-block" data-part="{part}" style="--pc:{pc}"><h2>{PARTS[part][0]}</h2><h3>{esc(PARTS[part][1])}</h3>
 <div class="pgrid">{"".join(items)}</div></section>''')
     filt = '<button aria-pressed="true" data-f="0">Tous</button>' + "".join(f'<button aria-pressed="false" data-f="{k}">{v[0].replace("Partie ", "")} · {esc(v[1].split(" :")[0].split(",")[0])}</button>' for k, v in PARTS.items())
-    doc = HEAD.format(title="MorphoSite · les mathématiques des transformations", desc="32 projets concrets, du thermomètre connecté au voyage vers Mars, et les mathématiques qui les font marcher.", root="", bodyattr="", cur_home=' class="cur"')
+    doc = HEAD.format(title="MorphoSite · les mathématiques des transformations", desc="32 projets concrets, du thermomètre connecté au voyage vers Mars, et les mathématiques qui les font marcher.", root="", bodyattr="", cur_home=' class="cur"', livre=LIVRE)
     total_q = sum(len(p["steps"]) for p in projects)
     doc += '<div id="famzak-mur-bandeau" hidden></div>\n'   # bandeau du mur des réussites (famzak-mur.js, chargé par le verrou)
     doc += f'''<section class="sky"><div class="wrap home-hero">
@@ -612,7 +663,7 @@ charge=Promise.all(urls.map(u=>fetch(u).then(r=>r.ok?r.text():'').catch(()=>'').
 const d=new DOMParser().parseFromString(h,'text/html'),proj=(d.title||'').split(' · ')[0];
 d.querySelectorAll('svg,script,style').forEach(n=>n.remove());
 d.querySelectorAll('p,div,h2,li,td,th,span,em').forEach(n=>n.after(' '));
-return[...d.querySelectorAll('article.step[id],section.recap[id]')].map(b=>{const h=b.querySelector('h2'),lab=b.querySelector('.qlab'),
+return[...d.querySelectorAll('article.step[id],section.recap[id],section.programme[id]')].map(b=>{const h=b.querySelector('h2'),lab=b.querySelector('.qlab'),
 x=b.textContent.replace(/\s+/g,' ').trim(),t=h?h.textContent.trim():proj;
 return{u:u+'#'+b.id,t,p:proj,l:lab?lab.textContent.trim():'',x,nt:norm(t),nx:norm(x)}})}))).then(l=>{idx=l.flat();return idx});
 return charge}
