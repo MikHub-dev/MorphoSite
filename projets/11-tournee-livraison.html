@@ -26,7 +26,7 @@
 </div><div class="hero-art"><div class="hero-emoji">🚚</div></div></div>
 </div></section>
 <div class="wrap"><div class="layout">
-<aside class="rail"><h4>Le parcours</h4><ol id="rail"><li><a href="#q1"><span class="n">1</span>Que veut-on gagner ?</a></li><li><a href="#q2"><span class="n">2</span>Les limites</a></li><li><a href="#q3"><span class="n">3</span>Où chercher ?</a></li><li><a href="#q4"><span class="n">4</span>Le meilleur plan</a></li><li><a href="#q5"><span class="n">5</span>Pourquoi c&#x27;est sûr</a></li><li><a href="#q6"><span class="n">6</span>Que vaut une heure de plus ?</a></li><li><a href="#q7"><span class="n">7</span>Une ressource en trop</a></li><li><a href="#q8"><span class="n">8</span>Le double, au fond</a></li><li><a href="#bilan"><span class="n">✓</span>Bilan</a></li></ol>
+<aside class="rail"><h4>Le parcours</h4><ol id="rail"><li><a href="#q1"><span class="n">1</span>Que veut-on gagner ?</a></li><li><a href="#q2"><span class="n">2</span>Les limites</a></li><li><a href="#q3"><span class="n">3</span>Où chercher ?</a></li><li><a href="#q4"><span class="n">4</span>Le meilleur plan</a></li><li><a href="#q5"><span class="n">5</span>Pourquoi c&#x27;est sûr</a></li><li><a href="#q6"><span class="n">6</span>Que vaut une heure de plus ?</a></li><li><a href="#q7"><span class="n">7</span>Une ressource en trop</a></li><li><a href="#q8"><span class="n">8</span>Le double, au fond</a></li><li><a href="#montage"><span class="n">9</span>Construis-le</a></li><li><a href="#bilan"><span class="n">✓</span>Bilan</a></li></ol>
 <div class="prog"><span id="progtxt"></span><div class="bar"><i id="progbar"></i></div></div></aside>
 <main>
 <article class="step" id="q1">
@@ -110,6 +110,112 @@
 </div>
 <div class="art"><svg viewBox="0 0 220 120" role="img" aria-label="schéma"><rect x="4.0" y="38" width="95.0" height="44" rx="9" fill="#121839" stroke="#5fd4f0" stroke-width="1.6"/><text x="51.5" y="64.0" fill="#eef1fb" font-size="11.5" font-family="Jost,sans-serif" text-anchor="middle">quantités x</text><path d="M102.0 60 L114.0 60" stroke="#5fd1b3" stroke-width="2.2"/><path d="M112.0 55 L119.0 60 L112.0 65Z" fill="#5fd1b3"/><text x="110.0" y="103.8" fill="#5fd1b3" font-size="11" font-family="Jost,sans-serif" text-anchor="middle">dual</text><rect x="121.0" y="38" width="95.0" height="44" rx="9" fill="#121839" stroke="#5fd4f0" stroke-width="1.6"/><text x="168.5" y="64.0" fill="#eef1fb" font-size="11.5" font-family="Jost,sans-serif" text-anchor="middle">prix p</text></svg><div class="cap">Positions et pentes</div></div>
 </article>
+<section class="step montage" id="montage">
+<div class="qhead"><div class="qnum">9</div><div><div class="qlab">Montage</div><h2>Construis-le avec une carte ESP32</h2></div></div>
+<p class="answer"><span class="genre">Maquette équivalente</span> Pas de vrais camions ici. L’équivalent est un <b>tableau de bord de décision</b> : deux potentiomètres choisissent le nombre de colis locaux x et longue distance y. L’écran dessine le polygone des plans possibles, votre plan et son profit. Le bouton montre le meilleur plan : 20 et 10, soit 1 400 €.</p>
+<div class="mt-cmd"><button type="button" data-nav="retour">◀ Retour</button><button type="button" data-nav="pause">Pause / lecture</button><button type="button" data-nav="avance">Avance ▶</button><button type="button" class="mt-plein">⤢ Agrandir</button></div>
+<div class="mt-cadre"><iframe src="../montages/11-tournee-livraison.svg" title="Montage animé, étape par étape" loading="lazy" allowfullscreen></iframe></div>
+<p class="cap">Clique sur une étape, ou fais glisser la barre orange. Au clavier, après un clic dans le montage : flèches et espace.</p>
+<details><summary>Les composants</summary><ul class="mt-comp"><li><img src="../assets/composants/esp.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Carte ESP32 à 38 broches (NodeMCU-32S ou DevKitC)</span></li><li><img src="../assets/composants/plaque.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Plaque de montage 400 points</span></li><li><img src="../assets/composants/mm.jpg" alt="" width="110" height="110" loading="lazy"><span><b>10 ×</b> Câbles de connexion mâle-mâle</span></li><li><img src="../assets/composants/mf.jpg" alt="" width="110" height="110" loading="lazy"><span><b>4 ×</b> Câbles de connexion mâle-femelle</span></li><li><img src="../assets/composants/usb.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Câble USB vers micro-USB (données)</span></li><li><img src="../assets/composants/oled.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Écran OLED 0,96&quot; I2C, 128 × 64 (SSD1306)</span></li><li><img src="../assets/composants/btn.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Bouton-poussoir à 4 broches</span></li><li><img src="../assets/composants/pot.svg" alt="" width="110" height="110" loading="lazy"><span><b>2 ×</b> Potentiomètre ajustable 10 kΩ, 3 broches en ligne</span></li></ul>
+<p class="mt-credits">Images : Espressif, Adafruit (CC BY-SA) et Raspberry Pi Foundation (CC BY-SA 4.0), recadrées et parfois recolorées ; dessins maison pour le potentiomètre et le condensateur.</p></details>
+<details><summary>Les branchements</summary><p>Les lettres et les numéros sont ceux imprimés sur la plaque. La broche 3V3 de la carte est dans la colonne 12.</p><table><thead><tr><th>De</th><th>Vers</th><th>Avec</th></tr></thead><tbody><tr><td>a12 (3V3)</td><td>ligne +</td><td>rouge</td></tr><tr><td>a25 (GND)</td><td>ligne −</td><td>noir</td></tr><tr><td>a1</td><td>ligne +</td><td>rouge</td></tr><tr><td>a2</td><td>a16 (broche 34)</td><td>jaune</td></tr><tr><td>a3</td><td>ligne −</td><td>noir</td></tr><tr><td>a5</td><td>ligne +</td><td>rouge</td></tr><tr><td>a6</td><td>a17 (broche 35)</td><td>vert</td></tr><tr><td>a7</td><td>ligne −</td><td>noir</td></tr><tr><td>a9</td><td>a18 (broche 32)</td><td>bleu</td></tr><tr><td>a11</td><td>ligne −</td><td>noir</td></tr><tr><td>ligne −</td><td>GND</td><td>noir, mâle-femelle</td></tr><tr><td>ligne +</td><td>VCC</td><td>rouge, mâle-femelle</td></tr><tr><td>a23 (broche 14)</td><td>SCL</td><td>orange, mâle-femelle</td></tr><tr><td>a22 (broche 27)</td><td>SDA</td><td>violet, mâle-femelle</td></tr></tbody></table></details>
+<details><summary>Le programme de la carte</summary><p>À installer dans Arduino IDE : cartes « esp32 » 4.0.0 ou plus, Adafruit SSD1306, Adafruit GFX. Ce programme a été compilé, mais pas encore essayé sur une vraie carte.</p>
+<div class="mt-cmd2"><button type="button" class="mt-copier">Copier le programme</button><a href="../montages/programmes/11-tournee-livraison.ino" download>Télécharger le fichier .ino</a></div><pre class="mt-code" tabindex="0">/*
+  Construire un tableau de bord de livraison (MorphoSite, projet 11)
+  Programmation linéaire : profit 40x + 60y sous deux contraintes.
+
+  Branchements :
+    3V3 -&gt; ligne +    GND -&gt; ligne -
+    Locaux x -&gt; broche 34
+    Lointains y -&gt; broche 35
+    Optimum -&gt; broche 32 (autre patte sur ligne -)
+    écran OLED : GND -&gt; ligne -, VCC -&gt; ligne +, SCL -&gt; 14, SDA -&gt; 27
+
+  À installer dans Arduino IDE : cartes « esp32 » 4.0.0 ou plus, Adafruit SSD1306, Adafruit GFX.
+*/
+
+#include &lt;Wire.h&gt;
+#include &lt;Adafruit_GFX.h&gt;
+#include &lt;Adafruit_SSD1306.h&gt;
+
+const int LOCAUX = 34;
+const int LOINTAINS = 35;
+const int OPTIMUM = 32;
+
+Adafruit_SSD1306 ecran(128, 64, &amp;Wire, -1);
+
+// Écrit une ligne de texte (21 caractères au plus) à la hauteur y.
+void ecrire(int y, const char *modele, ...) {
+  char texte[40];
+  va_list valeurs;
+  va_start(valeurs, modele);
+  vsnprintf(texte, sizeof(texte), modele, valeurs);
+  va_end(valeurs);
+  ecran.setCursor(0, y);
+  ecran.print(texte);
+}
+
+// Vrai une seule fois, quand le bouton est pressé puis relâché.
+bool appui(int broche) {
+  if (digitalRead(broche) == HIGH) return false;
+  delay(20);
+  while (digitalRead(broche) == LOW) delay(5);
+  return true;
+}
+
+void preparer() {
+  Serial.begin(115200);
+  Wire.begin(27, 14);                       // SDA, SCL
+  ecran.begin(SSD1306_SWITCHCAPVCC, 0x3C);
+  ecran.setTextColor(SSD1306_WHITE);
+  ecran.setTextWrap(false);
+  pinMode(OPTIMUM, INPUT_PULLUP);
+}
+
+const int PLACES = 40, HEURES = 30;       // x + 2y &lt;= 40  et  x + y &lt;= 30
+const int GAIN_X = 40, GAIN_Y = 60;       // euros par colis
+bool voirOptimum = false;
+
+int profit(int x, int y) { return GAIN_X * x + GAIN_Y * y; }
+bool possible(int x, int y) { return x + 2 * y &lt;= PLACES &amp;&amp; x + y &lt;= HEURES; }
+
+// Repère : x de 0 à 40, y de 0 à 24 ; le zéro est en bas à gauche.
+int ex(int x) { return x * 3 / 2; }
+int ey(int y) { return 63 - y * 2; }
+
+void setup() {
+  preparer();
+}
+
+void loop() {
+  if (appui(OPTIMUM)) voirOptimum = !voirOptimum;
+  int x = round(40.0 * analogRead(LOCAUX) / 4095);
+  int y = round(24.0 * analogRead(LOINTAINS) / 4095);
+
+  if (voirOptimum) {                      // le meilleur plan est à un coin du polygone
+    const int COINS[4][2] = {{0, 0}, {30, 0}, {0, 20}, {20, 10}};
+    x = y = 0;
+    for (auto &amp;c : COINS)
+      if (possible(c[0], c[1]) &amp;&amp; profit(c[0], c[1]) &gt; profit(x, y)) { x = c[0]; y = c[1]; }
+  }
+  ecran.clearDisplay();
+  ecran.drawLine(ex(0), ey(0), ex(30), ey(0), SSD1306_WHITE);     // les quatre côtés du polygone
+  ecran.drawLine(ex(30), ey(0), ex(20), ey(10), SSD1306_WHITE);
+  ecran.drawLine(ex(20), ey(10), ex(0), ey(20), SSD1306_WHITE);
+  ecran.drawLine(ex(0), ey(20), ex(0), ey(0), SSD1306_WHITE);
+  ecran.fillCircle(ex(x), ey(y), 3, SSD1306_WHITE);
+
+  ecrire(0, &quot;x=%d  y=%d&quot;, x, y);
+  ecran.setCursor(66, 14);  ecran.printf(&quot;place %d&quot;, PLACES - x - 2 * y);
+  ecran.setCursor(66, 24);  ecran.printf(&quot;heures %d&quot;, HEURES - x - y);
+  ecran.setCursor(66, 40);
+  if (possible(x, y)) ecran.printf(&quot;%d EUR&quot;, profit(x, y)); else ecran.print(&quot;IMPOSSIBLE&quot;);
+  if (voirOptimum) { ecran.setCursor(66, 52); ecran.print(&quot;maximum&quot;); }
+  ecran.display();
+}
+</pre></details>
+<details><summary>Formules, notions et théorèmes à chaque étape</summary><h3>Rassemble les pièces</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">nombre de pièces = Σ quantités = 21 (fils compris)</td><td data-niveau="Notion">Somme, dénombrement</td><td data-niveau="Niveau">Collège</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">U en volts, I en ampères, R en ohms</td><td data-niveau="Notion">Grandeurs et unités</td><td data-niveau="Niveau">Collège</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">Cu (fils), Si (puces)</td><td data-niveau="Notion">Symboles des éléments, conducteur et semi-conducteur</td><td data-niveau="Niveau">Collège, lycée</td></tr></tbody></table></div><h3>Étape 1 : Enfonce la carte ESP32</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">xₙ = x₁ + (n − 1) × 2,54 mm</td><td data-niveau="Notion">Suite arithmétique</td><td data-niveau="Niveau">Première</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">« être relié à » : réflexive, symétrique, transitive</td><td data-niveau="Notion">Relation d’équivalence : 5 trous reliés = une classe</td><td data-niveau="Niveau">Licence</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">deux trous reliés : U = 0 V entre eux</td><td data-niveau="Notion">Équipotentielle</td><td data-niveau="Niveau">Lycée</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">Cu : cations dans un nuage d’électrons libres</td><td data-niveau="Notion">Liaison métallique</td><td data-niveau="Niveau">Lycée</td></tr></tbody></table></div><h3>Étape 2 : Alimente les deux lignes</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">U(AC) = U(AB) + U(BC)</td><td data-niveau="Notion">Même règle que la relation de Chasles</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">V(ligne +) = 3,3 V ; V(ligne −) = 0 V</td><td data-niveau="Notion">Potentiels, choix d’une référence</td><td data-niveau="Niveau">Lycée</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">Σ I entrants = Σ I sortants</td><td data-niveau="Notion">Loi des nœuds</td><td data-niveau="Niveau">Quatrième</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">les électrons ne se créent ni ne se perdent</td><td data-niveau="Notion">Conservation de la charge</td><td data-niveau="Niveau">Lycée</td></tr></tbody></table></div><h3>Étape 3 : Pose les 2 potentiomètres</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">U = 3,3 × x, avec 0 ≤ x ≤ 1</td><td data-niveau="Notion">Fonction linéaire, proportionnalité</td><td data-niveau="Niveau">Troisième</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">N = arrondi(4 095 × U ÷ 3,3)</td><td data-niveau="Notion">Arrondi : 2¹² = 4 096 valeurs possibles</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">U = 3,3 × R₂ ÷ (R₁ + R₂)</td><td data-niveau="Notion">Pont diviseur de tension</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">cermet : céramique et métal</td><td data-niveau="Notion">Matériau composite conducteur</td><td data-niveau="Niveau">Supérieur</td></tr></tbody></table></div><h3>Étape 4 : Pose le bouton</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">appui ⟼ 0 ; relâché ⟼ 1</td><td data-niveau="Notion">Fonction à deux valeurs, variable booléenne</td><td data-niveau="Niveau">Collège, seconde</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">I = 3,3 ÷ 45 000 ≈ 73 µA</td><td data-niveau="Notion">Loi d’Ohm dans la résistance de tirage interne de la carte (45 kΩ environ)</td><td data-niveau="Niveau">Quatrième</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">électrons libres du métal</td><td data-niveau="Notion">Conducteur : le contact ferme le circuit</td><td data-niveau="Niveau">Collège</td></tr></tbody></table></div><h3>Étape 5 : Relie l’écran</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">128 × 64 = 2⁷ × 2⁶ = 2¹³ = 8 192 pixels</td><td data-niveau="Notion">Puissances de 2, produit</td><td data-niveau="Niveau">Quatrième</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">pixel = (x, y), avec 0 ≤ x ≤ 127 et 0 ≤ y ≤ 63</td><td data-niveau="Notion">Repérage dans le plan (axe y vers le bas)</td><td data-niveau="Niveau">Collège</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">un bit de donnée à chaque battement d’horloge</td><td data-niveau="Notion">Signal numérique, transmission série I2C</td><td data-niveau="Niveau">Lycée</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">couche organique : carbone, hydrogène, azote</td><td data-niveau="Notion">Molécules qui émettent de la lumière sous tension</td><td data-niveau="Niveau">Supérieur</td></tr></tbody></table></div><h3>Étape 6 : Branche le câble USB</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">3,3 ÷ 5 = 0,66 = 66 %</td><td data-niveau="Notion">Proportion, pourcentage</td><td data-niveau="Niveau">Cinquième</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">P perdue = (5 − 3,3) × I ; 0,17 W pour 100 mA</td><td data-niveau="Notion">Régulateur de la carte, effet Joule</td><td data-niveau="Niveau">Troisième, première</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">E = P × t</td><td data-niveau="Notion">Énergie électrique</td><td data-niveau="Niveau">Troisième</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">cuivre des fils, plastique de la gaine</td><td data-niveau="Notion">Conducteur et isolant</td><td data-niveau="Niveau">Collège</td></tr></tbody></table></div><h3>Étape 7 : Envoie le programme</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">x + 2y ≤ 40 et x + y ≤ 30</td><td data-niveau="Notion">Inéquations à deux inconnues, demi-plans</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">profit = 40x + 60y</td><td data-niveau="Notion">Fonction linéaire de deux variables</td><td data-niveau="Niveau">Lycée</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">optimum = un sommet du polygone</td><td data-niveau="Notion">Théorème fondamental de la programmation linéaire</td><td data-niveau="Niveau">Supérieur</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">d = v × t</td><td data-niveau="Notion">Vitesse, durée, distance</td><td data-niveau="Niveau">Cinquième</td></tr></tbody></table></div><h3>Étape 8 : Fais l’essai</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">x + 2y = 40 et x + y = 30 ⟹ x = 20, y = 10</td><td data-niveau="Notion">Système de deux équations</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">40 × 20 + 30 × 20 = 1 400</td><td data-niveau="Notion">Dualité forte : une place et une heure valent chacune 20 €</td><td data-niveau="Niveau">Supérieur</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">f convexe ⟹ minimum local = minimum global</td><td data-niveau="Notion">Convexité</td><td data-niveau="Niveau">Terminale, supérieur</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">E = P × t</td><td data-niveau="Notion">Énergie consommée</td><td data-niveau="Niveau">Troisième</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">2 C₁₂H₂₆ + 37 O₂ → 24 CO₂ + 26 H₂O</td><td data-niveau="Notion">Combustion du gazole, modélisé par du dodécane</td><td data-niveau="Niveau">Seconde, première</td></tr></tbody></table></div></details>
+</section>
 <section class="recap" id="bilan"><div class="qlab">Bilan</div><h2>Optimiser, c&#x27;est résoudre deux problèmes à la fois</h2>
 <div class="chain"><span>profit</span><em>→</em><span>contraintes</span><em>→</em><span>polygone</span><em>→</em><span>coin optimal</span><em>→</em><span>prix duaux</span></div>
 <table><thead><tr><th>Transformation</th><th>Ce qui est conservé</th><th>Ce qui change</th></tr></thead><tbody><tr><td>Primal → dual</td><td>la valeur optimale (1 400 €)</td><td>on passe des quantités aux prix</td></tr><tr><td>Relâcher une contrainte</td><td>le plan, si la ressource ne bloque pas</td><td>le profit, du montant du prix dual</td></tr><tr><td>Legendre–Fenchel</td><td>la fonction, après deux passages</td><td>l&#x27;espace : positions devient pentes</td></tr></tbody></table>
@@ -213,5 +319,6 @@ window.addEventListener('scroll',upd,{passive:true});upd();
 </script>
 <script src="../famzak-progres.js" data-site="morphosite"></script>
 <script src="../assets/defi.js"></script>
+<script src="../assets/montage.js"></script>
 </body>
 </html>

@@ -26,7 +26,7 @@
 </div><div class="hero-art"><div class="hero-emoji">🩺</div></div></div>
 </div></section>
 <div class="wrap"><div class="layout">
-<aside class="rail"><h4>Le parcours</h4><ol id="rail"><li><a href="#q1"><span class="n">1</span>Que cherche le radiologue ?</a></li><li><a href="#q2"><span class="n">2</span>Pourquoi pas les longueurs ?</a></li><li><a href="#q3"><span class="n">3</span>« Même forme », pour un topologue</a></li><li><a href="#q4"><span class="n">4</span>Compter les trous</a></li><li><a href="#q5"><span class="n">5</span>Des points, pas des formes</a></li><li><a href="#q6"><span class="n">6</span>Quand ε grandit</a></li><li><a href="#q7"><span class="n">7</span>Signal ou bruit ?</a></li><li><a href="#q8"><span class="n">8</span>Et pour la tumeur ?</a></li><li><a href="#bilan"><span class="n">✓</span>Bilan</a></li></ol>
+<aside class="rail"><h4>Le parcours</h4><ol id="rail"><li><a href="#q1"><span class="n">1</span>Que cherche le radiologue ?</a></li><li><a href="#q2"><span class="n">2</span>Pourquoi pas les longueurs ?</a></li><li><a href="#q3"><span class="n">3</span>« Même forme », pour un topologue</a></li><li><a href="#q4"><span class="n">4</span>Compter les trous</a></li><li><a href="#q5"><span class="n">5</span>Des points, pas des formes</a></li><li><a href="#q6"><span class="n">6</span>Quand ε grandit</a></li><li><a href="#q7"><span class="n">7</span>Signal ou bruit ?</a></li><li><a href="#q8"><span class="n">8</span>Et pour la tumeur ?</a></li><li><a href="#montage"><span class="n">9</span>Construis-le</a></li><li><a href="#bilan"><span class="n">✓</span>Bilan</a></li></ol>
 <div class="prog"><span id="progtxt"></span><div class="bar"><i id="progbar"></i></div></div></aside>
 <main>
 <article class="step" id="q1">
@@ -110,6 +110,135 @@
 </div>
 <div class="art"><svg viewBox="0 0 220 180" role="img" aria-label="diagramme"><line x1="14" y1="140" x2="206" y2="140" stroke="#7c85ab"/><rect x="65.0" y="112.0" width="40.0" height="28.0" rx="4" fill="#5fd1b3" opacity=".85"/><text x="85.0" y="106.0" fill="#5fd1b3" font-size="11" font-family="Jost,sans-serif" text-anchor="middle">2 boucles</text><text x="85.0" y="153.4" fill="#aab2d3" font-size="10.5" font-family="Jost,sans-serif" text-anchor="middle">tissu</text><text x="85.0" y="166.0" fill="#aab2d3" font-size="10.5" font-family="Jost,sans-serif" text-anchor="middle">sain</text><rect x="115.0" y="42.0" width="40.0" height="98.0" rx="4" fill="#f0719a" opacity=".85"/><text x="135.0" y="36.0" fill="#f0719a" font-size="11" font-family="Jost,sans-serif" text-anchor="middle">7 boucles</text><text x="135.0" y="147.1" fill="#aab2d3" font-size="10.5" font-family="Jost,sans-serif" text-anchor="middle">autour</text><text x="135.0" y="159.7" fill="#aab2d3" font-size="10.5" font-family="Jost,sans-serif" text-anchor="middle">de la</text><text x="135.0" y="172.3" fill="#aab2d3" font-size="10.5" font-family="Jost,sans-serif" text-anchor="middle">tumeur</text></svg><div class="cap">Exemple illustratif</div></div>
 </article>
+<section class="step montage" id="montage">
+<div class="qhead"><div class="qnum">9</div><div><div class="qlab">Montage</div><h2>Construis-le avec une carte ESP32</h2></div></div>
+<p class="answer"><span class="genre">Maquette équivalente</span> Il n’est pas question d’imager de vrais vaisseaux à la maison. L’équivalent est la <b>deuxième moitié de l’outil</b> : douze points déjà relevés sur une image fictive. Le potentiomètre fait grandir le rayon ε, l’écran relie les points et compte les morceaux et les boucles. Ce n’est pas un outil médical.</p>
+<div class="mt-cmd"><button type="button" data-nav="retour">◀ Retour</button><button type="button" data-nav="pause">Pause / lecture</button><button type="button" data-nav="avance">Avance ▶</button><button type="button" class="mt-plein">⤢ Agrandir</button></div>
+<div class="mt-cadre"><iframe src="../montages/07-reseau-vasculaire.svg" title="Montage animé, étape par étape" loading="lazy" allowfullscreen></iframe></div>
+<p class="cap">Clique sur une étape, ou fais glisser la barre orange. Au clavier, après un clic dans le montage : flèches et espace.</p>
+<details><summary>Les composants</summary><ul class="mt-comp"><li><img src="../assets/composants/esp.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Carte ESP32 à 38 broches (NodeMCU-32S ou DevKitC)</span></li><li><img src="../assets/composants/plaque.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Plaque de montage 400 points</span></li><li><img src="../assets/composants/mm.jpg" alt="" width="110" height="110" loading="lazy"><span><b>5 ×</b> Câbles de connexion mâle-mâle</span></li><li><img src="../assets/composants/mf.jpg" alt="" width="110" height="110" loading="lazy"><span><b>4 ×</b> Câbles de connexion mâle-femelle</span></li><li><img src="../assets/composants/usb.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Câble USB vers micro-USB (données)</span></li><li><img src="../assets/composants/oled.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Écran OLED 0,96&quot; I2C, 128 × 64 (SSD1306)</span></li><li><img src="../assets/composants/pot.svg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Potentiomètre ajustable 10 kΩ, 3 broches en ligne</span></li></ul>
+<p class="mt-credits">Images : Espressif, Adafruit (CC BY-SA) et Raspberry Pi Foundation (CC BY-SA 4.0), recadrées et parfois recolorées ; dessins maison pour le potentiomètre et le condensateur.</p></details>
+<details><summary>Les branchements</summary><p>Les lettres et les numéros sont ceux imprimés sur la plaque. La broche 3V3 de la carte est dans la colonne 12.</p><table><thead><tr><th>De</th><th>Vers</th><th>Avec</th></tr></thead><tbody><tr><td>a12 (3V3)</td><td>ligne +</td><td>rouge</td></tr><tr><td>a25 (GND)</td><td>ligne −</td><td>noir</td></tr><tr><td>a1</td><td>ligne +</td><td>rouge</td></tr><tr><td>a2</td><td>a16 (broche 34)</td><td>jaune</td></tr><tr><td>a3</td><td>ligne −</td><td>noir</td></tr><tr><td>ligne −</td><td>GND</td><td>noir, mâle-femelle</td></tr><tr><td>ligne +</td><td>VCC</td><td>rouge, mâle-femelle</td></tr><tr><td>a23 (broche 14)</td><td>SCL</td><td>vert, mâle-femelle</td></tr><tr><td>a22 (broche 27)</td><td>SDA</td><td>bleu, mâle-femelle</td></tr></tbody></table></details>
+<details><summary>Le programme de la carte</summary><p>À installer dans Arduino IDE : cartes « esp32 » 4.0.0 ou plus, Adafruit SSD1306, Adafruit GFX. Ce programme a été compilé, mais pas encore essayé sur une vraie carte.</p>
+<div class="mt-cmd2"><button type="button" class="mt-copier">Copier le programme</button><a href="../montages/programmes/07-reseau-vasculaire.ino" download>Télécharger le fichier .ino</a></div><pre class="mt-code" tabindex="0">/*
+  Construire un compteur de boucles (MorphoSite, projet 7)
+  Relie des points de plus en plus éloignés et compte morceaux et boucles (Betti 0 et 1).
+
+  Branchements :
+    3V3 -&gt; ligne +    GND -&gt; ligne -
+    Rayon ε -&gt; broche 34
+    écran OLED : GND -&gt; ligne -, VCC -&gt; ligne +, SCL -&gt; 14, SDA -&gt; 27
+
+  À installer dans Arduino IDE : cartes « esp32 » 4.0.0 ou plus, Adafruit SSD1306, Adafruit GFX.
+*/
+
+#include &lt;Wire.h&gt;
+#include &lt;Adafruit_GFX.h&gt;
+#include &lt;Adafruit_SSD1306.h&gt;
+
+const int RAYON = 34;
+
+Adafruit_SSD1306 ecran(128, 64, &amp;Wire, -1);
+
+// Écrit une ligne de texte (21 caractères au plus) à la hauteur y.
+void ecrire(int y, const char *modele, ...) {
+  char texte[40];
+  va_list valeurs;
+  va_start(valeurs, modele);
+  vsnprintf(texte, sizeof(texte), modele, valeurs);
+  va_end(valeurs);
+  ecran.setCursor(0, y);
+  ecran.print(texte);
+}
+
+void preparer() {
+  Serial.begin(115200);
+  Wire.begin(27, 14);                       // SDA, SCL
+  ecran.begin(SSD1306_SWITCHCAPVCC, 0x3C);
+  ecran.setTextColor(SSD1306_WHITE);
+  ecran.setTextWrap(false);
+}
+
+// Points fictifs relevés sur une image : un grand anneau, un petit, un point isolé.
+const int NB = 12;
+const int X[NB] = {14, 26, 42, 50, 42, 26, 14,  66, 78, 78, 66,  92};
+const int Y[NB] = {30, 18, 18, 34, 50, 52, 42,  28, 28, 40, 40,  56};
+const int PETIT_RAYON = 3, GRAND_RAYON = 20;
+
+typedef uint32_t Bits;
+bool relie[NB][NB];
+
+// Rang modulo 2 d&#x27;une liste de lignes de bits (pivot de Gauss avec OU exclusif).
+int rang(Bits lignes[][3], int n) {
+  int r = 0;
+  for (int col = 0; col &lt; 66 &amp;&amp; r &lt; n; col++) {
+    int mot = col / 32; Bits bit = (Bits)1 &lt;&lt; (col % 32);
+    int p = r;
+    while (p &lt; n &amp;&amp; !(lignes[p][mot] &amp; bit)) p++;
+    if (p == n) continue;
+    for (int m = 0; m &lt; 3; m++) std::swap(lignes[p][m], lignes[r][m]);
+    for (int i = 0; i &lt; n; i++)
+      if (i != r &amp;&amp; (lignes[i][mot] &amp; bit))
+        for (int m = 0; m &lt; 3; m++) lignes[i][m] ^= lignes[r][m];
+    r++;
+  }
+  return r;
+}
+
+int numeroArete[NB][NB];
+Bits triangles[220][3];
+
+void setup() {
+  preparer();
+  int n = 0;
+  for (int i = 0; i &lt; NB; i++)
+    for (int j = i + 1; j &lt; NB; j++) numeroArete[i][j] = n++;
+}
+
+void loop() {
+  float rayon = PETIT_RAYON + (GRAND_RAYON - PETIT_RAYON) * analogRead(RAYON) / 4095.0;
+  int aretes = 0, morceaux = NB, groupe[NB];
+  for (int i = 0; i &lt; NB; i++) groupe[i] = i;
+  for (int i = 0; i &lt; NB; i++)
+    for (int j = i + 1; j &lt; NB; j++) {
+      relie[i][j] = hypot(X[i] - X[j], Y[i] - Y[j]) &lt;= 2 * rayon;   // d(i, j) &lt;= 2 epsilon
+      if (!relie[i][j]) continue;
+      aretes++;
+      int a = groupe[i], b = groupe[j];
+      if (a != b) {
+        morceaux--;
+        for (int k = 0; k &lt; NB; k++) if (groupe[k] == b) groupe[k] = a;
+      }
+    }
+  // Un triangle est rempli quand ses trois côtés sont tracés : il bouche un trou.
+  int t = 0;
+  for (int i = 0; i &lt; NB; i++)
+    for (int j = i + 1; j &lt; NB; j++)
+      for (int k = j + 1; k &lt; NB; k++)
+        if (relie[i][j] &amp;&amp; relie[j][k] &amp;&amp; relie[i][k]) {
+          triangles[t][0] = triangles[t][1] = triangles[t][2] = 0;
+          int cotes[3] = {numeroArete[i][j], numeroArete[j][k], numeroArete[i][k]};
+          for (int c : cotes) triangles[t][c / 32] |= (Bits)1 &lt;&lt; (c % 32);
+          t++;
+        }
+  // cycles = arêtes - (points - morceaux) ; on retire les cycles bouchés par des triangles
+  int boucles = aretes - (NB - morceaux) - rang(triangles, t);
+
+  ecran.clearDisplay();
+  ecran.setCursor(0, 0);
+  ecran.printf(&quot;rayon epsilon = %.1f&quot;, rayon);
+  for (int i = 0; i &lt; NB; i++) {
+    ecran.fillCircle(X[i], Y[i], 2, SSD1306_WHITE);
+    for (int j = i + 1; j &lt; NB; j++)
+      if (relie[i][j]) ecran.drawLine(X[i], Y[i], X[j], Y[j], SSD1306_WHITE);
+  }
+  ecran.setCursor(100, 14); ecran.printf(&quot;m=%d&quot;, morceaux);   // morceaux
+  ecran.setCursor(100, 26); ecran.printf(&quot;b=%d&quot;, boucles);    // boucles
+  ecran.display();
+}
+</pre></details>
+<details><summary>Formules, notions et théorèmes à chaque étape</summary><h3>Rassemble les pièces</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">nombre de pièces = Σ quantités = 14 (fils compris)</td><td data-niveau="Notion">Somme, dénombrement</td><td data-niveau="Niveau">Collège</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">U en volts, I en ampères, R en ohms</td><td data-niveau="Notion">Grandeurs et unités</td><td data-niveau="Niveau">Collège</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">Cu (fils), Si (puces)</td><td data-niveau="Notion">Symboles des éléments, conducteur et semi-conducteur</td><td data-niveau="Niveau">Collège, lycée</td></tr></tbody></table></div><h3>Étape 1 : Enfonce la carte ESP32</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">xₙ = x₁ + (n − 1) × 2,54 mm</td><td data-niveau="Notion">Suite arithmétique</td><td data-niveau="Niveau">Première</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">« être relié à » : réflexive, symétrique, transitive</td><td data-niveau="Notion">Relation d’équivalence : 5 trous reliés = une classe</td><td data-niveau="Niveau">Licence</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">deux trous reliés : U = 0 V entre eux</td><td data-niveau="Notion">Équipotentielle</td><td data-niveau="Niveau">Lycée</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">Cu : cations dans un nuage d’électrons libres</td><td data-niveau="Notion">Liaison métallique</td><td data-niveau="Niveau">Lycée</td></tr></tbody></table></div><h3>Étape 2 : Alimente les deux lignes</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">U(AC) = U(AB) + U(BC)</td><td data-niveau="Notion">Même règle que la relation de Chasles</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">V(ligne +) = 3,3 V ; V(ligne −) = 0 V</td><td data-niveau="Notion">Potentiels, choix d’une référence</td><td data-niveau="Niveau">Lycée</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">Σ I entrants = Σ I sortants</td><td data-niveau="Notion">Loi des nœuds</td><td data-niveau="Niveau">Quatrième</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">les électrons ne se créent ni ne se perdent</td><td data-niveau="Notion">Conservation de la charge</td><td data-niveau="Niveau">Lycée</td></tr></tbody></table></div><h3>Étape 3 : Pose le potentiomètre</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">U = 3,3 × x, avec 0 ≤ x ≤ 1</td><td data-niveau="Notion">Fonction linéaire, proportionnalité</td><td data-niveau="Niveau">Troisième</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">N = arrondi(4 095 × U ÷ 3,3)</td><td data-niveau="Notion">Arrondi : 2¹² = 4 096 valeurs possibles</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">U = 3,3 × R₂ ÷ (R₁ + R₂)</td><td data-niveau="Notion">Pont diviseur de tension</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">cermet : céramique et métal</td><td data-niveau="Notion">Matériau composite conducteur</td><td data-niveau="Niveau">Supérieur</td></tr></tbody></table></div><h3>Étape 4 : Relie l’écran</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">128 × 64 = 2⁷ × 2⁶ = 2¹³ = 8 192 pixels</td><td data-niveau="Notion">Puissances de 2, produit</td><td data-niveau="Niveau">Quatrième</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">pixel = (x, y), avec 0 ≤ x ≤ 127 et 0 ≤ y ≤ 63</td><td data-niveau="Notion">Repérage dans le plan (axe y vers le bas)</td><td data-niveau="Niveau">Collège</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">un bit de donnée à chaque battement d’horloge</td><td data-niveau="Notion">Signal numérique, transmission série I2C</td><td data-niveau="Niveau">Lycée</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">couche organique : carbone, hydrogène, azote</td><td data-niveau="Notion">Molécules qui émettent de la lumière sous tension</td><td data-niveau="Niveau">Supérieur</td></tr></tbody></table></div><h3>Étape 5 : Branche le câble USB</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">3,3 ÷ 5 = 0,66 = 66 %</td><td data-niveau="Notion">Proportion, pourcentage</td><td data-niveau="Niveau">Cinquième</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">P perdue = (5 − 3,3) × I ; 0,17 W pour 100 mA</td><td data-niveau="Notion">Régulateur de la carte, effet Joule</td><td data-niveau="Niveau">Troisième, première</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">E = P × t</td><td data-niveau="Notion">Énergie électrique</td><td data-niveau="Niveau">Troisième</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">cuivre des fils, plastique de la gaine</td><td data-niveau="Notion">Conducteur et isolant</td><td data-niveau="Niveau">Collège</td></tr></tbody></table></div><h3>Étape 6 : Envoie le programme</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">relier i et j si d(i, j) ≤ 2ε</td><td data-niveau="Notion">Distance, théorème de Pythagore</td><td data-niveau="Niveau">Quatrième</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">cycles = E − V + b₀</td><td data-niveau="Notion">Graphe : nombre de cycles indépendants (formule d’Euler)</td><td data-niveau="Niveau">Supérieur</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">b₁ = E − (V − b₀) − rang ∂₂</td><td data-niveau="Notion">Homologie modulo 2, pivot de Gauss</td><td data-niveau="Niveau">Master</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">position = numéro du pixel × taille du pixel</td><td data-niveau="Notion">Échelle d’une image, proportionnalité</td><td data-niveau="Niveau">Collège</td></tr></tbody></table></div><h3>Étape 7 : Fais l’essai</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">ε₁ &lt; ε₂ ⟹ dessin(ε₁) ⊂ dessin(ε₂)</td><td data-niveau="Notion">Suite croissante d’ensembles (filtration)</td><td data-niveau="Niveau">Master</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">durée de vie = ε(mort) − ε(naissance)</td><td data-niveau="Notion">Homologie persistante</td><td data-niveau="Niveau">Master</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">π₁(cercle) = ℤ ; π₁(disque) = {0}</td><td data-niveau="Notion">Groupe fondamental</td><td data-niveau="Niveau">Master</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">une boucle brève vient souvent du bruit</td><td data-niveau="Notion">Incertitude de mesure</td><td data-niveau="Niveau">Lycée</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">hémoglobine : 4 atomes de fer Fe²⁺ par molécule</td><td data-niveau="Notion">Ce qui transporte le dioxygène dans les vaisseaux</td><td data-niveau="Niveau">Lycée, supérieur</td></tr></tbody></table></div></details>
+</section>
 <section class="recap" id="bilan"><div class="qlab">Bilan</div><h2>Lire une forme, c&#x27;est oublier les longueurs</h2>
 <div class="chain"><span>image</span><em>→</em><span>nuage de points</span><em>→</em><span>disques de rayon ε</span><em>→</em><span>boucles</span><em>→</em><span>code-barres</span><em>→</em><span>indice médical</span></div>
 <table><thead><tr><th>Transformation</th><th>Ce qui est conservé</th><th>Ce qui change</th></tr></thead><tbody><tr><td>Déformation continue</td><td>le nombre de trous</td><td>longueurs, angles, courbures</td></tr><tr><td>Espace → groupe π₁</td><td>les boucles non contractiles</td><td>on passe des formes aux nombres</td></tr><tr><td>ε qui grandit</td><td>ce qui persiste longtemps</td><td>les détails dus au bruit disparaissent</td></tr></tbody></table>
@@ -207,5 +336,6 @@ window.addEventListener('scroll',upd,{passive:true});upd();
 </script>
 <script src="../famzak-progres.js" data-site="morphosite"></script>
 <script src="../assets/defi.js"></script>
+<script src="../assets/montage.js"></script>
 </body>
 </html>

@@ -26,7 +26,7 @@
 </div><div class="hero-art"><div class="hero-emoji">🔐</div></div></div>
 </div></section>
 <div class="wrap"><div class="layout">
-<aside class="rail"><h4>Le parcours</h4><ol id="rail"><li><a href="#q1"><span class="n">1</span>Le problème</a></li><li><a href="#q2"><span class="n">2</span>L&#x27;idée du cadenas</a></li><li><a href="#q3"><span class="n">3</span>Calculer « en rond »</a></li><li><a href="#q4"><span class="n">4</span>Fabriquer les clés</a></li><li><a href="#q5"><span class="n">5</span>Chiffrer</a></li><li><a href="#q6"><span class="n">6</span>Déchiffrer</a></li><li><a href="#q7"><span class="n">7</span>Pourquoi c&#x27;est sûr</a></li><li><a href="#q8"><span class="n">8</span>Aller plus vite</a></li><li><a href="#q9"><span class="n">9</span>Signer</a></li><li><a href="#bilan"><span class="n">✓</span>Bilan</a></li></ol>
+<aside class="rail"><h4>Le parcours</h4><ol id="rail"><li><a href="#q1"><span class="n">1</span>Le problème</a></li><li><a href="#q2"><span class="n">2</span>L&#x27;idée du cadenas</a></li><li><a href="#q3"><span class="n">3</span>Calculer « en rond »</a></li><li><a href="#q4"><span class="n">4</span>Fabriquer les clés</a></li><li><a href="#q5"><span class="n">5</span>Chiffrer</a></li><li><a href="#q6"><span class="n">6</span>Déchiffrer</a></li><li><a href="#q7"><span class="n">7</span>Pourquoi c&#x27;est sûr</a></li><li><a href="#q8"><span class="n">8</span>Aller plus vite</a></li><li><a href="#q9"><span class="n">9</span>Signer</a></li><li><a href="#montage"><span class="n">10</span>Construis-le</a></li><li><a href="#bilan"><span class="n">✓</span>Bilan</a></li></ol>
 <div class="prog"><span id="progtxt"></span><div class="bar"><i id="progbar"></i></div></div></aside>
 <main>
 <article class="step" id="q1">
@@ -120,6 +120,127 @@
 </div>
 <div class="art"><svg viewBox="0 0 220 120" role="img" aria-label="schéma"><rect x="4.0" y="38" width="56.0" height="44" rx="9" fill="#121839" stroke="#5fd4f0" stroke-width="1.6"/><text x="32.0" y="64.0" fill="#eef1fb" font-size="11.5" font-family="Jost,sans-serif" text-anchor="middle">message</text><path d="M63.0 60 L75.0 60" stroke="#5fd1b3" stroke-width="2.2"/><path d="M73.0 55 L80.0 60 L73.0 65Z" fill="#5fd1b3"/><rect x="82.0" y="38" width="56.0" height="44" rx="9" fill="#121839" stroke="#5fd4f0" stroke-width="1.6"/><text x="110.0" y="50.2" fill="#eef1fb" font-size="11.5" font-family="Jost,sans-serif" text-anchor="middle">signé</text><text x="110.0" y="64.0" fill="#eef1fb" font-size="11.5" font-family="Jost,sans-serif" text-anchor="middle">(clé</text><text x="110.0" y="77.8" fill="#eef1fb" font-size="11.5" font-family="Jost,sans-serif" text-anchor="middle">privée)</text><path d="M141.0 60 L153.0 60" stroke="#5fd1b3" stroke-width="2.2"/><path d="M151.0 55 L158.0 60 L151.0 65Z" fill="#5fd1b3"/><rect x="160.0" y="38" width="56.0" height="44" rx="9" fill="#121839" stroke="#5fd4f0" stroke-width="1.6"/><text x="188.0" y="50.2" fill="#eef1fb" font-size="11.5" font-family="Jost,sans-serif" text-anchor="middle">vérifié</text><text x="188.0" y="64.0" fill="#eef1fb" font-size="11.5" font-family="Jost,sans-serif" text-anchor="middle">(clé</text><text x="188.0" y="77.8" fill="#eef1fb" font-size="11.5" font-family="Jost,sans-serif" text-anchor="middle">publique)</text></svg><div class="cap">RSA dans l&#x27;autre sens</div></div>
 </article>
+<section class="step montage" id="montage">
+<div class="qhead"><div class="qnum">10</div><div><div class="qlab">Montage</div><h2>Construis-le avec une carte ESP32</h2></div></div>
+<p class="answer"><span class="genre">Maquette équivalente</span> Voici <b>un vrai RSA, avec des nombres de jouet</b>. Le potentiomètre choisit un message de 0 à 32, le bouton fait avancer l’échange : Alice chiffre, l’espion regarde, Bob déchiffre. Avec n = 33, n’importe qui peut casser la clé : ne l’utilisez pas pour de vrais secrets.</p>
+<div class="mt-cmd"><button type="button" data-nav="retour">◀ Retour</button><button type="button" data-nav="pause">Pause / lecture</button><button type="button" data-nav="avance">Avance ▶</button><button type="button" class="mt-plein">⤢ Agrandir</button></div>
+<div class="mt-cadre"><iframe src="../montages/19-rsa.svg" title="Montage animé, étape par étape" loading="lazy" allowfullscreen></iframe></div>
+<p class="cap">Clique sur une étape, ou fais glisser la barre orange. Au clavier, après un clic dans le montage : flèches et espace.</p>
+<details><summary>Les composants</summary><ul class="mt-comp"><li><img src="../assets/composants/esp.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Carte ESP32 à 38 broches (NodeMCU-32S ou DevKitC)</span></li><li><img src="../assets/composants/plaque.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Plaque de montage 400 points</span></li><li><img src="../assets/composants/mm.jpg" alt="" width="110" height="110" loading="lazy"><span><b>8 ×</b> Câbles de connexion mâle-mâle</span></li><li><img src="../assets/composants/mf.jpg" alt="" width="110" height="110" loading="lazy"><span><b>4 ×</b> Câbles de connexion mâle-femelle</span></li><li><img src="../assets/composants/usb.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Câble USB vers micro-USB (données)</span></li><li><img src="../assets/composants/oled.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Écran OLED 0,96&quot; I2C, 128 × 64 (SSD1306)</span></li><li><img src="../assets/composants/btn.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Bouton-poussoir à 4 broches</span></li><li><img src="../assets/composants/pot.svg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Potentiomètre ajustable 10 kΩ, 3 broches en ligne</span></li><li><img src="../assets/composants/verte.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> LED verte 5 mm</span></li><li><img src="../assets/composants/r330.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Résistance 330 Ω (orange, orange, marron)</span></li></ul>
+<p class="mt-credits">Images : Espressif, Adafruit (CC BY-SA) et Raspberry Pi Foundation (CC BY-SA 4.0), recadrées et parfois recolorées ; dessins maison pour le potentiomètre et le condensateur.</p></details>
+<details><summary>Les branchements</summary><p>Les lettres et les numéros sont ceux imprimés sur la plaque. La broche 3V3 de la carte est dans la colonne 12.</p><table><thead><tr><th>De</th><th>Vers</th><th>Avec</th></tr></thead><tbody><tr><td>a12 (3V3)</td><td>ligne +</td><td>rouge</td></tr><tr><td>a25 (GND)</td><td>ligne −</td><td>noir</td></tr><tr><td>a1</td><td>ligne +</td><td>rouge</td></tr><tr><td>a2</td><td>a16 (broche 34)</td><td>jaune</td></tr><tr><td>a3</td><td>ligne −</td><td>noir</td></tr><tr><td>a5</td><td>a18 (broche 32)</td><td>vert</td></tr><tr><td>a7</td><td>ligne −</td><td>noir</td></tr><tr><td>a8</td><td>a19 (broche 33)</td><td>bleu</td></tr><tr><td>ligne −</td><td>GND</td><td>noir, mâle-femelle</td></tr><tr><td>ligne +</td><td>VCC</td><td>rouge, mâle-femelle</td></tr><tr><td>a23 (broche 14)</td><td>SCL</td><td>orange, mâle-femelle</td></tr><tr><td>a22 (broche 27)</td><td>SDA</td><td>violet, mâle-femelle</td></tr><tr><td>b9</td><td>ligne −</td><td>résistance 330 Ω (Retrouvé)</td></tr></tbody></table></details>
+<details><summary>Le programme de la carte</summary><p>À installer dans Arduino IDE : cartes « esp32 » 4.0.0 ou plus, Adafruit SSD1306, Adafruit GFX. Ce programme a été compilé, mais pas encore essayé sur une vraie carte.</p>
+<div class="mt-cmd2"><button type="button" class="mt-copier">Copier le programme</button><a href="../montages/programmes/19-rsa.ino" download>Télécharger le fichier .ino</a></div><pre class="mt-code" tabindex="0">/*
+  Construire une boîte à messages secrets RSA (MorphoSite, projet 19)
+  RSA miniature : n = 33, e = 3, d = 7. Clé jouet, aucune sécurité réelle.
+
+  Branchements :
+    3V3 -&gt; ligne +    GND -&gt; ligne -
+    Message m -&gt; broche 34
+    Étape -&gt; broche 32 (autre patte sur ligne -)
+    Retrouvé -&gt; broche 33 (puis 330 ohms vers ligne -)
+    écran OLED : GND -&gt; ligne -, VCC -&gt; ligne +, SCL -&gt; 14, SDA -&gt; 27
+
+  À installer dans Arduino IDE : cartes « esp32 » 4.0.0 ou plus, Adafruit SSD1306, Adafruit GFX.
+*/
+
+#include &lt;Wire.h&gt;
+#include &lt;Adafruit_GFX.h&gt;
+#include &lt;Adafruit_SSD1306.h&gt;
+
+const int CHOIX = 34;
+const int ETAPE = 32;
+const int RETROUVE = 33;
+
+Adafruit_SSD1306 ecran(128, 64, &amp;Wire, -1);
+
+// Écrit une ligne de texte (21 caractères au plus) à la hauteur y.
+void ecrire(int y, const char *modele, ...) {
+  char texte[40];
+  va_list valeurs;
+  va_start(valeurs, modele);
+  vsnprintf(texte, sizeof(texte), modele, valeurs);
+  va_end(valeurs);
+  ecran.setCursor(0, y);
+  ecran.print(texte);
+}
+
+// Vrai une seule fois, quand le bouton est pressé puis relâché.
+bool appui(int broche) {
+  if (digitalRead(broche) == HIGH) return false;
+  delay(20);
+  while (digitalRead(broche) == LOW) delay(5);
+  return true;
+}
+
+void preparer() {
+  Serial.begin(115200);
+  Wire.begin(27, 14);                       // SDA, SCL
+  ecran.begin(SSD1306_SWITCHCAPVCC, 0x3C);
+  ecran.setTextColor(SSD1306_WHITE);
+  ecran.setTextWrap(false);
+  pinMode(ETAPE, INPUT_PULLUP);
+  pinMode(RETROUVE, OUTPUT);
+}
+
+const int P_ = 3, Q_ = 11;            // les deux nombres premiers secrets de Bob
+const int N_ = P_ * Q_;               // 33, public
+const int PHI = (P_ - 1) * (Q_ - 1);  // 20, secret
+const int E_ = 3;                     // exposant public
+int d;                                // exposant secret, calculé au démarrage
+int etape = 0;
+
+// base puissance exposant, modulo n, par carrés successifs
+long puissance(long base, int exposant, int n) {
+  long r = 1;
+  base %= n;
+  while (exposant &gt; 0) {
+    if (exposant &amp; 1) r = r * base % n;
+    base = base * base % n;
+    exposant &gt;&gt;= 1;
+  }
+  return r;
+}
+
+void setup() {
+  preparer();
+  for (d = 1; E_ * d % PHI != 1; d++);   // l&#x27;inverse de e modulo phi : 7
+}
+
+void loop() {
+  if (appui(ETAPE)) etape = (etape + 1) % 4;
+  int m = round(32.0 * analogRead(CHOIX) / 4095);
+  long c = puissance(m, E_, N_);
+  long retour = puissance(c, d, N_);
+  digitalWrite(RETROUVE, etape == 3 &amp;&amp; retour == m);
+
+  ecran.clearDisplay();
+  if (etape == 0) {
+    ecrire(0, &quot;ALICE ecrit&quot;);
+    ecrire(20, &quot;message m = %d&quot;, m);
+    ecrire(40, &quot;cadenas de Bob :&quot;);
+    ecrire(50, &quot;n = %d, e = %d&quot;, N_, E_);
+  } else if (etape == 1) {
+    ecrire(0, &quot;ALICE chiffre&quot;);
+    ecrire(20, &quot;c = m^e mod n&quot;);
+    ecrire(32, &quot;  = %d^%d mod %d&quot;, m, E_, N_);
+    ecrire(48, &quot;c = %ld&quot;, c);
+  } else if (etape == 2) {
+    ecrire(0, &quot;L&#x27;ESPION voit&quot;);
+    ecrire(20, &quot;n=%d e=%d c=%ld&quot;, N_, E_, c);
+    ecrire(36, &quot;Il lui manque d.&quot;);
+    ecrire(48, &quot;Il faut factoriser n&quot;);
+  } else {
+    ecrire(0, &quot;BOB dechiffre&quot;);
+    ecrire(20, &quot;m = c^d mod n&quot;);
+    ecrire(32, &quot;  = %ld^%d mod %d&quot;, c, d, N_);
+    ecrire(48, &quot;m = %ld&quot;, retour);
+  }
+  ecran.display();
+}
+</pre></details>
+<details><summary>Formules, notions et théorèmes à chaque étape</summary><h3>Rassemble les pièces</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">nombre de pièces = Σ quantités = 20 (fils compris)</td><td data-niveau="Notion">Somme, dénombrement</td><td data-niveau="Niveau">Collège</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">U en volts, I en ampères, R en ohms</td><td data-niveau="Notion">Grandeurs et unités</td><td data-niveau="Niveau">Collège</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">Cu (fils), Si (puces)</td><td data-niveau="Notion">Symboles des éléments, conducteur et semi-conducteur</td><td data-niveau="Niveau">Collège, lycée</td></tr></tbody></table></div><h3>Étape 1 : Enfonce la carte ESP32</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">xₙ = x₁ + (n − 1) × 2,54 mm</td><td data-niveau="Notion">Suite arithmétique</td><td data-niveau="Niveau">Première</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">« être relié à » : réflexive, symétrique, transitive</td><td data-niveau="Notion">Relation d’équivalence : 5 trous reliés = une classe</td><td data-niveau="Niveau">Licence</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">deux trous reliés : U = 0 V entre eux</td><td data-niveau="Notion">Équipotentielle</td><td data-niveau="Niveau">Lycée</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">Cu : cations dans un nuage d’électrons libres</td><td data-niveau="Notion">Liaison métallique</td><td data-niveau="Niveau">Lycée</td></tr></tbody></table></div><h3>Étape 2 : Alimente les deux lignes</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">U(AC) = U(AB) + U(BC)</td><td data-niveau="Notion">Même règle que la relation de Chasles</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">V(ligne +) = 3,3 V ; V(ligne −) = 0 V</td><td data-niveau="Notion">Potentiels, choix d’une référence</td><td data-niveau="Niveau">Lycée</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">Σ I entrants = Σ I sortants</td><td data-niveau="Notion">Loi des nœuds</td><td data-niveau="Niveau">Quatrième</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">les électrons ne se créent ni ne se perdent</td><td data-niveau="Notion">Conservation de la charge</td><td data-niveau="Niveau">Lycée</td></tr></tbody></table></div><h3>Étape 3 : Pose le potentiomètre</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">U = 3,3 × x, avec 0 ≤ x ≤ 1</td><td data-niveau="Notion">Fonction linéaire, proportionnalité</td><td data-niveau="Niveau">Troisième</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">N = arrondi(4 095 × U ÷ 3,3)</td><td data-niveau="Notion">Arrondi : 2¹² = 4 096 valeurs possibles</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">U = 3,3 × R₂ ÷ (R₁ + R₂)</td><td data-niveau="Notion">Pont diviseur de tension</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">cermet : céramique et métal</td><td data-niveau="Notion">Matériau composite conducteur</td><td data-niveau="Niveau">Supérieur</td></tr></tbody></table></div><h3>Étape 4 : Pose le bouton</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">appui ⟼ 0 ; relâché ⟼ 1</td><td data-niveau="Notion">Fonction à deux valeurs, variable booléenne</td><td data-niveau="Niveau">Collège, seconde</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">I = 3,3 ÷ 45 000 ≈ 73 µA</td><td data-niveau="Notion">Loi d’Ohm dans la résistance de tirage interne de la carte (45 kΩ environ)</td><td data-niveau="Niveau">Quatrième</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">électrons libres du métal</td><td data-niveau="Notion">Conducteur : le contact ferme le circuit</td><td data-niveau="Niveau">Collège</td></tr></tbody></table></div><h3>Étape 5 : Pose la LED et sa résistance</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">I = (3,3 − 2,1) ÷ 330 ≈ 3,6 mA</td><td data-niveau="Notion">Équation du premier degré</td><td data-niveau="Niveau">Quatrième</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">U = R × I dans la résistance de 330 Ω</td><td data-niveau="Notion">Loi des mailles et loi d’Ohm : la résistance protège la LED</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">E = h·c ÷ λ ≈ 2,19 eV pour λ ≈ 565 nm</td><td data-niveau="Notion">Photon : l’électricité devient lumière</td><td data-niveau="Niveau">Première</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">composés de gallium (Ga, As, P…)</td><td data-niveau="Notion">Semi-conducteur ; sa composition fixe la couleur</td><td data-niveau="Niveau">Supérieur</td></tr></tbody></table></div><h3>Étape 6 : Relie l’écran</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">128 × 64 = 2⁷ × 2⁶ = 2¹³ = 8 192 pixels</td><td data-niveau="Notion">Puissances de 2, produit</td><td data-niveau="Niveau">Quatrième</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">pixel = (x, y), avec 0 ≤ x ≤ 127 et 0 ≤ y ≤ 63</td><td data-niveau="Notion">Repérage dans le plan (axe y vers le bas)</td><td data-niveau="Niveau">Collège</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">un bit de donnée à chaque battement d’horloge</td><td data-niveau="Notion">Signal numérique, transmission série I2C</td><td data-niveau="Niveau">Lycée</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">couche organique : carbone, hydrogène, azote</td><td data-niveau="Notion">Molécules qui émettent de la lumière sous tension</td><td data-niveau="Niveau">Supérieur</td></tr></tbody></table></div><h3>Étape 7 : Branche le câble USB</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">3,3 ÷ 5 = 0,66 = 66 %</td><td data-niveau="Notion">Proportion, pourcentage</td><td data-niveau="Niveau">Cinquième</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">P perdue = (5 − 3,3) × I ; 0,17 W pour 100 mA</td><td data-niveau="Notion">Régulateur de la carte, effet Joule</td><td data-niveau="Niveau">Troisième, première</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">E = P × t</td><td data-niveau="Notion">Énergie électrique</td><td data-niveau="Niveau">Troisième</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">cuivre des fils, plastique de la gaine</td><td data-niveau="Notion">Conducteur et isolant</td><td data-niveau="Niveau">Collège</td></tr></tbody></table></div><h3>Étape 8 : Envoie le programme</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">a ≡ b (mod n) ⇔ même reste dans la division par n</td><td data-niveau="Notion">Congruences</td><td data-niveau="Niveau">Terminale (maths expertes)</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">3 × 7 = 21 ≡ 1 (mod 20)</td><td data-niveau="Notion">Inverse modulaire, théorème de Bézout</td><td data-niveau="Niveau">Terminale (maths expertes)</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">mᵉᵈ ≡ m (mod n)</td><td data-niveau="Notion">Petit théorème de Fermat, théorème d’Euler</td><td data-niveau="Niveau">Terminale (maths expertes)</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">26 = 11010₂, transmis en 0 V et 3,3 V</td><td data-niveau="Notion">Signal numérique</td><td data-niveau="Niveau">Seconde</td></tr></tbody></table></div><h3>Étape 9 : Fais l’essai</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">125 = 3 × 33 + 26</td><td data-niveau="Notion">Division euclidienne</td><td data-niveau="Niveau">Sixième, terminale</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">33 = 3 × 11</td><td data-niveau="Notion">Décomposition en facteurs premiers : facile ici, hors de portée pour 600 chiffres</td><td data-niveau="Niveau">Troisième</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">ℤ/33ℤ ≅ ℤ/3ℤ × ℤ/11ℤ</td><td data-niveau="Notion">Théorème chinois des restes</td><td data-niveau="Niveau">Terminale (maths expertes), licence</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">signer : s = mᵈ ; vérifier : sᵉ ≡ m</td><td data-niveau="Notion">Signature numérique</td><td data-niveau="Niveau">Supérieur</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">une onde radio part dans toutes les directions</td><td data-niveau="Notion">Propagation : d’où le besoin de chiffrer</td><td data-niveau="Niveau">Seconde</td></tr></tbody></table></div></details>
+</section>
 <section class="recap" id="bilan"><div class="qlab">Bilan</div><h2>Un secret public, gardé par la difficulté de factoriser</h2>
 <div class="chain"><span>p, q secrets</span><em>→</em><span>n, e publics</span><em>→</em><span>chiffrer : mᵉ</span><em>→</em><span>déchiffrer : cᵈ</span><em>→</em><span>message</span></div>
 <table><thead><tr><th>Transformation</th><th>Ce qui est conservé</th><th>Ce qui change</th></tr></thead><tbody><tr><td>Chiffrer</td><td>la multiplication (morphisme)</td><td>le message devient illisible</td></tr><tr><td>Déchiffrer</td><td>le message exact (Fermat, Euler)</td><td>on revient au clair</td></tr><tr><td>Théorème chinois</td><td>le résultat</td><td>un calcul devient deux petits</td></tr><tr><td>Signer</td><td>les mêmes clés</td><td>les rôles public / privé s&#x27;inversent</td></tr></tbody></table>
@@ -220,5 +341,6 @@ window.addEventListener('scroll',upd,{passive:true});upd();
 </script>
 <script src="../famzak-progres.js" data-site="morphosite"></script>
 <script src="../assets/defi.js"></script>
+<script src="../assets/montage.js"></script>
 </body>
 </html>

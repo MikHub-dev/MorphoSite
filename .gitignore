@@ -1,2 +1,4 @@
 __pycache__/
 *.pyc
+_source/montages/out/
+_source/montages/sim/*.o

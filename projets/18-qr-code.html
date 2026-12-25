@@ -26,7 +26,7 @@
 </div><div class="hero-art"><div class="hero-emoji">🔳</div></div></div>
 </div></section>
 <div class="wrap"><div class="layout">
-<aside class="rail"><h4>Le parcours</h4><ol id="rail"><li><a href="#q1"><span class="n">1</span>Combien de bits ?</a></li><li><a href="#q2"><span class="n">2</span>Un code sans ambiguïté</a></li><li><a href="#q3"><span class="n">3</span>Faire plus court</a></li><li><a href="#q4"><span class="n">4</span>Jusqu&#x27;où compresser ?</a></li><li><a href="#q5"><span class="n">5</span>Résister aux taches</a></li><li><a href="#q6"><span class="n">6</span>Le QR code</a></li><li><a href="#q7"><span class="n">7</span>La musique en streaming</a></li><li><a href="#q8"><span class="n">8</span>Deux forces opposées</a></li><li><a href="#bilan"><span class="n">✓</span>Bilan</a></li></ol>
+<aside class="rail"><h4>Le parcours</h4><ol id="rail"><li><a href="#q1"><span class="n">1</span>Combien de bits ?</a></li><li><a href="#q2"><span class="n">2</span>Un code sans ambiguïté</a></li><li><a href="#q3"><span class="n">3</span>Faire plus court</a></li><li><a href="#q4"><span class="n">4</span>Jusqu&#x27;où compresser ?</a></li><li><a href="#q5"><span class="n">5</span>Résister aux taches</a></li><li><a href="#q6"><span class="n">6</span>Le QR code</a></li><li><a href="#q7"><span class="n">7</span>La musique en streaming</a></li><li><a href="#q8"><span class="n">8</span>Deux forces opposées</a></li><li><a href="#montage"><span class="n">9</span>Construis-le</a></li><li><a href="#bilan"><span class="n">✓</span>Bilan</a></li></ol>
 <div class="prog"><span id="progtxt"></span><div class="bar"><i id="progbar"></i></div></div></aside>
 <main>
 <article class="step" id="q1">
@@ -110,6 +110,128 @@
 </div>
 <div class="art"><svg viewBox="0 0 220 236" role="img" aria-label="schéma"><rect x="30" y="5" width="160" height="34" rx="9" fill="#121839" stroke="#5fd4f0" stroke-width="1.6"/><text x="110.0" y="26.4" fill="#eef1fb" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">message</text><line x1="110" y1="42" x2="110" y2="60" stroke="#f5a65b" stroke-width="2.2"/><path d="M104 58 L110 66 L116 58Z" fill="#f5a65b"/><rect x="30" y="69" width="160" height="34" rx="9" fill="#121839" stroke="#5fd4f0" stroke-width="1.6"/><text x="110.0" y="82.9" fill="#eef1fb" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">compressé (moins de</text><text x="110.0" y="97.9" fill="#eef1fb" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">bits)</text><line x1="110" y1="106" x2="110" y2="124" stroke="#5fd1b3" stroke-width="2.2"/><path d="M104 122 L110 130 L116 122Z" fill="#5fd1b3"/><rect x="30" y="133" width="160" height="34" rx="9" fill="#121839" stroke="#5fd4f0" stroke-width="1.6"/><text x="110.0" y="146.9" fill="#eef1fb" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">protégé (bits de</text><text x="110.0" y="161.9" fill="#eef1fb" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">contrôle)</text><line x1="110" y1="170" x2="110" y2="188" stroke="#5fd1b3" stroke-width="2.2"/><path d="M104 186 L110 194 L116 186Z" fill="#5fd1b3"/><rect x="30" y="197" width="160" height="34" rx="9" fill="#121839" stroke="#5fd4f0" stroke-width="1.6"/><text x="110.0" y="218.4" fill="#eef1fb" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">envoyé</text></svg><div class="cap">Retirer, puis rajouter autrement</div></div>
 </article>
+<section class="step montage" id="montage">
+<div class="qhead"><div class="qnum">9</div><div><div class="qlab">Montage</div><h2>Construis-le avec une carte ESP32</h2></div></div>
+<p class="answer"><span class="genre">Montage réel</span> Celui-ci est <b>un vrai générateur de QR codes</b> : l’écran affiche un code que votre téléphone lit. Un bouton change le message, l’autre agrandit une tache. Plus le message est court, plus il reste de place pour le protéger. Vous cherchez vous-même à partir de quand le téléphone ne lit plus.</p>
+<div class="mt-cmd"><button type="button" data-nav="retour">◀ Retour</button><button type="button" data-nav="pause">Pause / lecture</button><button type="button" data-nav="avance">Avance ▶</button><button type="button" class="mt-plein">⤢ Agrandir</button></div>
+<div class="mt-cadre"><iframe src="../montages/18-qr-code.svg" title="Montage animé, étape par étape" loading="lazy" allowfullscreen></iframe></div>
+<p class="cap">Clique sur une étape, ou fais glisser la barre orange. Au clavier, après un clic dans le montage : flèches et espace.</p>
+<details><summary>Les composants</summary><ul class="mt-comp"><li><img src="../assets/composants/esp.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Carte ESP32 à 38 broches (NodeMCU-32S ou DevKitC)</span></li><li><img src="../assets/composants/plaque.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Plaque de montage 400 points</span></li><li><img src="../assets/composants/mm.jpg" alt="" width="110" height="110" loading="lazy"><span><b>6 ×</b> Câbles de connexion mâle-mâle</span></li><li><img src="../assets/composants/mf.jpg" alt="" width="110" height="110" loading="lazy"><span><b>4 ×</b> Câbles de connexion mâle-femelle</span></li><li><img src="../assets/composants/usb.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Câble USB vers micro-USB (données)</span></li><li><img src="../assets/composants/oled.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Écran OLED 0,96&quot; I2C, 128 × 64 (SSD1306)</span></li><li><img src="../assets/composants/btn.jpg" alt="" width="110" height="110" loading="lazy"><span><b>2 ×</b> Bouton-poussoir à 4 broches</span></li></ul><p>Le téléphone doit pouvoir faire la mise au point de près : l’écran est petit. La lecture a été vérifiée sur l’écran simulé, pas avec un téléphone.</p>
+<p class="mt-credits">Images : Espressif, Adafruit (CC BY-SA) et Raspberry Pi Foundation (CC BY-SA 4.0), recadrées et parfois recolorées ; dessins maison pour le potentiomètre et le condensateur.</p></details>
+<details><summary>Les branchements</summary><p>Les lettres et les numéros sont ceux imprimés sur la plaque. La broche 3V3 de la carte est dans la colonne 12.</p><table><thead><tr><th>De</th><th>Vers</th><th>Avec</th></tr></thead><tbody><tr><td>a12 (3V3)</td><td>ligne +</td><td>rouge</td></tr><tr><td>a25 (GND)</td><td>ligne −</td><td>noir</td></tr><tr><td>a1</td><td>a18 (broche 32)</td><td>jaune</td></tr><tr><td>a3</td><td>ligne −</td><td>noir</td></tr><tr><td>a4</td><td>a19 (broche 33)</td><td>vert</td></tr><tr><td>a6</td><td>ligne −</td><td>noir</td></tr><tr><td>ligne −</td><td>GND</td><td>noir, mâle-femelle</td></tr><tr><td>ligne +</td><td>VCC</td><td>rouge, mâle-femelle</td></tr><tr><td>a23 (broche 14)</td><td>SCL</td><td>bleu, mâle-femelle</td></tr><tr><td>a22 (broche 27)</td><td>SDA</td><td>orange, mâle-femelle</td></tr></tbody></table></details>
+<details><summary>Le programme de la carte</summary><p>À installer dans Arduino IDE : cartes « esp32 » 4.0.0 ou plus, Adafruit SSD1306, Adafruit GFX. Ce programme a été compilé, mais pas encore essayé sur une vraie carte.</p>
+<div class="mt-cmd2"><button type="button" class="mt-copier">Copier le programme</button><a href="../montages/programmes/18-qr-code.ino" download>Télécharger le fichier .ino</a></div><pre class="mt-code" tabindex="0">/*
+  Construire un afficheur de QR codes taché (MorphoSite, projet 18)
+  Fabrique un QR code, puis y pose une tache de plus en plus grande.
+
+  Branchements :
+    3V3 -&gt; ligne +    GND -&gt; ligne -
+    Message -&gt; broche 32 (autre patte sur ligne -)
+    Tache -&gt; broche 33 (autre patte sur ligne -)
+    écran OLED : GND -&gt; ligne -, VCC -&gt; ligne +, SCL -&gt; 14, SDA -&gt; 27
+
+  À installer dans Arduino IDE : cartes « esp32 » 4.0.0 ou plus, Adafruit SSD1306, Adafruit GFX.
+*/
+
+#include &lt;Wire.h&gt;
+#include &lt;Adafruit_GFX.h&gt;
+#include &lt;Adafruit_SSD1306.h&gt;
+#include &lt;qrcode.h&gt;             // fourni avec les cartes « esp32 »
+
+const int MESSAGE = 32;
+const int TACHE = 33;
+
+Adafruit_SSD1306 ecran(128, 64, &amp;Wire, -1);
+
+// Écrit une ligne de texte (21 caractères au plus) à la hauteur y.
+void ecrire(int y, const char *modele, ...) {
+  char texte[40];
+  va_list valeurs;
+  va_start(valeurs, modele);
+  vsnprintf(texte, sizeof(texte), modele, valeurs);
+  va_end(valeurs);
+  ecran.setCursor(0, y);
+  ecran.print(texte);
+}
+
+// Vrai une seule fois, quand le bouton est pressé puis relâché.
+bool appui(int broche) {
+  if (digitalRead(broche) == HIGH) return false;
+  delay(20);
+  while (digitalRead(broche) == LOW) delay(5);
+  return true;
+}
+
+void preparer() {
+  Serial.begin(115200);
+  Wire.begin(27, 14);                       // SDA, SCL
+  ecran.begin(SSD1306_SWITCHCAPVCC, 0x3C);
+  ecran.setTextColor(SSD1306_WHITE);
+  ecran.setTextWrap(false);
+  pinMode(MESSAGE, INPUT_PULLUP);
+  pinMode(TACHE, INPUT_PULLUP);
+}
+
+const char *MESSAGES[] = {&quot;MORPHOSITE&quot;, &quot;TASSE ET DONUT&quot;, &quot;LES MATHS PARTOUT&quot;, &quot;MIKAEL PILOTE LE DRONE&quot;};
+int message = 0, tache = 0;                 // tache : côté de la tache, en carrés
+int taille = 0, abimes = 0;
+bool aRefaire = true;                       // on ne redessine que si un bouton a servi
+
+// La place est fixe (21 x 21). La bibliothèque donne au code correcteur tout ce que
+// le message laisse libre : plus le message est court, mieux il est protégé.
+const char *niveau(int lettres) {
+  return lettres &lt;= 10 ? &quot;H 30%&quot; : lettres &lt;= 16 ? &quot;Q 25%&quot; : lettres &lt;= 20 ? &quot;M 15%&quot; : &quot;L 7%&quot;;
+}
+
+// La tache part du coin en bas à droite, loin des trois grands carrés de repérage.
+bool sousLaTache(int x, int y) {
+  return x &gt;= taille - tache &amp;&amp; y &gt;= taille - tache;
+}
+
+// Appelée par la bibliothèque quand le code est prêt.
+void dessiner(esp_qrcode_handle_t code) {
+  taille = esp_qrcode_get_size(code);
+  abimes = 0;
+  int bord = (64 - 2 * taille) / 2;
+  ecran.fillRect(0, 0, 64, 64, SSD1306_WHITE);
+  for (int y = 0; y &lt; taille; y++)
+    for (int x = 0; x &lt; taille; x++) {
+      bool noir = esp_qrcode_get_module(code, x, y);
+      if (sousLaTache(x, y)) { noir = !noir; abimes++; }      // couleur inversée : carré faux
+      if (noir) ecran.fillRect(bord + 2 * x, bord + 2 * y, 2, 2, SSD1306_BLACK);
+    }
+}
+
+void setup() {
+  preparer();
+}
+
+void loop() {
+  if (appui(MESSAGE)) { message = (message + 1) % 4; aRefaire = true; }
+  if (appui(TACHE))   { tache = (tache + 1) % 10; aRefaire = true; }
+  if (!aRefaire) return;
+  aRefaire = false;
+
+  ecran.clearDisplay();
+  esp_qrcode_config_t reglages = {};
+  reglages.display_func = dessiner;
+  reglages.max_qrcode_version = 1;           // le plus petit : 21 x 21 carrés
+  reglages.qrcode_ecc_level = ESP_QRCODE_ECC_LOW;   // au moins L, plus si possible
+  esp_qrcode_generate(&amp;reglages, MESSAGES[message]);
+
+  String texte = MESSAGES[message];
+  for (int i = 0; i &lt; (int)texte.length(); i++) {            // 10 lettres par ligne
+    ecran.setCursor(68 + 6 * (i % 10), 1 + 9 * (i / 10));
+    ecran.print(texte[i]);
+  }
+  ecran.setCursor(68, 32); ecran.print(niveau(texte.length()));
+  ecran.setCursor(68, 42); ecran.printf(&quot;tache %dx%d&quot;, tache, tache);
+  ecran.setCursor(68, 54); ecran.printf(&quot;%d faux&quot;, abimes);
+  ecran.display();
+}
+</pre></details>
+<details><summary>Formules, notions et théorèmes à chaque étape</summary><h3>Rassemble les pièces</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">nombre de pièces = Σ quantités = 16 (fils compris)</td><td data-niveau="Notion">Somme, dénombrement</td><td data-niveau="Niveau">Collège</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">U en volts, I en ampères, R en ohms</td><td data-niveau="Notion">Grandeurs et unités</td><td data-niveau="Niveau">Collège</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">Cu (fils), Si (puces)</td><td data-niveau="Notion">Symboles des éléments, conducteur et semi-conducteur</td><td data-niveau="Niveau">Collège, lycée</td></tr></tbody></table></div><h3>Étape 1 : Enfonce la carte ESP32</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">xₙ = x₁ + (n − 1) × 2,54 mm</td><td data-niveau="Notion">Suite arithmétique</td><td data-niveau="Niveau">Première</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">« être relié à » : réflexive, symétrique, transitive</td><td data-niveau="Notion">Relation d’équivalence : 5 trous reliés = une classe</td><td data-niveau="Niveau">Licence</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">deux trous reliés : U = 0 V entre eux</td><td data-niveau="Notion">Équipotentielle</td><td data-niveau="Niveau">Lycée</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">Cu : cations dans un nuage d’électrons libres</td><td data-niveau="Notion">Liaison métallique</td><td data-niveau="Niveau">Lycée</td></tr></tbody></table></div><h3>Étape 2 : Alimente les deux lignes</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">U(AC) = U(AB) + U(BC)</td><td data-niveau="Notion">Même règle que la relation de Chasles</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">V(ligne +) = 3,3 V ; V(ligne −) = 0 V</td><td data-niveau="Notion">Potentiels, choix d’une référence</td><td data-niveau="Niveau">Lycée</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">Σ I entrants = Σ I sortants</td><td data-niveau="Notion">Loi des nœuds</td><td data-niveau="Niveau">Quatrième</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">les électrons ne se créent ni ne se perdent</td><td data-niveau="Notion">Conservation de la charge</td><td data-niveau="Niveau">Lycée</td></tr></tbody></table></div><h3>Étape 3 : Pose les 2 boutons</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">appui ⟼ 0 ; relâché ⟼ 1</td><td data-niveau="Notion">Fonction à deux valeurs, variable booléenne</td><td data-niveau="Niveau">Collège, seconde</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">I = 3,3 ÷ 45 000 ≈ 73 µA</td><td data-niveau="Notion">Loi d’Ohm dans la résistance de tirage interne de la carte (45 kΩ environ)</td><td data-niveau="Niveau">Quatrième</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">électrons libres du métal</td><td data-niveau="Notion">Conducteur : le contact ferme le circuit</td><td data-niveau="Niveau">Collège</td></tr></tbody></table></div><h3>Étape 4 : Relie l’écran</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">128 × 64 = 2⁷ × 2⁶ = 2¹³ = 8 192 pixels</td><td data-niveau="Notion">Puissances de 2, produit</td><td data-niveau="Niveau">Quatrième</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">pixel = (x, y), avec 0 ≤ x ≤ 127 et 0 ≤ y ≤ 63</td><td data-niveau="Notion">Repérage dans le plan (axe y vers le bas)</td><td data-niveau="Niveau">Collège</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">un bit de donnée à chaque battement d’horloge</td><td data-niveau="Notion">Signal numérique, transmission série I2C</td><td data-niveau="Niveau">Lycée</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">couche organique : carbone, hydrogène, azote</td><td data-niveau="Notion">Molécules qui émettent de la lumière sous tension</td><td data-niveau="Niveau">Supérieur</td></tr></tbody></table></div><h3>Étape 5 : Branche le câble USB</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">3,3 ÷ 5 = 0,66 = 66 %</td><td data-niveau="Notion">Proportion, pourcentage</td><td data-niveau="Niveau">Cinquième</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">P perdue = (5 − 3,3) × I ; 0,17 W pour 100 mA</td><td data-niveau="Notion">Régulateur de la carte, effet Joule</td><td data-niveau="Niveau">Troisième, première</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">E = P × t</td><td data-niveau="Notion">Énergie électrique</td><td data-niveau="Niveau">Troisième</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">cuivre des fils, plastique de la gaine</td><td data-niveau="Notion">Conducteur et isolant</td><td data-niveau="Niveau">Collège</td></tr></tbody></table></div><h3>Étape 6 : Envoie le programme</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">n bits ⟷ 2ⁿ messages</td><td data-niveau="Notion">Puissances de 2, logarithme en base 2</td><td data-niveau="Niveau">Première, terminale</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">message = polynôme ; redondance = reste de la division</td><td data-niveau="Notion">Codes de Reed-Solomon, corps fini à 256 éléments</td><td data-niveau="Niveau">Master</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">décoder ∘ encoder = id</td><td data-niveau="Notion">Injection, réciproque à gauche</td><td data-niveau="Niveau">Licence</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">clair ⟼ 0, sombre ⟼ 1</td><td data-niveau="Notion">Contraste mesuré par l’appareil photo</td><td data-niveau="Niveau">Collège</td></tr></tbody></table></div><h3>Étape 7 : Fais l’essai</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">21 × 21 = 441 carrés</td><td data-niveau="Notion">Aire d’un quadrillage</td><td data-niveau="Niveau">Collège</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">2 symboles de secours corrigent 1 symbole faux</td><td data-niveau="Notion">Distance minimale d’un code</td><td data-niveau="Niveau">Master</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">H = −Σ pᵢ log₂ pᵢ</td><td data-niveau="Notion">Entropie de Shannon : limite de la compression</td><td data-niveau="Niveau">Supérieur</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">taille image ÷ taille objet = d′ ÷ d</td><td data-niveau="Notion">Grandissement, théorème de Thalès</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">noir de carbone (C) dans l’encre d’un code imprimé</td><td data-niveau="Notion">Pigment qui absorbe la lumière</td><td data-niveau="Niveau">Collège</td></tr></tbody></table></div></details>
+</section>
 <section class="recap" id="bilan"><div class="qlab">Bilan</div><h2>Coder, c&#x27;est transformer un message pour toujours le retrouver</h2>
 <div class="chain"><span>message</span><em>→</em><span>code court (entropie)</span><em>→</em><span>code protégé (redondance)</span><em>→</em><span>transmission</span><em>→</em><span>décodage</span></div>
 <table><thead><tr><th>Transformation</th><th>Ce qui est conservé</th><th>Ce qui change</th></tr></thead><tbody><tr><td>Encoder</td><td>le message (injectif)</td><td>l&#x27;écriture : symboles devient bits</td></tr><tr><td>Compresser sans perte</td><td>tout le message</td><td>la longueur moyenne</td></tr><tr><td>Compresser avec perte</td><td>ce que l&#x27;oreille perçoit</td><td>le signal exact</td></tr><tr><td>Protéger</td><td>le message</td><td>la longueur augmente</td></tr></tbody></table>
@@ -207,5 +329,6 @@ window.addEventListener('scroll',upd,{passive:true});upd();
 </script>
 <script src="../famzak-progres.js" data-site="morphosite"></script>
 <script src="../assets/defi.js"></script>
+<script src="../assets/montage.js"></script>
 </body>
 </html>

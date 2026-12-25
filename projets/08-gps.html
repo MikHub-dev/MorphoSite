@@ -26,7 +26,7 @@
 </div><div class="hero-art"><div class="hero-emoji">🛰️</div></div></div>
 </div></section>
 <div class="wrap"><div class="layout">
-<aside class="rail"><h4>Le parcours</h4><ol id="rail"><li><a href="#q1"><span class="n">1</span>Savoir où l&#x27;on est</a></li><li><a href="#q2"><span class="n">2</span>Mesurer une distance à un satellite</a></li><li><a href="#q3"><span class="n">3</span>Une distance = une sphère</a></li><li><a href="#q4"><span class="n">4</span>Pourquoi un 4e satellite ?</a></li><li><a href="#q5"><span class="n">5</span>La précision des horloges</a></li><li><a href="#q6"><span class="n">6</span>Le temps ralentit avec la vitesse</a></li><li><a href="#q7"><span class="n">7</span>Le temps accélère loin de la Terre</a></li><li><a href="#q8"><span class="n">8</span>Comment corrige-t-on ?</a></li><li><a href="#q9"><span class="n">9</span>La « distance » de l&#x27;espace-temps</a></li><li><a href="#bilan"><span class="n">✓</span>Bilan</a></li></ol>
+<aside class="rail"><h4>Le parcours</h4><ol id="rail"><li><a href="#q1"><span class="n">1</span>Savoir où l&#x27;on est</a></li><li><a href="#q2"><span class="n">2</span>Mesurer une distance à un satellite</a></li><li><a href="#q3"><span class="n">3</span>Une distance = une sphère</a></li><li><a href="#q4"><span class="n">4</span>Pourquoi un 4e satellite ?</a></li><li><a href="#q5"><span class="n">5</span>La précision des horloges</a></li><li><a href="#q6"><span class="n">6</span>Le temps ralentit avec la vitesse</a></li><li><a href="#q7"><span class="n">7</span>Le temps accélère loin de la Terre</a></li><li><a href="#q8"><span class="n">8</span>Comment corrige-t-on ?</a></li><li><a href="#q9"><span class="n">9</span>La « distance » de l&#x27;espace-temps</a></li><li><a href="#montage"><span class="n">10</span>Construis-le</a></li><li><a href="#bilan"><span class="n">✓</span>Bilan</a></li></ol>
 <div class="prog"><span id="progtxt"></span><div class="bar"><i id="progbar"></i></div></div></aside>
 <main>
 <article class="step" id="q1">
@@ -120,6 +120,116 @@
 </div>
 <div class="art"><svg viewBox="0 0 220 118" role="img" aria-label="tableau"><text x="39.0" y="15" fill="#aab2d3" font-size="11" font-family="Jost,sans-serif" text-anchor="middle"></text><text x="109.0" y="15" fill="#aab2d3" font-size="11" font-family="Jost,sans-serif" text-anchor="middle">Espace</text><text x="179.0" y="15" fill="#aab2d3" font-size="11" font-family="Jost,sans-serif" text-anchor="middle">Espace-temps</text><rect x="5.0" y="23.0" width="68.0" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="39.0" y="41.5" fill="#d6daf0" font-size="10.5" font-family="Jost,sans-serif" text-anchor="middle">invariant</text><rect x="75.0" y="23.0" width="68.0" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="109.0" y="41.5" fill="#d6daf0" font-size="10.5" font-family="Jost,sans-serif" text-anchor="middle">distance</text><rect x="145.0" y="23.0" width="68.0" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="179.0" y="41.5" fill="#d6daf0" font-size="10.5" font-family="Jost,sans-serif" text-anchor="middle">intervalle s²</text><rect x="5.0" y="53.0" width="68.0" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="39.0" y="71.5" fill="#d6daf0" font-size="10.5" font-family="Jost,sans-serif" text-anchor="middle">symétries</text><rect x="75.0" y="53.0" width="68.0" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="109.0" y="71.5" fill="#d6daf0" font-size="10.5" font-family="Jost,sans-serif" text-anchor="middle">rotations</text><rect x="145.0" y="53.0" width="68.0" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="179.0" y="71.5" fill="#d6daf0" font-size="10.5" font-family="Jost,sans-serif" text-anchor="middle">Lorentz</text><rect x="5.0" y="83.0" width="68.0" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="39.0" y="101.5" fill="#d6daf0" font-size="10.5" font-family="Jost,sans-serif" text-anchor="middle">change</text><rect x="75.0" y="83.0" width="68.0" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="109.0" y="101.5" fill="#d6daf0" font-size="10.5" font-family="Jost,sans-serif" text-anchor="middle">orientation</text><rect x="145.0" y="83.0" width="68.0" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="179.0" y="101.5" fill="#d6daf0" font-size="10.5" font-family="Jost,sans-serif" text-anchor="middle">temps et longueurs</text></svg><div class="cap">Même idée, une dimension de plus</div></div>
 </article>
+<section class="step montage" id="montage">
+<div class="qhead"><div class="qnum">10</div><div><div class="qlab">Montage</div><h2>Construis-le avec une carte ESP32</h2></div></div>
+<p class="answer"><span class="genre">Montage réel</span> Celui-ci est <b>un vrai récepteur GPS</b>. Le module écoute les satellites et résout l’équation à quatre inconnues ; la carte affiche la position, calcule la distance depuis le départ et montre l’erreur que l’on ferait en oubliant la relativité. Il faut être dehors ou près d’une fenêtre.</p>
+<div class="mt-cmd"><button type="button" data-nav="retour">◀ Retour</button><button type="button" data-nav="pause">Pause / lecture</button><button type="button" data-nav="avance">Avance ▶</button><button type="button" class="mt-plein">⤢ Agrandir</button></div>
+<div class="mt-cadre"><iframe src="../montages/08-gps.svg" title="Montage animé, étape par étape" loading="lazy" allowfullscreen></iframe></div>
+<p class="cap">Clique sur une étape, ou fais glisser la barre orange. Au clavier, après un clic dans le montage : flèches et espace.</p>
+<details><summary>Les composants</summary><ul class="mt-comp"><li><img src="../assets/composants/esp.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Carte ESP32 à 38 broches (NodeMCU-32S ou DevKitC)</span></li><li><img src="../assets/composants/plaque.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Plaque de montage 400 points</span></li><li><img src="../assets/composants/mm.jpg" alt="" width="110" height="110" loading="lazy"><span><b>4 ×</b> Câbles de connexion mâle-mâle</span></li><li><img src="../assets/composants/mf.jpg" alt="" width="110" height="110" loading="lazy"><span><b>8 ×</b> Câbles de connexion mâle-femelle</span></li><li><img src="../assets/composants/usb.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Câble USB vers micro-USB (données)</span></li><li><img src="../assets/composants/oled.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Écran OLED 0,96&quot; I2C, 128 × 64 (SSD1306)</span></li><li><img src="../assets/composants/btn.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Bouton-poussoir à 4 broches</span></li><li><img src="../assets/composants/gps.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Module GPS série (UART, 9 600 bauds)</span></li></ul><p>Vérifiez l’embout du câble de votre module : s’il n’a pas de broches mâles, il faut un petit connecteur ou un peu de soudure. Fiez-vous aux noms VCC, GND, TXD et RXD, pas aux couleurs des fils.</p>
+<p class="mt-credits">Images : Espressif, Adafruit (CC BY-SA) et Raspberry Pi Foundation (CC BY-SA 4.0), recadrées et parfois recolorées ; dessins maison pour le potentiomètre et le condensateur.</p></details>
+<details><summary>Les branchements</summary><p>Les lettres et les numéros sont ceux imprimés sur la plaque. La broche 3V3 de la carte est dans la colonne 12.</p><table><thead><tr><th>De</th><th>Vers</th><th>Avec</th></tr></thead><tbody><tr><td>a12 (3V3)</td><td>ligne +</td><td>rouge</td></tr><tr><td>a25 (GND)</td><td>ligne −</td><td>noir</td></tr><tr><td>ligne +</td><td>VCC</td><td>rouge, mâle-femelle</td></tr><tr><td>ligne −</td><td>GND</td><td>noir, mâle-femelle</td></tr><tr><td>a21 (broche 26)</td><td>TXD</td><td>jaune, mâle-femelle</td></tr><tr><td>a20 (broche 25)</td><td>RXD</td><td>vert, mâle-femelle</td></tr><tr><td>a1</td><td>a18 (broche 32)</td><td>bleu</td></tr><tr><td>a3</td><td>ligne −</td><td>noir</td></tr><tr><td>ligne −</td><td>GND</td><td>noir, mâle-femelle</td></tr><tr><td>ligne +</td><td>VCC</td><td>rouge, mâle-femelle</td></tr><tr><td>a23 (broche 14)</td><td>SCL</td><td>orange, mâle-femelle</td></tr><tr><td>a22 (broche 27)</td><td>SDA</td><td>violet, mâle-femelle</td></tr></tbody></table></details>
+<details><summary>Le programme de la carte</summary><p>À installer dans Arduino IDE : cartes « esp32 » 4.0.0 ou plus, Adafruit SSD1306, Adafruit GFX, TinyGPSPlus. Ce programme a été compilé, mais pas encore essayé sur une vraie carte.</p>
+<div class="mt-cmd2"><button type="button" class="mt-copier">Copier le programme</button><a href="../montages/programmes/08-gps.ino" download>Télécharger le fichier .ino</a></div><pre class="mt-code" tabindex="0">/*
+  Construire un récepteur GPS (MorphoSite, projet 8)
+  Affiche la position, la distance au point de départ, puis l&#x27;erreur sans relativité.
+
+  Branchements :
+    3V3 -&gt; ligne +    GND -&gt; ligne -
+    GPS : VCC -&gt; ligne +, GND -&gt; ligne -, TXD -&gt; 26, RXD -&gt; 25
+    Page -&gt; broche 32 (autre patte sur ligne -)
+    écran OLED : GND -&gt; ligne -, VCC -&gt; ligne +, SCL -&gt; 14, SDA -&gt; 27
+
+  À installer dans Arduino IDE : cartes « esp32 » 4.0.0 ou plus, Adafruit SSD1306, Adafruit GFX, TinyGPSPlus.
+*/
+
+#include &lt;Wire.h&gt;
+#include &lt;Adafruit_GFX.h&gt;
+#include &lt;Adafruit_SSD1306.h&gt;
+#include &lt;TinyGPSPlus.h&gt;
+
+const int PAGE = 32;
+
+Adafruit_SSD1306 ecran(128, 64, &amp;Wire, -1);
+
+// Écrit une ligne de texte (21 caractères au plus) à la hauteur y.
+void ecrire(int y, const char *modele, ...) {
+  char texte[40];
+  va_list valeurs;
+  va_start(valeurs, modele);
+  vsnprintf(texte, sizeof(texte), modele, valeurs);
+  va_end(valeurs);
+  ecran.setCursor(0, y);
+  ecran.print(texte);
+}
+
+// Vrai une seule fois, quand le bouton est pressé puis relâché.
+bool appui(int broche) {
+  if (digitalRead(broche) == HIGH) return false;
+  delay(20);
+  while (digitalRead(broche) == LOW) delay(5);
+  return true;
+}
+
+void preparer() {
+  Serial.begin(115200);
+  Wire.begin(27, 14);                       // SDA, SCL
+  ecran.begin(SSD1306_SWITCHCAPVCC, 0x3C);
+  ecran.setTextColor(SSD1306_WHITE);
+  ecran.setTextWrap(false);
+  pinMode(PAGE, INPUT_PULLUP);
+}
+
+TinyGPSPlus gps;
+bool pageRelativite = false;
+bool departConnu = false;
+double latDepart, lonDepart;
+
+const double C = 299792458.0;                  // vitesse de la lumière, en m/s
+const double AVANCE_PAR_JOUR = 45.7e-6 - 7.2e-6;   // effet de la gravité moins effet de la vitesse
+
+void setup() {
+  preparer();
+  Serial2.begin(9600, SERIAL_8N1, 26, 25);     // RX = 26 (relié à TXD), TX = 25
+}
+
+void pagePosition() {
+  if (!gps.location.isValid()) {
+    ecrire(0, &quot;Recherche...&quot;);
+    ecrire(14, &quot;satellites : %d&quot;, (int)gps.satellites.value());
+    ecrire(34, &quot;Va dehors ou pres&quot;);
+    ecrire(44, &quot;d&#x27;une fenetre.&quot;);
+    return;
+  }
+  double lat = gps.location.lat(), lon = gps.location.lng();
+  if (!departConnu) { latDepart = lat; lonDepart = lon; departConnu = true; }
+  ecrire(0, &quot;lat %.5f&quot;, lat);
+  ecrire(12, &quot;lon %.5f&quot;, lon);
+  ecrire(24, &quot;satellites : %d&quot;, (int)gps.satellites.value());
+  ecrire(40, &quot;depuis le depart :&quot;);
+  ecrire(52, &quot;%.0f m&quot;, TinyGPSPlus::distanceBetween(latDepart, lonDepart, lat, lon));
+}
+
+void pageErreur() {
+  double jours = millis() / 86400000.0;
+  double metres = C * AVANCE_PAR_JOUR * jours;       // d = c x (delta t)
+  ecrire(0, &quot;Sans la relativite&quot;);
+  ecrire(14, &quot;allume : %lu s&quot;, millis() / 1000);
+  ecrire(26, &quot;erreur : %.1f m&quot;, metres);
+  ecrire(42, &quot;en un jour :&quot;);
+  ecrire(54, &quot;%.1f km&quot;, C * AVANCE_PAR_JOUR / 1000);
+}
+
+void loop() {
+  while (Serial2.available()) gps.encode(Serial2.read());
+  if (appui(PAGE)) pageRelativite = !pageRelativite;
+  ecran.clearDisplay();
+  if (pageRelativite) pageErreur(); else pagePosition();
+  ecran.display();
+}
+</pre></details>
+<details><summary>Formules, notions et théorèmes à chaque étape</summary><h3>Rassemble les pièces</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">nombre de pièces = Σ quantités = 18 (fils compris)</td><td data-niveau="Notion">Somme, dénombrement</td><td data-niveau="Niveau">Collège</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">U en volts, I en ampères, R en ohms</td><td data-niveau="Notion">Grandeurs et unités</td><td data-niveau="Niveau">Collège</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">Cu (fils), Si (puces)</td><td data-niveau="Notion">Symboles des éléments, conducteur et semi-conducteur</td><td data-niveau="Niveau">Collège, lycée</td></tr></tbody></table></div><h3>Étape 1 : Enfonce la carte ESP32</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">xₙ = x₁ + (n − 1) × 2,54 mm</td><td data-niveau="Notion">Suite arithmétique</td><td data-niveau="Niveau">Première</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">« être relié à » : réflexive, symétrique, transitive</td><td data-niveau="Notion">Relation d’équivalence : 5 trous reliés = une classe</td><td data-niveau="Niveau">Licence</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">deux trous reliés : U = 0 V entre eux</td><td data-niveau="Notion">Équipotentielle</td><td data-niveau="Niveau">Lycée</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">Cu : cations dans un nuage d’électrons libres</td><td data-niveau="Notion">Liaison métallique</td><td data-niveau="Niveau">Lycée</td></tr></tbody></table></div><h3>Étape 2 : Alimente les deux lignes</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">U(AC) = U(AB) + U(BC)</td><td data-niveau="Notion">Même règle que la relation de Chasles</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">V(ligne +) = 3,3 V ; V(ligne −) = 0 V</td><td data-niveau="Notion">Potentiels, choix d’une référence</td><td data-niveau="Niveau">Lycée</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">Σ I entrants = Σ I sortants</td><td data-niveau="Notion">Loi des nœuds</td><td data-niveau="Niveau">Quatrième</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">les électrons ne se créent ni ne se perdent</td><td data-niveau="Notion">Conservation de la charge</td><td data-niveau="Niveau">Lycée</td></tr></tbody></table></div><h3>Étape 3 : Relie le module GPS</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">d² = (x−a)² + (y−b)² + (z−c)²</td><td data-niveau="Notion">Théorème de Pythagore, équation de la sphère</td><td data-niveau="Niveau">Terminale</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">λ = c ÷ f = 3 × 10⁸ ÷ 1,575 × 10⁹ ≈ 19 cm</td><td data-niveau="Notion">Onde radio du GPS (bande L1)</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">9 600 bits par seconde</td><td data-niveau="Notion">Liaison série : débit</td><td data-niveau="Niveau">Lycée</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">SiO₂ (quartz)</td><td data-niveau="Notion">Cristal piézoélectrique : il vibre à fréquence fixe</td><td data-niveau="Niveau">Supérieur</td></tr></tbody></table></div><h3>Étape 4 : Pose le bouton</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">appui ⟼ 0 ; relâché ⟼ 1</td><td data-niveau="Notion">Fonction à deux valeurs, variable booléenne</td><td data-niveau="Niveau">Collège, seconde</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">I = 3,3 ÷ 45 000 ≈ 73 µA</td><td data-niveau="Notion">Loi d’Ohm dans la résistance de tirage interne de la carte (45 kΩ environ)</td><td data-niveau="Niveau">Quatrième</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">électrons libres du métal</td><td data-niveau="Notion">Conducteur : le contact ferme le circuit</td><td data-niveau="Niveau">Collège</td></tr></tbody></table></div><h3>Étape 5 : Relie l’écran</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">128 × 64 = 2⁷ × 2⁶ = 2¹³ = 8 192 pixels</td><td data-niveau="Notion">Puissances de 2, produit</td><td data-niveau="Niveau">Quatrième</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">pixel = (x, y), avec 0 ≤ x ≤ 127 et 0 ≤ y ≤ 63</td><td data-niveau="Notion">Repérage dans le plan (axe y vers le bas)</td><td data-niveau="Niveau">Collège</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">un bit de donnée à chaque battement d’horloge</td><td data-niveau="Notion">Signal numérique, transmission série I2C</td><td data-niveau="Niveau">Lycée</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">couche organique : carbone, hydrogène, azote</td><td data-niveau="Notion">Molécules qui émettent de la lumière sous tension</td><td data-niveau="Niveau">Supérieur</td></tr></tbody></table></div><h3>Étape 6 : Branche le câble USB</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">3,3 ÷ 5 = 0,66 = 66 %</td><td data-niveau="Notion">Proportion, pourcentage</td><td data-niveau="Niveau">Cinquième</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">P perdue = (5 − 3,3) × I ; 0,17 W pour 100 mA</td><td data-niveau="Notion">Régulateur de la carte, effet Joule</td><td data-niveau="Niveau">Troisième, première</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">E = P × t</td><td data-niveau="Notion">Énergie électrique</td><td data-niveau="Niveau">Troisième</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">cuivre des fils, plastique de la gaine</td><td data-niveau="Notion">Conducteur et isolant</td><td data-niveau="Niveau">Collège</td></tr></tbody></table></div><h3>Étape 7 : Envoie le programme</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">(x − a)² + (y − b)² + (z − c)² = r²</td><td data-niveau="Notion">Équation de la sphère</td><td data-niveau="Niveau">Terminale</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">4 équations, 4 inconnues</td><td data-niveau="Notion">Système : x, y, z et le décalage d’horloge</td><td data-niveau="Niveau">Supérieur</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">d = c × Δt = 3 × 10⁸ × 0,067 ≈ 20 200 km</td><td data-niveau="Notion">Vitesse, durée, distance</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">γ = 1 ÷ √(1 − v²/c²)</td><td data-niveau="Notion">Relativité restreinte : − 7,2 µs par jour</td><td data-niveau="Niveau">Terminale, supérieur</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">+ 45,7 µs par jour en altitude</td><td data-niveau="Notion">Relativité générale</td><td data-niveau="Niveau">Supérieur</td></tr></tbody></table></div><h3>Étape 8 : Fais l’essai</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">2 sphères ∩ = cercle ; 3 sphères ∩ = 2 points</td><td data-niveau="Notion">Intersections dans l’espace</td><td data-niveau="Niveau">Terminale</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">distance sur la sphère, rayon 6 372 km</td><td data-niveau="Notion">Trigonométrie sphérique</td><td data-niveau="Niveau">Supérieur</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">3 × 10⁸ × 38,5 × 10⁻⁶ ≈ 11 500 m par jour</td><td data-niveau="Notion">Propagation d’une erreur d’horloge</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">s² = c²t² − x² − y² − z²</td><td data-niveau="Notion">Intervalle d’espace-temps, transformation de Lorentz</td><td data-niveau="Niveau">Supérieur</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">atomes de rubidium ou de césium</td><td data-niveau="Notion">Transition électronique très stable : horloge des satellites</td><td data-niveau="Niveau">Supérieur</td></tr></tbody></table></div></details>
+</section>
 <section class="recap" id="bilan"><div class="qlab">Bilan</div><h2>Un GPS, c&#x27;est de la géométrie… et de la relativité</h2>
 <div class="chain"><span>heure d&#x27;émission</span><em>→</em><span>durée du trajet</span><em>→</em><span>distances</span><em>→</em><span>sphères</span><em>→</em><span>position</span><em>→</em><span>correction relativiste</span></div>
 <table><thead><tr><th>Transformation</th><th>Ce qui est conservé</th><th>Ce qui change</th></tr></thead><tbody><tr><td>Durée → distance</td><td>l&#x27;ordre des distances</td><td>l&#x27;unité : secondes devient mètres</td></tr><tr><td>Distances → position</td><td>la géométrie de l&#x27;espace</td><td>on résout un système</td></tr><tr><td>Changement d&#x27;observateur</td><td>l&#x27;intervalle d&#x27;espace-temps</td><td>durées et longueurs séparées</td></tr><tr><td>Correction au sol</td><td>la cadence en orbite</td><td>la fréquence réglée avant le lancement</td></tr></tbody></table>
@@ -217,5 +327,6 @@ window.addEventListener('scroll',upd,{passive:true});upd();
 </script>
 <script src="../famzak-progres.js" data-site="morphosite"></script>
 <script src="../assets/defi.js"></script>
+<script src="../assets/montage.js"></script>
 </body>
 </html>

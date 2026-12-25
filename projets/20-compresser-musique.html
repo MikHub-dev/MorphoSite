@@ -26,7 +26,7 @@
 </div><div class="hero-art"><div class="hero-emoji">🎧</div></div></div>
 </div></section>
 <div class="wrap"><div class="layout">
-<aside class="rail"><h4>Le parcours</h4><ol id="rail"><li><a href="#q1"><span class="n">1</span>C&#x27;est quoi un son ?</a></li><li><a href="#q2"><span class="n">2</span>Un mélange de notes</a></li><li><a href="#q3"><span class="n">3</span>Démêler le mélange</a></li><li><a href="#q4"><span class="n">4</span>Ce que l&#x27;oreille ignore</a></li><li><a href="#q5"><span class="n">5</span>Dix fois plus léger</a></li><li><a href="#q6"><span class="n">6</span>Peut-on revenir en arrière ?</a></li><li><a href="#q7"><span class="n">7</span>Les filtres et l&#x27;écho</a></li><li><a href="#q8"><span class="n">8</span>Et les images ?</a></li><li><a href="#bilan"><span class="n">✓</span>Bilan</a></li></ol>
+<aside class="rail"><h4>Le parcours</h4><ol id="rail"><li><a href="#q1"><span class="n">1</span>C&#x27;est quoi un son ?</a></li><li><a href="#q2"><span class="n">2</span>Un mélange de notes</a></li><li><a href="#q3"><span class="n">3</span>Démêler le mélange</a></li><li><a href="#q4"><span class="n">4</span>Ce que l&#x27;oreille ignore</a></li><li><a href="#q5"><span class="n">5</span>Dix fois plus léger</a></li><li><a href="#q6"><span class="n">6</span>Peut-on revenir en arrière ?</a></li><li><a href="#q7"><span class="n">7</span>Les filtres et l&#x27;écho</a></li><li><a href="#q8"><span class="n">8</span>Et les images ?</a></li><li><a href="#montage"><span class="n">9</span>Construis-le</a></li><li><a href="#bilan"><span class="n">✓</span>Bilan</a></li></ol>
 <div class="prog"><span id="progtxt"></span><div class="bar"><i id="progbar"></i></div></div></aside>
 <main>
 <article class="step" id="q1">
@@ -110,6 +110,124 @@
 </div>
 <div class="art"><svg viewBox="0 0 220 130" role="img" aria-label="illustration"><text x="22.0" y="70" font-size="40" text-anchor="middle" fill="#eef1fb" font-family="Jost,sans-serif">🖼️</text><text x="22.0" y="107.8" fill="#aab2d3" font-size="11" font-family="Jost,sans-serif" text-anchor="middle">photo</text><text x="66.0" y="66" fill="#c4b5fd" font-size="26" font-family="Jost,sans-serif" text-anchor="middle">→</text><text x="110.0" y="64" font-size="16" text-anchor="middle" fill="#eef1fb" font-family="Jost,sans-serif">8×8</text><text x="110.0" y="107.8" fill="#aab2d3" font-size="11" font-family="Jost,sans-serif" text-anchor="middle">motifs</text><text x="154.0" y="66" fill="#c4b5fd" font-size="26" font-family="Jost,sans-serif" text-anchor="middle">→</text><text x="198.0" y="64" font-size="16" text-anchor="middle" fill="#eef1fb" font-family="Jost,sans-serif">JPEG</text><text x="198.0" y="107.8" fill="#aab2d3" font-size="11" font-family="Jost,sans-serif" text-anchor="middle">allégée</text></svg><div class="cap">La même idée pour les images</div></div>
 </article>
+<section class="step montage" id="montage">
+<div class="qhead"><div class="qnum">9</div><div><div class="qlab">Montage</div><h2>Construis-le avec une carte ESP32</h2></div></div>
+<p class="answer"><span class="genre">Version réduite</span> Coder un vrai fichier MP3 demande plus que cette carte. Voici <b>son principe, en direct et pour de vrai</b> : le micro écoute, la transformée de Fourier sépare les fréquences, et le potentiomètre fixe le seuil sous lequel on jette. L’écran indique la part de raies gardées.</p>
+<div class="mt-cmd"><button type="button" data-nav="retour">◀ Retour</button><button type="button" data-nav="pause">Pause / lecture</button><button type="button" data-nav="avance">Avance ▶</button><button type="button" class="mt-plein">⤢ Agrandir</button></div>
+<div class="mt-cadre"><iframe src="../montages/20-compresser-musique.svg" title="Montage animé, étape par étape" loading="lazy" allowfullscreen></iframe></div>
+<p class="cap">Clique sur une étape, ou fais glisser la barre orange. Au clavier, après un clic dans le montage : flèches et espace.</p>
+<details><summary>Les composants</summary><ul class="mt-comp"><li><img src="../assets/composants/esp.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Carte ESP32 à 38 broches (NodeMCU-32S ou DevKitC)</span></li><li><img src="../assets/composants/plaque.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Plaque de montage 400 points</span></li><li><img src="../assets/composants/mm.jpg" alt="" width="110" height="110" loading="lazy"><span><b>5 ×</b> Câbles de connexion mâle-mâle</span></li><li><img src="../assets/composants/mf.jpg" alt="" width="110" height="110" loading="lazy"><span><b>7 ×</b> Câbles de connexion mâle-femelle</span></li><li><img src="../assets/composants/usb.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Câble USB vers micro-USB (données)</span></li><li><img src="../assets/composants/oled.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Écran OLED 0,96&quot; I2C, 128 × 64 (SSD1306)</span></li><li><img src="../assets/composants/pot.svg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Potentiomètre ajustable 10 kΩ, 3 broches en ligne</span></li><li><img src="../assets/composants/mic.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Micro amplifié MAX4466</span></li></ul><p>Le module micro est vendu avec un connecteur à souder : un adulte s’en charge (trois points de soudure).</p>
+<p class="mt-credits">Images : Espressif, Adafruit (CC BY-SA) et Raspberry Pi Foundation (CC BY-SA 4.0), recadrées et parfois recolorées ; dessins maison pour le potentiomètre et le condensateur.</p></details>
+<details><summary>Les branchements</summary><p>Les lettres et les numéros sont ceux imprimés sur la plaque. La broche 3V3 de la carte est dans la colonne 12.</p><table><thead><tr><th>De</th><th>Vers</th><th>Avec</th></tr></thead><tbody><tr><td>a12 (3V3)</td><td>ligne +</td><td>rouge</td></tr><tr><td>a25 (GND)</td><td>ligne −</td><td>noir</td></tr><tr><td>a16 (broche 34)</td><td>OUT</td><td>jaune, mâle-femelle</td></tr><tr><td>ligne −</td><td>GND</td><td>noir, mâle-femelle</td></tr><tr><td>ligne +</td><td>VCC</td><td>rouge, mâle-femelle</td></tr><tr><td>a1</td><td>ligne +</td><td>rouge</td></tr><tr><td>a2</td><td>a17 (broche 35)</td><td>vert</td></tr><tr><td>a3</td><td>ligne −</td><td>noir</td></tr><tr><td>ligne −</td><td>GND</td><td>noir, mâle-femelle</td></tr><tr><td>ligne +</td><td>VCC</td><td>rouge, mâle-femelle</td></tr><tr><td>a23 (broche 14)</td><td>SCL</td><td>bleu, mâle-femelle</td></tr><tr><td>a22 (broche 27)</td><td>SDA</td><td>orange, mâle-femelle</td></tr></tbody></table></details>
+<details><summary>Le programme de la carte</summary><p>À installer dans Arduino IDE : cartes « esp32 » 4.0.0 ou plus, Adafruit SSD1306, Adafruit GFX. Ce programme a été compilé, mais pas encore essayé sur une vraie carte.</p>
+<div class="mt-cmd2"><button type="button" class="mt-copier">Copier le programme</button><a href="../montages/programmes/20-compresser-musique.ino" download>Télécharger le fichier .ino</a></div><pre class="mt-code" tabindex="0">/*
+  Construire un analyseur de sons façon MP3 (MorphoSite, projet 20)
+  Écoute 32 ms de son, calcule son spectre (FFT) et ne garde que les raies fortes.
+
+  Branchements :
+    3V3 -&gt; ligne +    GND -&gt; ligne -
+    Micro -&gt; broche 34 (OUT), VCC -&gt; ligne +, GND -&gt; ligne -
+    Seuil -&gt; broche 35
+    écran OLED : GND -&gt; ligne -, VCC -&gt; ligne +, SCL -&gt; 14, SDA -&gt; 27
+
+  À installer dans Arduino IDE : cartes « esp32 » 4.0.0 ou plus, Adafruit SSD1306, Adafruit GFX.
+*/
+
+#include &lt;Wire.h&gt;
+#include &lt;Adafruit_GFX.h&gt;
+#include &lt;Adafruit_SSD1306.h&gt;
+
+const int MICRO = 34;
+const int SEUIL = 35;
+
+Adafruit_SSD1306 ecran(128, 64, &amp;Wire, -1);
+
+// Écrit une ligne de texte (21 caractères au plus) à la hauteur y.
+void ecrire(int y, const char *modele, ...) {
+  char texte[40];
+  va_list valeurs;
+  va_start(valeurs, modele);
+  vsnprintf(texte, sizeof(texte), modele, valeurs);
+  va_end(valeurs);
+  ecran.setCursor(0, y);
+  ecran.print(texte);
+}
+
+void preparer() {
+  Serial.begin(115200);
+  Wire.begin(27, 14);                       // SDA, SCL
+  ecran.begin(SSD1306_SWITCHCAPVCC, 0x3C);
+  ecran.setTextColor(SSD1306_WHITE);
+  ecran.setTextWrap(false);
+}
+
+const int N = 256;                    // nombre de mesures (puissance de 2)
+const int FREQUENCE = 8000;           // mesures par seconde : on voit jusqu&#x27;à 4 000 Hz
+float re[N], im[N];
+
+void ecouter() {
+  unsigned long prochain = micros();
+  float moyenne = 0;
+  for (int i = 0; i &lt; N; i++) {
+    while ((long)(micros() - prochain) &lt; 0) { }
+    prochain += 1000000 / FREQUENCE;
+    re[i] = analogRead(MICRO) * 3.3 / 4095;
+    im[i] = 0;
+    moyenne += re[i] / N;
+  }
+  for (int i = 0; i &lt; N; i++)         // on centre, puis on adoucit les bords
+    re[i] = (re[i] - moyenne) * (0.5 - 0.5 * cos(TWO_PI * i / N));
+}
+
+// Transformée de Fourier rapide (Cooley-Tukey).
+void fourier() {
+  for (int i = 1, j = 0; i &lt; N; i++) {
+    int bit = N &gt;&gt; 1;
+    for (; j &amp; bit; bit &gt;&gt;= 1) j ^= bit;
+    j ^= bit;
+    if (i &lt; j) { std::swap(re[i], re[j]); std::swap(im[i], im[j]); }
+  }
+  for (int long_ = 2; long_ &lt;= N; long_ &lt;&lt;= 1)
+    for (int i = 0; i &lt; N; i += long_)
+      for (int k = 0; k &lt; long_ / 2; k++) {
+        float a = -TWO_PI * k / long_, c = cos(a), s = sin(a);
+        int p = i + k, q = p + long_ / 2;
+        float x = re[q] * c - im[q] * s, y = re[q] * s + im[q] * c;
+        re[q] = re[p] - x; im[q] = im[p] - y;
+        re[p] += x;        im[p] += y;
+      }
+}
+
+void setup() {
+  preparer();
+}
+
+void loop() {
+  ecouter();
+  fourier();
+  float force[N / 2], maxi = 0;
+  int forte = 1;
+  force[0] = 0;
+  for (int k = 1; k &lt; N / 2; k++) {
+    force[k] = 4 * sqrt(re[k] * re[k] + im[k] * im[k]) / N;    // amplitude en volts
+    if (force[k] &gt; maxi) { maxi = force[k]; forte = k; }
+  }
+  float seuil = analogRead(SEUIL) / 4095.0 * maxi;
+  int gardees = 0;
+  ecran.clearDisplay();
+  for (int k = 1; k &lt; N / 2; k++) {
+    int h = maxi &gt; 0.02 ? 40 * force[k] / maxi : 0;
+    if (h &gt; 0 &amp;&amp; force[k] &gt;= seuil) { ecran.drawFastVLine(k, 63 - h, h, SSD1306_WHITE); gardees++; }
+    else if (h &gt; 0) ecran.drawPixel(k, 63 - h, SSD1306_WHITE);  // raie jetée : un simple point
+  }
+  for (int x = 0; x &lt; 128; x += 4) ecran.drawPixel(x, 63 - 40 * seuil / max(maxi, 0.001f), SSD1306_WHITE);
+  ecrire(0, &quot;forte : %d Hz&quot;, forte * FREQUENCE / N);
+  ecrire(10, &quot;gardees : %d sur %d&quot;, gardees, N / 2);
+  ecran.display();
+}
+</pre></details>
+<details><summary>Formules, notions et théorèmes à chaque étape</summary><h3>Rassemble les pièces</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">nombre de pièces = Σ quantités = 18 (fils compris)</td><td data-niveau="Notion">Somme, dénombrement</td><td data-niveau="Niveau">Collège</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">U en volts, I en ampères, R en ohms</td><td data-niveau="Notion">Grandeurs et unités</td><td data-niveau="Niveau">Collège</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">Cu (fils), Si (puces)</td><td data-niveau="Notion">Symboles des éléments, conducteur et semi-conducteur</td><td data-niveau="Niveau">Collège, lycée</td></tr></tbody></table></div><h3>Étape 1 : Enfonce la carte ESP32</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">xₙ = x₁ + (n − 1) × 2,54 mm</td><td data-niveau="Notion">Suite arithmétique</td><td data-niveau="Niveau">Première</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">« être relié à » : réflexive, symétrique, transitive</td><td data-niveau="Notion">Relation d’équivalence : 5 trous reliés = une classe</td><td data-niveau="Niveau">Licence</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">deux trous reliés : U = 0 V entre eux</td><td data-niveau="Notion">Équipotentielle</td><td data-niveau="Niveau">Lycée</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">Cu : cations dans un nuage d’électrons libres</td><td data-niveau="Notion">Liaison métallique</td><td data-niveau="Niveau">Lycée</td></tr></tbody></table></div><h3>Étape 2 : Alimente les deux lignes</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">U(AC) = U(AB) + U(BC)</td><td data-niveau="Notion">Même règle que la relation de Chasles</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">V(ligne +) = 3,3 V ; V(ligne −) = 0 V</td><td data-niveau="Notion">Potentiels, choix d’une référence</td><td data-niveau="Niveau">Lycée</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">Σ I entrants = Σ I sortants</td><td data-niveau="Notion">Loi des nœuds</td><td data-niveau="Niveau">Quatrième</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">les électrons ne se créent ni ne se perdent</td><td data-niveau="Notion">Conservation de la charge</td><td data-niveau="Niveau">Lycée</td></tr></tbody></table></div><h3>Étape 3 : Relie le micro</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">s(t) = A × sin(2π f t)</td><td data-niveau="Notion">Fonction sinus, période T = 1 ÷ f</td><td data-niveau="Niveau">Première</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">U = 1,65 + variation du son</td><td data-niveau="Notion">Le micro transforme une pression en tension autour de 1,65 V</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">film polymère chargé (électret)</td><td data-niveau="Notion">Isolant qui garde sa charge électrique</td><td data-niveau="Niveau">Supérieur</td></tr></tbody></table></div><h3>Étape 4 : Pose le potentiomètre</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">U = 3,3 × x, avec 0 ≤ x ≤ 1</td><td data-niveau="Notion">Fonction linéaire, proportionnalité</td><td data-niveau="Niveau">Troisième</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">N = arrondi(4 095 × U ÷ 3,3)</td><td data-niveau="Notion">Arrondi : 2¹² = 4 096 valeurs possibles</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">U = 3,3 × R₂ ÷ (R₁ + R₂)</td><td data-niveau="Notion">Pont diviseur de tension</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">cermet : céramique et métal</td><td data-niveau="Notion">Matériau composite conducteur</td><td data-niveau="Niveau">Supérieur</td></tr></tbody></table></div><h3>Étape 5 : Relie l’écran</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">128 × 64 = 2⁷ × 2⁶ = 2¹³ = 8 192 pixels</td><td data-niveau="Notion">Puissances de 2, produit</td><td data-niveau="Niveau">Quatrième</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">pixel = (x, y), avec 0 ≤ x ≤ 127 et 0 ≤ y ≤ 63</td><td data-niveau="Notion">Repérage dans le plan (axe y vers le bas)</td><td data-niveau="Niveau">Collège</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">un bit de donnée à chaque battement d’horloge</td><td data-niveau="Notion">Signal numérique, transmission série I2C</td><td data-niveau="Niveau">Lycée</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">couche organique : carbone, hydrogène, azote</td><td data-niveau="Notion">Molécules qui émettent de la lumière sous tension</td><td data-niveau="Niveau">Supérieur</td></tr></tbody></table></div><h3>Étape 6 : Branche le câble USB</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">3,3 ÷ 5 = 0,66 = 66 %</td><td data-niveau="Notion">Proportion, pourcentage</td><td data-niveau="Niveau">Cinquième</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">P perdue = (5 − 3,3) × I ; 0,17 W pour 100 mA</td><td data-niveau="Notion">Régulateur de la carte, effet Joule</td><td data-niveau="Niveau">Troisième, première</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">E = P × t</td><td data-niveau="Notion">Énergie électrique</td><td data-niveau="Niveau">Troisième</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">cuivre des fils, plastique de la gaine</td><td data-niveau="Notion">Conducteur et isolant</td><td data-niveau="Niveau">Collège</td></tr></tbody></table></div><h3>Étape 7 : Envoie le programme</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">s(t) = Σ Aₖ sin(2π fₖ t)</td><td data-niveau="Notion">Décomposition en sinusoïdes</td><td data-niveau="Niveau">Première, supérieur</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">256 × log₂ 256 = 2 048 opérations au lieu de 65 536</td><td data-niveau="Notion">Algorithme FFT</td><td data-niveau="Niveau">Supérieur</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">force = √(re² + im²)</td><td data-niveau="Notion">Module d’un nombre complexe</td><td data-niveau="Niveau">Terminale (maths expertes)</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">f max = 8 000 ÷ 2 = 4 000 Hz</td><td data-niveau="Notion">Théorème de Nyquist-Shannon</td><td data-niveau="Niveau">Supérieur</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">Δf = 8 000 ÷ 256 = 31,25 Hz</td><td data-niveau="Notion">Résolution en fréquence</td><td data-niveau="Niveau">Supérieur</td></tr></tbody></table></div><h3>Étape 8 : Fais l’essai</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">part gardée = raies gardées ÷ 128</td><td data-niveau="Notion">Proportion, compression avec perte</td><td data-niveau="Niveau">Collège</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">T = 1 ÷ f = 1 ÷ 440 ≈ 2,3 ms</td><td data-niveau="Notion">Période et fréquence, inverse</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">λ = v ÷ f = 340 ÷ 440 ≈ 0,77 m</td><td data-niveau="Notion">Longueur d’onde d’un son</td><td data-niveau="Niveau">Seconde, première</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">un son fort cache un son faible proche</td><td data-niveau="Notion">Masquage auditif</td><td data-niveau="Niveau">Première</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">molécules N₂ et O₂</td><td data-niveau="Notion">Le son est une vibration des molécules de l’air</td><td data-niveau="Niveau">Cinquième, seconde</td></tr></tbody></table></div></details>
+</section>
 <section class="recap" id="bilan"><div class="qlab">Bilan</div><h2>Changer de point de vue pour savoir quoi jeter</h2>
 <div class="chain"><span>son</span><em>→</em><span>fréquences</span><em>→</em><span>tri par l&#x27;oreille</span><em>→</em><span>fichier MP3</span><em>→</em><span>son ≈</span></div>
 <table><thead><tr><th>Transformation</th><th>Ce qui est conservé</th><th>Ce qui change</th></tr></thead><tbody><tr><td>Transformée de Fourier</td><td>toute l&#x27;information</td><td>le temps devient fréquence</td></tr><tr><td>Masquage</td><td>ce que l&#x27;oreille entend</td><td>les sons inaudibles disparaissent</td></tr><tr><td>Convolution → produit</td><td>le résultat du filtre</td><td>le calcul devient simple</td></tr></tbody></table>
@@ -210,5 +328,6 @@ window.addEventListener('scroll',upd,{passive:true});upd();
 </script>
 <script src="../famzak-progres.js" data-site="morphosite"></script>
 <script src="../assets/defi.js"></script>
+<script src="../assets/montage.js"></script>
 </body>
 </html>

@@ -26,7 +26,7 @@
 </div><div class="hero-art"><div class="hero-emoji">🎮</div></div></div>
 </div></section>
 <div class="wrap"><div class="layout">
-<aside class="rail"><h4>Le parcours</h4><ol id="rail"><li><a href="#q1"><span class="n">1</span>Un personnage dans l&#x27;ordinateur</a></li><li><a href="#q2"><span class="n">2</span>Avancer d&#x27;un pas</a></li><li><a href="#q3"><span class="n">3</span>Bouger sans déformer</a></li><li><a href="#q4"><span class="n">4</span>Tourner et grandir</a></li><li><a href="#q5"><span class="n">5</span>Le problème de la translation</a></li><li><a href="#q6"><span class="n">6</span>L&#x27;astuce de la 4e coordonnée</a></li><li><a href="#q7"><span class="n">7</span>Tourner puis avancer</a></li><li><a href="#q8"><span class="n">8</span>Du monde 3D à l&#x27;écran</a></li><li><a href="#bilan"><span class="n">✓</span>Bilan</a></li></ol>
+<aside class="rail"><h4>Le parcours</h4><ol id="rail"><li><a href="#q1"><span class="n">1</span>Un personnage dans l&#x27;ordinateur</a></li><li><a href="#q2"><span class="n">2</span>Avancer d&#x27;un pas</a></li><li><a href="#q3"><span class="n">3</span>Bouger sans déformer</a></li><li><a href="#q4"><span class="n">4</span>Tourner et grandir</a></li><li><a href="#q5"><span class="n">5</span>Le problème de la translation</a></li><li><a href="#q6"><span class="n">6</span>L&#x27;astuce de la 4e coordonnée</a></li><li><a href="#q7"><span class="n">7</span>Tourner puis avancer</a></li><li><a href="#q8"><span class="n">8</span>Du monde 3D à l&#x27;écran</a></li><li><a href="#montage"><span class="n">9</span>Construis-le</a></li><li><a href="#bilan"><span class="n">✓</span>Bilan</a></li></ol>
 <div class="prog"><span id="progtxt"></span><div class="bar"><i id="progbar"></i></div></div></aside>
 <main>
 <article class="step" id="q1">
@@ -110,6 +110,145 @@
 </div>
 <div class="art"><svg viewBox="0 0 220 236" role="img" aria-label="schéma"><rect x="30" y="5" width="160" height="34" rx="9" fill="#121839" stroke="#5fd4f0" stroke-width="1.6"/><text x="110.0" y="26.4" fill="#eef1fb" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">Objet (son repère)</text><line x1="110" y1="42" x2="110" y2="60" stroke="#5fd1b3" stroke-width="2.2"/><path d="M104 58 L110 66 L116 58Z" fill="#5fd1b3"/><text x="120" y="58.0" fill="#5fd1b3" font-size="11.5" font-family="Jost,sans-serif">modèle</text><rect x="30" y="69" width="160" height="34" rx="9" fill="#121839" stroke="#5fd4f0" stroke-width="1.6"/><text x="110.0" y="90.4" fill="#eef1fb" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">Monde du jeu</text><line x1="110" y1="106" x2="110" y2="124" stroke="#5fd1b3" stroke-width="2.2"/><path d="M104 122 L110 130 L116 122Z" fill="#5fd1b3"/><text x="120" y="122.0" fill="#5fd1b3" font-size="11.5" font-family="Jost,sans-serif">vue</text><rect x="30" y="133" width="160" height="34" rx="9" fill="#121839" stroke="#5fd4f0" stroke-width="1.6"/><text x="110.0" y="154.4" fill="#eef1fb" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">Vue de la caméra</text><line x1="110" y1="170" x2="110" y2="188" stroke="#f5a65b" stroke-width="2.2"/><path d="M104 186 L110 194 L116 186Z" fill="#f5a65b"/><text x="120" y="186.0" fill="#f5a65b" font-size="11.5" font-family="Jost,sans-serif">projection</text><rect x="30" y="197" width="160" height="34" rx="9" fill="#121839" stroke="#5fd4f0" stroke-width="1.6"/><text x="110.0" y="218.4" fill="#eef1fb" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">Écran 2D</text></svg><div class="cap">La projection, elle, aplatit</div></div>
 </article>
+<section class="step montage" id="montage">
+<div class="qhead"><div class="qnum">9</div><div><div class="qlab">Montage</div><h2>Construis-le avec une carte ESP32</h2></div></div>
+<p class="answer"><span class="genre">Montage réel</span> Ce projet se construit pour de vrai, en miniature : un <b>moteur 3D de poche</b>. Un potentiomètre fait tourner le héros, l’autre le fait avancer. Le bouton échange l’ordre des deux matrices, pour voir que T × R et R × T ne donnent pas la même chose.</p>
+<div class="mt-cmd"><button type="button" data-nav="retour">◀ Retour</button><button type="button" data-nav="pause">Pause / lecture</button><button type="button" data-nav="avance">Avance ▶</button><button type="button" class="mt-plein">⤢ Agrandir</button></div>
+<div class="mt-cadre"><iframe src="../montages/05-jeu-video-3d.svg" title="Montage animé, étape par étape" loading="lazy" allowfullscreen></iframe></div>
+<p class="cap">Clique sur une étape, ou fais glisser la barre orange. Au clavier, après un clic dans le montage : flèches et espace.</p>
+<details><summary>Les composants</summary><ul class="mt-comp"><li><img src="../assets/composants/esp.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Carte ESP32 à 38 broches (NodeMCU-32S ou DevKitC)</span></li><li><img src="../assets/composants/plaque.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Plaque de montage 400 points</span></li><li><img src="../assets/composants/mm.jpg" alt="" width="110" height="110" loading="lazy"><span><b>10 ×</b> Câbles de connexion mâle-mâle</span></li><li><img src="../assets/composants/mf.jpg" alt="" width="110" height="110" loading="lazy"><span><b>4 ×</b> Câbles de connexion mâle-femelle</span></li><li><img src="../assets/composants/usb.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Câble USB vers micro-USB (données)</span></li><li><img src="../assets/composants/oled.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Écran OLED 0,96&quot; I2C, 128 × 64 (SSD1306)</span></li><li><img src="../assets/composants/btn.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Bouton-poussoir à 4 broches</span></li><li><img src="../assets/composants/pot.svg" alt="" width="110" height="110" loading="lazy"><span><b>2 ×</b> Potentiomètre ajustable 10 kΩ, 3 broches en ligne</span></li></ul>
+<p class="mt-credits">Images : Espressif, Adafruit (CC BY-SA) et Raspberry Pi Foundation (CC BY-SA 4.0), recadrées et parfois recolorées ; dessins maison pour le potentiomètre et le condensateur.</p></details>
+<details><summary>Les branchements</summary><p>Les lettres et les numéros sont ceux imprimés sur la plaque. La broche 3V3 de la carte est dans la colonne 12.</p><table><thead><tr><th>De</th><th>Vers</th><th>Avec</th></tr></thead><tbody><tr><td>a12 (3V3)</td><td>ligne +</td><td>rouge</td></tr><tr><td>a25 (GND)</td><td>ligne −</td><td>noir</td></tr><tr><td>a1</td><td>ligne +</td><td>rouge</td></tr><tr><td>a2</td><td>a16 (broche 34)</td><td>jaune</td></tr><tr><td>a3</td><td>ligne −</td><td>noir</td></tr><tr><td>a5</td><td>ligne +</td><td>rouge</td></tr><tr><td>a6</td><td>a17 (broche 35)</td><td>vert</td></tr><tr><td>a7</td><td>ligne −</td><td>noir</td></tr><tr><td>a9</td><td>a18 (broche 32)</td><td>bleu</td></tr><tr><td>a11</td><td>ligne −</td><td>noir</td></tr><tr><td>ligne −</td><td>GND</td><td>noir, mâle-femelle</td></tr><tr><td>ligne +</td><td>VCC</td><td>rouge, mâle-femelle</td></tr><tr><td>a23 (broche 14)</td><td>SCL</td><td>orange, mâle-femelle</td></tr><tr><td>a22 (broche 27)</td><td>SDA</td><td>violet, mâle-femelle</td></tr></tbody></table></details>
+<details><summary>Le programme de la carte</summary><p>À installer dans Arduino IDE : cartes « esp32 » 4.0.0 ou plus, Adafruit SSD1306, Adafruit GFX. Ce programme a été compilé, mais pas encore essayé sur une vraie carte.</p>
+<div class="mt-cmd2"><button type="button" class="mt-copier">Copier le programme</button><a href="../montages/programmes/05-jeu-video-3d.ino" download>Télécharger le fichier .ino</a></div><pre class="mt-code" tabindex="0">/*
+  Faire bouger un héros en 3D (MorphoSite, projet 5)
+  Un petit moteur 3D : écran = Projection x Vue x (T x R) x point.
+
+  Branchements :
+    3V3 -&gt; ligne +    GND -&gt; ligne -
+    Tourner -&gt; broche 34
+    Avancer -&gt; broche 35
+    Ordre -&gt; broche 32 (autre patte sur ligne -)
+    écran OLED : GND -&gt; ligne -, VCC -&gt; ligne +, SCL -&gt; 14, SDA -&gt; 27
+
+  À installer dans Arduino IDE : cartes « esp32 » 4.0.0 ou plus, Adafruit SSD1306, Adafruit GFX.
+*/
+
+#include &lt;Wire.h&gt;
+#include &lt;Adafruit_GFX.h&gt;
+#include &lt;Adafruit_SSD1306.h&gt;
+
+const int ANGLE = 34;
+const int PAS = 35;
+const int ORDRE = 32;
+
+Adafruit_SSD1306 ecran(128, 64, &amp;Wire, -1);
+
+// Écrit une ligne de texte (21 caractères au plus) à la hauteur y.
+void ecrire(int y, const char *modele, ...) {
+  char texte[40];
+  va_list valeurs;
+  va_start(valeurs, modele);
+  vsnprintf(texte, sizeof(texte), modele, valeurs);
+  va_end(valeurs);
+  ecran.setCursor(0, y);
+  ecran.print(texte);
+}
+
+// Vrai une seule fois, quand le bouton est pressé puis relâché.
+bool appui(int broche) {
+  if (digitalRead(broche) == HIGH) return false;
+  delay(20);
+  while (digitalRead(broche) == LOW) delay(5);
+  return true;
+}
+
+void preparer() {
+  Serial.begin(115200);
+  Wire.begin(27, 14);                       // SDA, SCL
+  ecran.begin(SSD1306_SWITCHCAPVCC, 0x3C);
+  ecran.setTextColor(SSD1306_WHITE);
+  ecran.setTextWrap(false);
+  pinMode(ORDRE, INPUT_PULLUP);
+}
+
+struct Matrice { float m[4][4]; };
+
+// Les sommets du héros : (x, y, z), en mètres. Corps, tête, bras, épée.
+const float SOMMETS[][3] = {
+  {-.4, 0, -.2}, {.4, 0, -.2}, {.4, 0, .2}, {-.4, 0, .2},              // pieds
+  {-.4, 1.2, -.2}, {.4, 1.2, -.2}, {.4, 1.2, .2}, {-.4, 1.2, .2},      // épaules
+  {0, 1.2, 0}, {-.2, 1.7, 0}, {.2, 1.7, 0}, {0, 1.45, .25},            // tête et nez
+  {.8, .8, .3}, {.8, 1.9, .7},                                         // main et pointe de l&#x27;épée
+};
+const int ARETES[][2] = {
+  {0,1},{1,2},{2,3},{3,0},{4,5},{5,6},{6,7},{7,4},{0,4},{1,5},{2,6},{3,7},
+  {8,9},{9,10},{10,8},{9,11},{10,11},{5,12},{12,13},
+};
+const int NB_SOMMETS = sizeof(SOMMETS) / sizeof(SOMMETS[0]);
+const int NB_ARETES = sizeof(ARETES) / sizeof(ARETES[0]);
+bool tournerDabord = true;
+
+Matrice identite() {
+  Matrice r = {};
+  for (int i = 0; i &lt; 4; i++) r.m[i][i] = 1;
+  return r;
+}
+Matrice produit(const Matrice &amp;a, const Matrice &amp;b) {
+  Matrice r = {};
+  for (int i = 0; i &lt; 4; i++)
+    for (int j = 0; j &lt; 4; j++)
+      for (int k = 0; k &lt; 4; k++) r.m[i][j] += a.m[i][k] * b.m[k][j];
+  return r;
+}
+Matrice rotationY(float t) {
+  Matrice r = identite();
+  r.m[0][0] = cos(t);  r.m[0][2] = sin(t);
+  r.m[2][0] = -sin(t); r.m[2][2] = cos(t);
+  return r;
+}
+Matrice translation(float a, float b, float c) {   // le déplacement est dans la dernière colonne
+  Matrice r = identite();
+  r.m[0][3] = a; r.m[1][3] = b; r.m[2][3] = c;
+  return r;
+}
+
+void setup() {
+  preparer();
+}
+
+void loop() {
+  if (appui(ORDRE)) tournerDabord = !tournerDabord;
+  float angle = TWO_PI * analogRead(ANGLE) / 4095.0;
+  float pas = 3.0 * analogRead(PAS) / 4095.0 - 1.5;          // de -1,5 m à +1,5 m
+
+  Matrice R = rotationY(angle), T = translation(pas, 0, 0);
+  Matrice modele = tournerDabord ? produit(T, R) : produit(R, T);
+  Matrice M = produit(translation(0, -.9, 4), modele);       // la vue : caméra à 4 m
+
+  int px[NB_SOMMETS], py[NB_SOMMETS];
+  for (int s = 0; s &lt; NB_SOMMETS; s++) {
+    float p[4] = {SOMMETS[s][0], SOMMETS[s][1], SOMMETS[s][2], 1}, q[3] = {};
+    for (int i = 0; i &lt; 3; i++)
+      for (int k = 0; k &lt; 4; k++) q[i] += M.m[i][k] * p[k];
+    px[s] = 64 + 95 * q[0] / q[2];                           // la projection : on divise par z
+    py[s] = 36 - 95 * q[1] / q[2];
+  }
+  ecran.clearDisplay();
+  for (int a = 0; a &lt; NB_ARETES; a++) {
+    int i = ARETES[a][0], j = ARETES[a][1];
+    ecran.drawLine(px[i], py[i], px[j], py[j], SSD1306_WHITE);
+  }
+  ecrire(0, tournerDabord ? &quot;T x R&quot; : &quot;R x T&quot;);
+  ecran.setCursor(86, 0);
+  ecran.printf(&quot;%3.0f deg&quot;, degrees(angle));
+  ecran.setCursor(98, 56);
+  ecran.printf(&quot;%+.1fm&quot;, pas);
+  ecran.display();
+}
+</pre></details>
+<details><summary>Formules, notions et théorèmes à chaque étape</summary><h3>Rassemble les pièces</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">nombre de pièces = Σ quantités = 21 (fils compris)</td><td data-niveau="Notion">Somme, dénombrement</td><td data-niveau="Niveau">Collège</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">U en volts, I en ampères, R en ohms</td><td data-niveau="Notion">Grandeurs et unités</td><td data-niveau="Niveau">Collège</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">Cu (fils), Si (puces)</td><td data-niveau="Notion">Symboles des éléments, conducteur et semi-conducteur</td><td data-niveau="Niveau">Collège, lycée</td></tr></tbody></table></div><h3>Étape 1 : Enfonce la carte ESP32</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">xₙ = x₁ + (n − 1) × 2,54 mm</td><td data-niveau="Notion">Suite arithmétique</td><td data-niveau="Niveau">Première</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">« être relié à » : réflexive, symétrique, transitive</td><td data-niveau="Notion">Relation d’équivalence : 5 trous reliés = une classe</td><td data-niveau="Niveau">Licence</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">deux trous reliés : U = 0 V entre eux</td><td data-niveau="Notion">Équipotentielle</td><td data-niveau="Niveau">Lycée</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">Cu : cations dans un nuage d’électrons libres</td><td data-niveau="Notion">Liaison métallique</td><td data-niveau="Niveau">Lycée</td></tr></tbody></table></div><h3>Étape 2 : Alimente les deux lignes</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">U(AC) = U(AB) + U(BC)</td><td data-niveau="Notion">Même règle que la relation de Chasles</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">V(ligne +) = 3,3 V ; V(ligne −) = 0 V</td><td data-niveau="Notion">Potentiels, choix d’une référence</td><td data-niveau="Niveau">Lycée</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">Σ I entrants = Σ I sortants</td><td data-niveau="Notion">Loi des nœuds</td><td data-niveau="Niveau">Quatrième</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">les électrons ne se créent ni ne se perdent</td><td data-niveau="Notion">Conservation de la charge</td><td data-niveau="Niveau">Lycée</td></tr></tbody></table></div><h3>Étape 3 : Pose les 2 potentiomètres</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">U = 3,3 × x, avec 0 ≤ x ≤ 1</td><td data-niveau="Notion">Fonction linéaire, proportionnalité</td><td data-niveau="Niveau">Troisième</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">N = arrondi(4 095 × U ÷ 3,3)</td><td data-niveau="Notion">Arrondi : 2¹² = 4 096 valeurs possibles</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">U = 3,3 × R₂ ÷ (R₁ + R₂)</td><td data-niveau="Notion">Pont diviseur de tension</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">cermet : céramique et métal</td><td data-niveau="Notion">Matériau composite conducteur</td><td data-niveau="Niveau">Supérieur</td></tr></tbody></table></div><h3>Étape 4 : Pose le bouton</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">appui ⟼ 0 ; relâché ⟼ 1</td><td data-niveau="Notion">Fonction à deux valeurs, variable booléenne</td><td data-niveau="Niveau">Collège, seconde</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">I = 3,3 ÷ 45 000 ≈ 73 µA</td><td data-niveau="Notion">Loi d’Ohm dans la résistance de tirage interne de la carte (45 kΩ environ)</td><td data-niveau="Niveau">Quatrième</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">électrons libres du métal</td><td data-niveau="Notion">Conducteur : le contact ferme le circuit</td><td data-niveau="Niveau">Collège</td></tr></tbody></table></div><h3>Étape 5 : Relie l’écran</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">128 × 64 = 2⁷ × 2⁶ = 2¹³ = 8 192 pixels</td><td data-niveau="Notion">Puissances de 2, produit</td><td data-niveau="Niveau">Quatrième</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">pixel = (x, y), avec 0 ≤ x ≤ 127 et 0 ≤ y ≤ 63</td><td data-niveau="Notion">Repérage dans le plan (axe y vers le bas)</td><td data-niveau="Niveau">Collège</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">un bit de donnée à chaque battement d’horloge</td><td data-niveau="Notion">Signal numérique, transmission série I2C</td><td data-niveau="Niveau">Lycée</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">couche organique : carbone, hydrogène, azote</td><td data-niveau="Notion">Molécules qui émettent de la lumière sous tension</td><td data-niveau="Niveau">Supérieur</td></tr></tbody></table></div><h3>Étape 6 : Branche le câble USB</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">3,3 ÷ 5 = 0,66 = 66 %</td><td data-niveau="Notion">Proportion, pourcentage</td><td data-niveau="Niveau">Cinquième</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">P perdue = (5 − 3,3) × I ; 0,17 W pour 100 mA</td><td data-niveau="Notion">Régulateur de la carte, effet Joule</td><td data-niveau="Niveau">Troisième, première</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">E = P × t</td><td data-niveau="Notion">Énergie électrique</td><td data-niveau="Niveau">Troisième</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">cuivre des fils, plastique de la gaine</td><td data-niveau="Notion">Conducteur et isolant</td><td data-niveau="Niveau">Collège</td></tr></tbody></table></div><h3>Étape 7 : Envoie le programme</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">(x, y, z, 1) ⟼ (x + a, y + b, z + c, 1)</td><td data-niveau="Notion">Coordonnées homogènes : la translation devient linéaire</td><td data-niveau="Niveau">Supérieur</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">R : (x, z) ⟼ (x cos θ + z sin θ, −x sin θ + z cos θ)</td><td data-niveau="Notion">Rotation, matrice, trigonométrie</td><td data-niveau="Niveau">Terminale (maths expertes)</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">M = T × R ≠ R × T</td><td data-niveau="Notion">Produit de matrices, non commutatif</td><td data-niveau="Niveau">Terminale (maths expertes)</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">X = 95 × x ÷ z</td><td data-niveau="Notion">Projection : théorème de Thalès</td><td data-niveau="Niveau">Quatrième</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">les rayons vont en ligne droite jusqu’à l’œil</td><td data-niveau="Notion">Propagation rectiligne, principe de la chambre noire</td><td data-niveau="Niveau">Cinquième, seconde</td></tr></tbody></table></div><h3>Étape 8 : Fais l’essai</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">d(f(A), f(B)) = d(A, B)</td><td data-niveau="Notion">Isométrie : rotation et translation conservent les longueurs</td><td data-niveau="Niveau">Cinquième, première</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">cos² θ + sin² θ = 1</td><td data-niveau="Notion">Pythagore dans le cercle trigonométrique</td><td data-niveau="Niveau">Première</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">360° = 2π rad</td><td data-niveau="Notion">Radian, proportionnalité</td><td data-niveau="Niveau">Première</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">v = d ÷ Δt entre deux images</td><td data-niveau="Notion">Vitesse moyenne</td><td data-niveau="Niveau">Cinquième, seconde</td></tr></tbody></table></div></details>
+</section>
 <section class="recap" id="bilan"><div class="qlab">Bilan</div><h2>Un moteur de jeu, c&#x27;est un multiplicateur de matrices</h2>
 <div class="chain"><span>sommets (x, y, z, 1)</span><em>→</em><span>matrice modèle</span><em>→</em><span>matrice vue</span><em>→</em><span>matrice projection</span><em>→</em><span>pixels</span></div>
 <table><thead><tr><th>Transformation</th><th>Ce qui est conservé</th><th>Ce qui change</th></tr></thead><tbody><tr><td>Translation</td><td>les distances, la forme</td><td>la position</td></tr><tr><td>Rotation</td><td>les distances, la forme</td><td>l&#x27;orientation</td></tr><tr><td>Mise à l&#x27;échelle</td><td>les proportions</td><td>la taille</td></tr><tr><td>Projection</td><td>l&#x27;alignement des points</td><td>une dimension disparaît</td></tr></tbody></table>
@@ -210,5 +349,6 @@ window.addEventListener('scroll',upd,{passive:true});upd();
 </script>
 <script src="../famzak-progres.js" data-site="morphosite"></script>
 <script src="../assets/defi.js"></script>
+<script src="../assets/montage.js"></script>
 </body>
 </html>

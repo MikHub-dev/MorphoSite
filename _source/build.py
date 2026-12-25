@@ -15,6 +15,10 @@ import json
 DEFIS = {d['n']: d for d in json.loads((OUT / 'defis.json').read_text(encoding='utf-8'))}
 # Tableaux « Station 2 — Ouverture » du livre (lycée, licence, master), tirés du PDF par extraire_programme.py
 PROGRAMME = {int(k): v for k, v in json.loads((SRC / 'programme.json').read_text(encoding='utf-8')).items()}
+# Montages électroniques (composants, branchements, formules), écrits par _source/montages/export.py
+_MT = json.loads((SRC / 'montages.json').read_text(encoding='utf-8'))
+PIECES, MONTAGES = _MT['pieces'], {int(k): v for k, v in _MT['montages'].items()}
+GENRES = {"réel": "Montage réel", "réduit": "Version réduite", "maquette": "Maquette équivalente", "simulateur": "Simulateur"}
 
 COL = {"cyan": "#5fd4f0", "violet": "#a78bfa", "violet2": "#c4b5fd", "teal": "#5fd1b3", "orange": "#f5a65b",
        "pink": "#f0719a", "gold": "#f3cf7a", "blue": "#6ea8ff", "muted": "#7c85ab", "ink": "#eef1fb"}
@@ -486,6 +490,35 @@ def render_programme(ch):
 </section>'''
 
 
+def render_montage(ch, num):
+    """Étape « Construis-le » : montage animé (SVG autonome dans un cadre), composants, branchements, programme, formules."""
+    m = MONTAGES.get(ch)
+    if not m:
+        return ""
+    src = f'../montages/{m["svg"]}'
+    prog = f'../montages/programmes/{m["prog"]}'
+    code = (OUT / "montages" / "programmes" / m["prog"]).read_text(encoding="utf-8")
+    comp = "".join(f'<li><img src="../assets/composants/{PIECES[k][1]}" alt="" width="110" height="110" loading="lazy"><span><b>{q} ×</b> {esc(PIECES[k][0])}</span></li>' for q, k in m["comp"])
+    fils = "".join(f"<tr><td>{esc(a)}</td><td>{esc(b)}</td><td>{esc(f)}</td></tr>" for a, b, f in m["fils"])
+    formules = "".join(
+        f'<h3>{esc(titre)}</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody>'
+        + "".join(f'<tr><td data-niveau="Domaine">{esc(d)}</td><td data-niveau="Formule">{esc(f)}</td><td data-niveau="Notion">{esc(n)}</td><td data-niveau="Niveau">{esc(v)}</td></tr>' for d, f, n, v in lignes)
+        + "</tbody></table></div>" for titre, lignes in m["formules"])
+    return f'''<section class="step montage" id="montage">
+<div class="qhead"><div class="qnum">{num}</div><div><div class="qlab">Montage</div><h2>Construis-le avec une carte ESP32</h2></div></div>
+<p class="answer"><span class="genre">{GENRES[m["genre"]]}</span> {m["quoi"]}</p>
+<div class="mt-cmd"><button type="button" data-nav="retour">◀ Retour</button><button type="button" data-nav="pause">Pause / lecture</button><button type="button" data-nav="avance">Avance ▶</button><button type="button" class="mt-plein">⤢ Agrandir</button></div>
+<div class="mt-cadre"><iframe src="{src}" title="Montage animé, étape par étape" loading="lazy" allowfullscreen></iframe></div>
+<p class="cap">Clique sur une étape, ou fais glisser la barre orange. Au clavier, après un clic dans le montage : flèches et espace.</p>
+<details><summary>Les composants</summary><ul class="mt-comp">{comp}</ul>{f'<p>{m["maison"]}</p>' if m["maison"] else ""}
+<p class="mt-credits">Images : Espressif, Adafruit (CC BY-SA) et Raspberry Pi Foundation (CC BY-SA 4.0), recadrées et parfois recolorées ; dessins maison pour le potentiomètre et le condensateur.</p></details>
+<details><summary>Les branchements</summary><p>Les lettres et les numéros sont ceux imprimés sur la plaque. La broche 3V3 de la carte est dans la colonne 12.</p><table><thead><tr><th>De</th><th>Vers</th><th>Avec</th></tr></thead><tbody>{fils}</tbody></table></details>
+<details><summary>Le programme de la carte</summary><p>À installer dans Arduino IDE : {esc(", ".join(m["libs"]))}. Ce programme a été compilé, mais pas encore essayé sur une vraie carte.</p>
+<div class="mt-cmd2"><button type="button" class="mt-copier">Copier le programme</button><a href="{prog}" download>Télécharger le fichier .ino</a></div><pre class="mt-code" tabindex="0">{esc(code)}</pre></details>
+<details><summary>Formules, notions et théorèmes à chaque étape</summary>{formules}</details>
+</section>'''
+
+
 def render_defi(ch):
     d = DEFIS[ch]
     return f'''<section class="defi" id="defi" data-n="{ch}" data-titre="{esc(d['chapitre'])}">
@@ -511,6 +544,8 @@ def render_project(p, prev, nxt, all_projects):
     acc = c(p.get("color", PARTS[part][2]))
     steps = p["steps"]
     rail = "".join(f'<li><a href="#q{i + 1}"><span class="n">{i + 1}</span>{esc(s.get("short", s["q"]))}</a></li>' for i, s in enumerate(steps))
+    if ch in MONTAGES:
+        rail += f'<li><a href="#montage"><span class="n">{len(steps) + 1}</span>Construis-le</a></li>'
     rail += '<li><a href="#bilan"><span class="n">✓</span>Bilan</a></li>'
     chapters_used = sorted({ch} | {(s.get("book") if isinstance(s.get("book"), int) else (s.get("book") or {}).get("ch", ch)) for s in steps if s.get("book") is not None})
     body = []
@@ -580,6 +615,7 @@ def render_project(p, prev, nxt, all_projects):
 <div class="prog"><span id="progtxt"></span><div class="bar"><i id="progbar"></i></div></div></aside>
 <main>
 {"".join(body)}
+{render_montage(ch, len(steps) + 1)}
 <section class="recap" id="bilan"><div class="qlab">Bilan</div><h2>{esc(bl["title"])}</h2>
 <div class="chain">{chain}</div>
 <table><thead><tr><th>Transformation</th><th>Ce qui est conservé</th><th>Ce qui change</th></tr></thead><tbody>{rows}</tbody></table>
@@ -590,7 +626,7 @@ def render_project(p, prev, nxt, all_projects):
 <div class="next">{"".join(nexts[:3])}</div>
 </main></div></div>
 '''
-    doc += FOOT + SCRIPT + '<script src="../famzak-progres.js" data-site="morphosite"></script>\n<script src="../assets/defi.js"></script>\n' + "</body>\n</html>\n"
+    doc += FOOT + SCRIPT + '<script src="../famzak-progres.js" data-site="morphosite"></script>\n<script src="../assets/defi.js"></script>\n<script src="../assets/montage.js"></script>\n' + "</body>\n</html>\n"
     return doc
 
 
@@ -661,9 +697,9 @@ function charger(){if(charge)return charge;
 const urls=[...new Set([...document.querySelectorAll('.pcard')].map(c=>c.getAttribute('href')))];
 charge=Promise.all(urls.map(u=>fetch(u).then(r=>r.ok?r.text():'').catch(()=>'').then(h=>{if(!h)return[];
 const d=new DOMParser().parseFromString(h,'text/html'),proj=(d.title||'').split(' · ')[0];
-d.querySelectorAll('svg,script,style').forEach(n=>n.remove());
+d.querySelectorAll('svg,script,style,pre').forEach(n=>n.remove());
 d.querySelectorAll('p,div,h2,li,td,th,span,em').forEach(n=>n.after(' '));
-return[...d.querySelectorAll('article.step[id],section.recap[id],section.programme[id]')].map(b=>{const h=b.querySelector('h2'),lab=b.querySelector('.qlab'),
+return[...d.querySelectorAll('article.step[id],section.montage[id],section.recap[id],section.programme[id]')].map(b=>{const h=b.querySelector('h2'),lab=b.querySelector('.qlab'),
 x=b.textContent.replace(/\s+/g,' ').trim(),t=h?h.textContent.trim():proj;
 return{u:u+'#'+b.id,t,p:proj,l:lab?lab.textContent.trim():'',x,nt:norm(t),nx:norm(x)}})}))).then(l=>{idx=l.flat();return idx});
 return charge}

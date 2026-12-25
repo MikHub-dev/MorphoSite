@@ -26,7 +26,7 @@
 </div><div class="hero-art"><div class="hero-emoji">👥</div></div></div>
 </div></section>
 <div class="wrap"><div class="layout">
-<aside class="rail"><h4>Le parcours</h4><ol id="rail"><li><a href="#q1"><span class="n">1</span>Dessiner le réseau</a></li><li><a href="#q2"><span class="n">2</span>Le dire à un ordinateur</a></li><li><a href="#q3"><span class="n">3</span>Trouver les amis d&#x27;amis</a></li><li><a href="#q4"><span class="n">4</span>Le « 3 » expliqué</a></li><li><a href="#q5"><span class="n">5</span>Qui proposer d&#x27;abord ?</a></li><li><a href="#q6"><span class="n">6</span>Qui compte le plus ?</a></li><li><a href="#q7"><span class="n">7</span>Et les abonnements ?</a></li><li><a href="#q8"><span class="n">8</span>Qui est relié à qui, même de loin ?</a></li><li><a href="#bilan"><span class="n">✓</span>Bilan</a></li></ol>
+<aside class="rail"><h4>Le parcours</h4><ol id="rail"><li><a href="#q1"><span class="n">1</span>Dessiner le réseau</a></li><li><a href="#q2"><span class="n">2</span>Le dire à un ordinateur</a></li><li><a href="#q3"><span class="n">3</span>Trouver les amis d&#x27;amis</a></li><li><a href="#q4"><span class="n">4</span>Le « 3 » expliqué</a></li><li><a href="#q5"><span class="n">5</span>Qui proposer d&#x27;abord ?</a></li><li><a href="#q6"><span class="n">6</span>Qui compte le plus ?</a></li><li><a href="#q7"><span class="n">7</span>Et les abonnements ?</a></li><li><a href="#q8"><span class="n">8</span>Qui est relié à qui, même de loin ?</a></li><li><a href="#montage"><span class="n">9</span>Construis-le</a></li><li><a href="#bilan"><span class="n">✓</span>Bilan</a></li></ol>
 <div class="prog"><span id="progtxt"></span><div class="bar"><i id="progbar"></i></div></div></aside>
 <main>
 <article class="step" id="q1">
@@ -110,6 +110,133 @@
 </div>
 <div class="art"><svg viewBox="0 0 220 180" role="img" aria-label="graphe"><line x1="46.7" y1="36.7" x2="61.4" y2="33.7" stroke="#a78bfa" stroke-width="2"/><line x1="73.5" y1="45.7" x2="62.3" y2="72.5" stroke="#a78bfa" stroke-width="2"/><line x1="37.6" y1="55.2" x2="46.5" y2="73.0" stroke="#a78bfa" stroke-width="2"/><line x1="162.7" y1="61.3" x2="180.8" y2="77.4" stroke="#f0719a" stroke-width="2"/><line x1="183.6" y1="102.6" x2="162.7" y2="125.9" stroke="#f0719a" stroke-width="2"/><circle cx="30" cy="40" r="17" fill="#121839" stroke="#5fd4f0" stroke-width="2"/><text x="30.0" y="44.5" fill="#eef1fb" font-size="13" font-family="Jost,sans-serif" text-anchor="middle">1</text><circle cx="80" cy="30" r="17" fill="#121839" stroke="#5fd4f0" stroke-width="2"/><text x="80.0" y="34.5" fill="#eef1fb" font-size="13" font-family="Jost,sans-serif" text-anchor="middle">2</text><circle cx="55" cy="90" r="17" fill="#121839" stroke="#5fd4f0" stroke-width="2"/><text x="55.0" y="94.5" fill="#eef1fb" font-size="13" font-family="Jost,sans-serif" text-anchor="middle">3</text><circle cx="150" cy="50" r="17" fill="#121839" stroke="#f0719a" stroke-width="2"/><text x="150.0" y="54.5" fill="#eef1fb" font-size="13" font-family="Jost,sans-serif" text-anchor="middle">4</text><circle cx="195" cy="90" r="17" fill="#121839" stroke="#f0719a" stroke-width="2"/><text x="195.0" y="94.5" fill="#eef1fb" font-size="13" font-family="Jost,sans-serif" text-anchor="middle">5</text><circle cx="150" cy="140" r="17" fill="#121839" stroke="#f0719a" stroke-width="2"/><text x="150.0" y="144.6" fill="#eef1fb" font-size="13" font-family="Jost,sans-serif" text-anchor="middle">6</text></svg><div class="cap">Deux îles dans le même réseau</div></div>
 </article>
+<section class="step montage" id="montage">
+<div class="qhead"><div class="qnum">9</div><div><div class="qlab">Montage</div><h2>Construis-le avec une carte ESP32</h2></div></div>
+<p class="answer"><span class="genre">Maquette équivalente</span> Un réseau social est un logiciel : il n’y a rien à souder. L’équivalent est une <b>boîte à suggestions</b> : la carte garde six personnes en mémoire, calcule la matrice A² et affiche qui proposer à chacun. Vous retrouvez « Léa, amie de 3 de vos amis ».</p>
+<div class="mt-cmd"><button type="button" data-nav="retour">◀ Retour</button><button type="button" data-nav="pause">Pause / lecture</button><button type="button" data-nav="avance">Avance ▶</button><button type="button" class="mt-plein">⤢ Agrandir</button></div>
+<div class="mt-cadre"><iframe src="../montages/02-suggestions-amis.svg" title="Montage animé, étape par étape" loading="lazy" allowfullscreen></iframe></div>
+<p class="cap">Clique sur une étape, ou fais glisser la barre orange. Au clavier, après un clic dans le montage : flèches et espace.</p>
+<details><summary>Les composants</summary><ul class="mt-comp"><li><img src="../assets/composants/esp.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Carte ESP32 à 38 broches (NodeMCU-32S ou DevKitC)</span></li><li><img src="../assets/composants/plaque.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Plaque de montage 400 points</span></li><li><img src="../assets/composants/mm.jpg" alt="" width="110" height="110" loading="lazy"><span><b>6 ×</b> Câbles de connexion mâle-mâle</span></li><li><img src="../assets/composants/mf.jpg" alt="" width="110" height="110" loading="lazy"><span><b>4 ×</b> Câbles de connexion mâle-femelle</span></li><li><img src="../assets/composants/usb.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Câble USB vers micro-USB (données)</span></li><li><img src="../assets/composants/oled.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Écran OLED 0,96&quot; I2C, 128 × 64 (SSD1306)</span></li><li><img src="../assets/composants/btn.jpg" alt="" width="110" height="110" loading="lazy"><span><b>2 ×</b> Bouton-poussoir à 4 broches</span></li></ul>
+<p class="mt-credits">Images : Espressif, Adafruit (CC BY-SA) et Raspberry Pi Foundation (CC BY-SA 4.0), recadrées et parfois recolorées ; dessins maison pour le potentiomètre et le condensateur.</p></details>
+<details><summary>Les branchements</summary><p>Les lettres et les numéros sont ceux imprimés sur la plaque. La broche 3V3 de la carte est dans la colonne 12.</p><table><thead><tr><th>De</th><th>Vers</th><th>Avec</th></tr></thead><tbody><tr><td>a12 (3V3)</td><td>ligne +</td><td>rouge</td></tr><tr><td>a25 (GND)</td><td>ligne −</td><td>noir</td></tr><tr><td>a1</td><td>a18 (broche 32)</td><td>jaune</td></tr><tr><td>a3</td><td>ligne −</td><td>noir</td></tr><tr><td>a4</td><td>a19 (broche 33)</td><td>vert</td></tr><tr><td>a6</td><td>ligne −</td><td>noir</td></tr><tr><td>ligne −</td><td>GND</td><td>noir, mâle-femelle</td></tr><tr><td>ligne +</td><td>VCC</td><td>rouge, mâle-femelle</td></tr><tr><td>a23 (broche 14)</td><td>SCL</td><td>bleu, mâle-femelle</td></tr><tr><td>a22 (broche 27)</td><td>SDA</td><td>orange, mâle-femelle</td></tr></tbody></table></details>
+<details><summary>Le programme de la carte</summary><p>À installer dans Arduino IDE : cartes « esp32 » 4.0.0 ou plus, Adafruit SSD1306, Adafruit GFX. Ce programme a été compilé, mais pas encore essayé sur une vraie carte.</p>
+<div class="mt-cmd2"><button type="button" class="mt-copier">Copier le programme</button><a href="../montages/programmes/02-suggestions-amis.ino" download>Télécharger le fichier .ino</a></div><pre class="mt-code" tabindex="0">/*
+  Construire un moteur de suggestions d’amis (MorphoSite, projet 2)
+  Calcule A x A pour proposer des amis d&#x27;amis, classés par nombre d&#x27;amis communs.
+
+  Branchements :
+    3V3 -&gt; ligne +    GND -&gt; ligne -
+    Personne -&gt; broche 32 (autre patte sur ligne -)
+    Vue -&gt; broche 33 (autre patte sur ligne -)
+    écran OLED : GND -&gt; ligne -, VCC -&gt; ligne +, SCL -&gt; 14, SDA -&gt; 27
+
+  À installer dans Arduino IDE : cartes « esp32 » 4.0.0 ou plus, Adafruit SSD1306, Adafruit GFX.
+*/
+
+#include &lt;Wire.h&gt;
+#include &lt;Adafruit_GFX.h&gt;
+#include &lt;Adafruit_SSD1306.h&gt;
+
+const int PERSONNE = 32;
+const int VUE = 33;
+
+Adafruit_SSD1306 ecran(128, 64, &amp;Wire, -1);
+
+// Écrit une ligne de texte (21 caractères au plus) à la hauteur y.
+void ecrire(int y, const char *modele, ...) {
+  char texte[40];
+  va_list valeurs;
+  va_start(valeurs, modele);
+  vsnprintf(texte, sizeof(texte), modele, valeurs);
+  va_end(valeurs);
+  ecran.setCursor(0, y);
+  ecran.print(texte);
+}
+
+// Vrai une seule fois, quand le bouton est pressé puis relâché.
+bool appui(int broche) {
+  if (digitalRead(broche) == HIGH) return false;
+  delay(20);
+  while (digitalRead(broche) == LOW) delay(5);
+  return true;
+}
+
+void preparer() {
+  Serial.begin(115200);
+  Wire.begin(27, 14);                       // SDA, SCL
+  ecran.begin(SSD1306_SWITCHCAPVCC, 0x3C);
+  ecran.setTextColor(SSD1306_WHITE);
+  ecran.setTextWrap(false);
+  pinMode(PERSONNE, INPUT_PULLUP);
+  pinMode(VUE, INPUT_PULLUP);
+}
+
+const int NB = 6;
+const char *NOM[NB] = {&quot;Vous&quot;, &quot;Alice&quot;, &quot;Bob&quot;, &quot;Chloe&quot;, &quot;David&quot;, &quot;Lea&quot;};
+
+// Matrice d&#x27;adjacence : 1 si les deux personnes sont amies.
+const int A[NB][NB] = {
+  {0, 1, 1, 1, 0, 0},   // Vous
+  {1, 0, 0, 0, 0, 1},   // Alice
+  {1, 0, 0, 0, 1, 1},   // Bob
+  {1, 0, 0, 0, 0, 1},   // Chloé
+  {0, 0, 1, 0, 0, 0},   // David
+  {0, 1, 1, 1, 0, 0},   // Léa
+};
+int A2[NB][NB];
+int moi = 0;
+bool voirMatrice = false;
+
+// (A²)ij = nombre de chemins de longueur 2 = nombre d&#x27;amis communs
+void calculerCarre() {
+  for (int i = 0; i &lt; NB; i++)
+    for (int j = 0; j &lt; NB; j++) {
+      A2[i][j] = 0;
+      for (int k = 0; k &lt; NB; k++)
+        A2[i][j] += A[i][k] * A[k][j];
+    }
+}
+
+void afficherSuggestions() {
+  ecrire(0, &quot;Pour %s :&quot;, NOM[moi]);
+  int y = 16;
+  for (int score = NB; score &gt;= 1; score--)      // du plus grand score au plus petit
+    for (int j = 0; j &lt; NB; j++)
+      if (j != moi &amp;&amp; A[moi][j] == 0 &amp;&amp; A2[moi][j] == score) {
+        ecrire(y, &quot;%s: %d ami%s commun%s&quot;, NOM[j], score, score &gt; 1 ? &quot;s&quot; : &quot;&quot;, score &gt; 1 ? &quot;s&quot; : &quot;&quot;);
+        y += 12;
+      }
+  if (y == 16) ecrire(y, &quot;aucune suggestion&quot;);
+}
+
+void afficherMatrice() {
+  ecrire(0, &quot;A x A&quot;);
+  for (int i = 0; i &lt; NB; i++) {
+    ecrire(12 + 8 * i, &quot;%c&quot;, NOM[i][0]);
+    for (int j = 0; j &lt; NB; j++) {
+      ecran.setCursor(20 + 16 * j, 12 + 8 * i);
+      ecran.print(A2[i][j]);
+    }
+  }
+  ecran.drawFastVLine(123, 12 + 8 * moi, 7, SSD1306_WHITE);   // repère de la ligne « moi »
+  ecran.drawFastVLine(124, 12 + 8 * moi, 7, SSD1306_WHITE);
+}
+
+void setup() {
+  preparer();
+  calculerCarre();
+}
+
+void loop() {
+  if (appui(PERSONNE)) moi = (moi + 1) % NB;
+  if (appui(VUE)) voirMatrice = !voirMatrice;
+  ecran.clearDisplay();
+  if (voirMatrice) afficherMatrice(); else afficherSuggestions();
+  ecran.display();
+}
+</pre></details>
+<details><summary>Formules, notions et théorèmes à chaque étape</summary><h3>Rassemble les pièces</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">nombre de pièces = Σ quantités = 16 (fils compris)</td><td data-niveau="Notion">Somme, dénombrement</td><td data-niveau="Niveau">Collège</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">U en volts, I en ampères, R en ohms</td><td data-niveau="Notion">Grandeurs et unités</td><td data-niveau="Niveau">Collège</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">Cu (fils), Si (puces)</td><td data-niveau="Notion">Symboles des éléments, conducteur et semi-conducteur</td><td data-niveau="Niveau">Collège, lycée</td></tr></tbody></table></div><h3>Étape 1 : Enfonce la carte ESP32</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">xₙ = x₁ + (n − 1) × 2,54 mm</td><td data-niveau="Notion">Suite arithmétique</td><td data-niveau="Niveau">Première</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">« être relié à » : réflexive, symétrique, transitive</td><td data-niveau="Notion">Relation d’équivalence : 5 trous reliés = une classe</td><td data-niveau="Niveau">Licence</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">deux trous reliés : U = 0 V entre eux</td><td data-niveau="Notion">Équipotentielle</td><td data-niveau="Niveau">Lycée</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">Cu : cations dans un nuage d’électrons libres</td><td data-niveau="Notion">Liaison métallique</td><td data-niveau="Niveau">Lycée</td></tr></tbody></table></div><h3>Étape 2 : Alimente les deux lignes</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">U(AC) = U(AB) + U(BC)</td><td data-niveau="Notion">Même règle que la relation de Chasles</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">V(ligne +) = 3,3 V ; V(ligne −) = 0 V</td><td data-niveau="Notion">Potentiels, choix d’une référence</td><td data-niveau="Niveau">Lycée</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">Σ I entrants = Σ I sortants</td><td data-niveau="Notion">Loi des nœuds</td><td data-niveau="Niveau">Quatrième</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">les électrons ne se créent ni ne se perdent</td><td data-niveau="Notion">Conservation de la charge</td><td data-niveau="Niveau">Lycée</td></tr></tbody></table></div><h3>Étape 3 : Pose les 2 boutons</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">appui ⟼ 0 ; relâché ⟼ 1</td><td data-niveau="Notion">Fonction à deux valeurs, variable booléenne</td><td data-niveau="Niveau">Collège, seconde</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">I = 3,3 ÷ 45 000 ≈ 73 µA</td><td data-niveau="Notion">Loi d’Ohm dans la résistance de tirage interne de la carte (45 kΩ environ)</td><td data-niveau="Niveau">Quatrième</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">électrons libres du métal</td><td data-niveau="Notion">Conducteur : le contact ferme le circuit</td><td data-niveau="Niveau">Collège</td></tr></tbody></table></div><h3>Étape 4 : Relie l’écran</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">128 × 64 = 2⁷ × 2⁶ = 2¹³ = 8 192 pixels</td><td data-niveau="Notion">Puissances de 2, produit</td><td data-niveau="Niveau">Quatrième</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">pixel = (x, y), avec 0 ≤ x ≤ 127 et 0 ≤ y ≤ 63</td><td data-niveau="Notion">Repérage dans le plan (axe y vers le bas)</td><td data-niveau="Niveau">Collège</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">un bit de donnée à chaque battement d’horloge</td><td data-niveau="Notion">Signal numérique, transmission série I2C</td><td data-niveau="Niveau">Lycée</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">couche organique : carbone, hydrogène, azote</td><td data-niveau="Notion">Molécules qui émettent de la lumière sous tension</td><td data-niveau="Niveau">Supérieur</td></tr></tbody></table></div><h3>Étape 5 : Branche le câble USB</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">3,3 ÷ 5 = 0,66 = 66 %</td><td data-niveau="Notion">Proportion, pourcentage</td><td data-niveau="Niveau">Cinquième</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">P perdue = (5 − 3,3) × I ; 0,17 W pour 100 mA</td><td data-niveau="Notion">Régulateur de la carte, effet Joule</td><td data-niveau="Niveau">Troisième, première</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">E = P × t</td><td data-niveau="Notion">Énergie électrique</td><td data-niveau="Niveau">Troisième</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">cuivre des fils, plastique de la gaine</td><td data-niveau="Notion">Conducteur et isolant</td><td data-niveau="Niveau">Collège</td></tr></tbody></table></div><h3>Étape 6 : Envoie le programme</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">Aij = 1 si i et j sont amis, 0 sinon</td><td data-niveau="Notion">Graphe, matrice d’adjacence symétrique</td><td data-niveau="Niveau">Terminale (maths expertes)</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">(A²)ij = Σ Aik × Akj</td><td data-niveau="Notion">Produit de matrices ; théorème : (Aⁿ)ij compte les chemins de longueur n</td><td data-niveau="Niveau">Terminale (maths expertes)</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">score(j) = (A²)ij si Aij = 0</td><td data-niveau="Notion">Tri décroissant selon un score</td><td data-niveau="Niveau">NSI</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">36 cases de 0 ou 1</td><td data-niveau="Notion">Codage binaire de l’information</td><td data-niveau="Niveau">Seconde (SNT)</td></tr></tbody></table></div><h3>Étape 7 : Fais l’essai</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">A²(Vous, Léa) = 1 + 1 + 1 = 3</td><td data-niveau="Notion">Dénombrement des chemins par Alice, Bob et Chloé</td><td data-niveau="Niveau">Terminale</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">A²(i, i) = nombre d’amis de i</td><td data-niveau="Notion">Degré d’un sommet, lu sur la diagonale</td><td data-niveau="Niveau">Terminale</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">i ~ j s’il existe un chemin de i à j</td><td data-niveau="Notion">Relation d’équivalence, composantes connexes</td><td data-niveau="Niveau">Licence</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">23 ms environ pour envoyer une image</td><td data-niveau="Notion">Débit : 1 024 octets par I2C à 400 kbit/s</td><td data-niveau="Niveau">Lycée</td></tr></tbody></table></div></details>
+</section>
 <section class="recap" id="bilan"><div class="qlab">Bilan</div><h2>Des suggestions d&#x27;amis, c&#x27;est de l&#x27;algèbre linéaire</h2>
 <div class="chain"><span>amitiés</span><em>→</em><span>graphe</span><em>→</em><span>matrice A</span><em>→</em><span>A²</span><em>→</em><span>scores</span><em>→</em><span>suggestions</span></div>
 <table><thead><tr><th>Transformation</th><th>Ce qui est conservé</th><th>Ce qui change</th></tr></thead><tbody><tr><td>Graphe → matrice</td><td>qui est relié à qui</td><td>le dessin devient un tableau</td></tr><tr><td>A → A²</td><td>les liens d&#x27;origine</td><td>on compte les chemins de longueur 2</td></tr><tr><td>Règle de transfert répétée</td><td>l&#x27;importance totale (1)</td><td>la répartition, jusqu&#x27;au point fixe</td></tr><tr><td>Quotient</td><td>« être relié »</td><td>on oublie les chemins exacts</td></tr></tbody></table>
@@ -213,5 +340,6 @@ window.addEventListener('scroll',upd,{passive:true});upd();
 </script>
 <script src="../famzak-progres.js" data-site="morphosite"></script>
 <script src="../assets/defi.js"></script>
+<script src="../assets/montage.js"></script>
 </body>
 </html>

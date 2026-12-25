@@ -26,7 +26,7 @@
 </div><div class="hero-art"><div class="hero-emoji">🧑‍💻</div></div></div>
 </div></section>
 <div class="wrap"><div class="layout">
-<aside class="rail"><h4>Le parcours</h4><ol id="rail"><li><a href="#q1"><span class="n">1</span>Le bug qu&#x27;on peut attraper tôt</a></li><li><a href="#q2"><span class="n">2</span>Qu&#x27;est-ce qu&#x27;un type ?</a></li><li><a href="#q3"><span class="n">3</span>Lire une signature comme une phrase</a></li><li><a href="#q4"><span class="n">4</span>Réciproque et contraposée</a></li><li><a href="#q5"><span class="n">5</span>Enchaîner sans se tromper</a></li><li><a href="#q6"><span class="n">6</span>Une preuve = un programme</a></li><li><a href="#q7"><span class="n">7</span>Compiler, est-ce être sans bug ?</a></li><li><a href="#q8"><span class="n">8</span>Aller plus loin : la preuve formelle</a></li><li><a href="#bilan"><span class="n">✓</span>Bilan</a></li></ol>
+<aside class="rail"><h4>Le parcours</h4><ol id="rail"><li><a href="#q1"><span class="n">1</span>Le bug qu&#x27;on peut attraper tôt</a></li><li><a href="#q2"><span class="n">2</span>Qu&#x27;est-ce qu&#x27;un type ?</a></li><li><a href="#q3"><span class="n">3</span>Lire une signature comme une phrase</a></li><li><a href="#q4"><span class="n">4</span>Réciproque et contraposée</a></li><li><a href="#q5"><span class="n">5</span>Enchaîner sans se tromper</a></li><li><a href="#q6"><span class="n">6</span>Une preuve = un programme</a></li><li><a href="#q7"><span class="n">7</span>Compiler, est-ce être sans bug ?</a></li><li><a href="#q8"><span class="n">8</span>Aller plus loin : la preuve formelle</a></li><li><a href="#montage"><span class="n">9</span>Construis-le</a></li><li><a href="#bilan"><span class="n">✓</span>Bilan</a></li></ol>
 <div class="prog"><span id="progtxt"></span><div class="bar"><i id="progbar"></i></div></div></aside>
 <main>
 <article class="step" id="q1">
@@ -110,6 +110,128 @@
 </div>
 <div class="art"><svg viewBox="0 0 220 130" role="img" aria-label="illustration"><text x="22.0" y="70" font-size="40" text-anchor="middle" fill="#eef1fb" font-family="Jost,sans-serif">📜</text><text x="22.0" y="107.8" fill="#aab2d3" font-size="11" font-family="Jost,sans-serif" text-anchor="middle">règles</text><text x="66.0" y="66" fill="#c4b5fd" font-size="26" font-family="Jost,sans-serif" text-anchor="middle">→</text><text x="110.0" y="70" font-size="40" text-anchor="middle" fill="#eef1fb" font-family="Jost,sans-serif">🖥️</text><text x="110.0" y="107.8" fill="#aab2d3" font-size="11" font-family="Jost,sans-serif" text-anchor="middle">programme</text><text x="154.0" y="66" fill="#c4b5fd" font-size="26" font-family="Jost,sans-serif" text-anchor="middle">→</text><text x="198.0" y="70" font-size="40" text-anchor="middle" fill="#eef1fb" font-family="Jost,sans-serif">✅</text><text x="198.0" y="107.8" fill="#aab2d3" font-size="11" font-family="Jost,sans-serif" text-anchor="middle">prouvé</text></svg><div class="cap">Prouver plutôt que tester</div></div>
 </article>
+<section class="step montage" id="montage">
+<div class="qhead"><div class="qnum">9</div><div><div class="qlab">Montage</div><h2>Construis-le avec une carte ESP32</h2></div></div>
+<p class="answer"><span class="genre">Maquette équivalente</span> Un compilateur est un programme, pas un appareil. L’équivalent est un <b>vérificateur à deux voyants</b> : deux boutons choisissent les arguments de la fonction <code>somme</code>. La carte regarde seulement leurs types. LED verte, le calcul est fait ; LED rouge, il est refusé sans avoir été lancé.</p>
+<div class="mt-cmd"><button type="button" data-nav="retour">◀ Retour</button><button type="button" data-nav="pause">Pause / lecture</button><button type="button" data-nav="avance">Avance ▶</button><button type="button" class="mt-plein">⤢ Agrandir</button></div>
+<div class="mt-cadre"><iframe src="../montages/03-compilateur.svg" title="Montage animé, étape par étape" loading="lazy" allowfullscreen></iframe></div>
+<p class="cap">Clique sur une étape, ou fais glisser la barre orange. Au clavier, après un clic dans le montage : flèches et espace.</p>
+<details><summary>Les composants</summary><ul class="mt-comp"><li><img src="../assets/composants/esp.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Carte ESP32 à 38 broches (NodeMCU-32S ou DevKitC)</span></li><li><img src="../assets/composants/plaque.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Plaque de montage 400 points</span></li><li><img src="../assets/composants/mm.jpg" alt="" width="110" height="110" loading="lazy"><span><b>8 ×</b> Câbles de connexion mâle-mâle</span></li><li><img src="../assets/composants/mf.jpg" alt="" width="110" height="110" loading="lazy"><span><b>4 ×</b> Câbles de connexion mâle-femelle</span></li><li><img src="../assets/composants/usb.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Câble USB vers micro-USB (données)</span></li><li><img src="../assets/composants/oled.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Écran OLED 0,96&quot; I2C, 128 × 64 (SSD1306)</span></li><li><img src="../assets/composants/btn.jpg" alt="" width="110" height="110" loading="lazy"><span><b>2 ×</b> Bouton-poussoir à 4 broches</span></li><li><img src="../assets/composants/rouge.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> LED rouge 5 mm</span></li><li><img src="../assets/composants/verte.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> LED verte 5 mm</span></li><li><img src="../assets/composants/r330.jpg" alt="" width="110" height="110" loading="lazy"><span><b>2 ×</b> Résistance 330 Ω (orange, orange, marron)</span></li></ul>
+<p class="mt-credits">Images : Espressif, Adafruit (CC BY-SA) et Raspberry Pi Foundation (CC BY-SA 4.0), recadrées et parfois recolorées ; dessins maison pour le potentiomètre et le condensateur.</p></details>
+<details><summary>Les branchements</summary><p>Les lettres et les numéros sont ceux imprimés sur la plaque. La broche 3V3 de la carte est dans la colonne 12.</p><table><thead><tr><th>De</th><th>Vers</th><th>Avec</th></tr></thead><tbody><tr><td>a12 (3V3)</td><td>ligne +</td><td>rouge</td></tr><tr><td>a25 (GND)</td><td>ligne −</td><td>noir</td></tr><tr><td>a1</td><td>a18 (broche 32)</td><td>jaune</td></tr><tr><td>a3</td><td>ligne −</td><td>noir</td></tr><tr><td>a4</td><td>a19 (broche 33)</td><td>vert</td></tr><tr><td>a6</td><td>ligne −</td><td>noir</td></tr><tr><td>a7</td><td>a20 (broche 25)</td><td>bleu</td></tr><tr><td>a9</td><td>a21 (broche 26)</td><td>orange</td></tr><tr><td>ligne −</td><td>GND</td><td>noir, mâle-femelle</td></tr><tr><td>ligne +</td><td>VCC</td><td>rouge, mâle-femelle</td></tr><tr><td>a23 (broche 14)</td><td>SCL</td><td>violet, mâle-femelle</td></tr><tr><td>a22 (broche 27)</td><td>SDA</td><td>blanc, mâle-femelle</td></tr><tr><td>b8</td><td>ligne −</td><td>résistance 330 Ω (Accepté)</td></tr><tr><td>b10</td><td>ligne −</td><td>résistance 330 Ω (Refusé)</td></tr></tbody></table></details>
+<details><summary>Le programme de la carte</summary><p>À installer dans Arduino IDE : cartes « esp32 » 4.0.0 ou plus, Adafruit SSD1306, Adafruit GFX. Ce programme a été compilé, mais pas encore essayé sur une vraie carte.</p>
+<div class="mt-cmd2"><button type="button" class="mt-copier">Copier le programme</button><a href="../montages/programmes/03-compilateur.ino" download>Télécharger le fichier .ino</a></div><pre class="mt-code" tabindex="0">/*
+  Construire un vérificateur de types (MorphoSite, projet 3)
+  Refuse somme(3, &quot;cinq&quot;) avant de l&#x27;exécuter, comme un compilateur.
+
+  Branchements :
+    3V3 -&gt; ligne +    GND -&gt; ligne -
+    a -&gt; broche 32 (autre patte sur ligne -)
+    b -&gt; broche 33 (autre patte sur ligne -)
+    Accepté -&gt; broche 25 (puis 330 ohms vers ligne -)
+    Refusé -&gt; broche 26 (puis 330 ohms vers ligne -)
+    écran OLED : GND -&gt; ligne -, VCC -&gt; ligne +, SCL -&gt; 14, SDA -&gt; 27
+
+  À installer dans Arduino IDE : cartes « esp32 » 4.0.0 ou plus, Adafruit SSD1306, Adafruit GFX.
+*/
+
+#include &lt;Wire.h&gt;
+#include &lt;Adafruit_GFX.h&gt;
+#include &lt;Adafruit_SSD1306.h&gt;
+
+const int ARGUMENT_A = 32;
+const int ARGUMENT_B = 33;
+const int ACCEPTE = 25;
+const int REFUSE = 26;
+
+Adafruit_SSD1306 ecran(128, 64, &amp;Wire, -1);
+
+// Écrit une ligne de texte (21 caractères au plus) à la hauteur y.
+void ecrire(int y, const char *modele, ...) {
+  char texte[40];
+  va_list valeurs;
+  va_start(valeurs, modele);
+  vsnprintf(texte, sizeof(texte), modele, valeurs);
+  va_end(valeurs);
+  ecran.setCursor(0, y);
+  ecran.print(texte);
+}
+
+// Vrai une seule fois, quand le bouton est pressé puis relâché.
+bool appui(int broche) {
+  if (digitalRead(broche) == HIGH) return false;
+  delay(20);
+  while (digitalRead(broche) == LOW) delay(5);
+  return true;
+}
+
+void preparer() {
+  Serial.begin(115200);
+  Wire.begin(27, 14);                       // SDA, SCL
+  ecran.begin(SSD1306_SWITCHCAPVCC, 0x3C);
+  ecran.setTextColor(SSD1306_WHITE);
+  ecran.setTextWrap(false);
+  pinMode(ARGUMENT_A, INPUT_PULLUP);
+  pinMode(ARGUMENT_B, INPUT_PULLUP);
+  pinMode(ACCEPTE, OUTPUT);
+  pinMode(REFUSE, OUTPUT);
+}
+
+enum Type { ENTIER, TEXTE, BOOLEEN };
+const char *NOM_TYPE[] = {&quot;Entier&quot;, &quot;Texte&quot;, &quot;Booleen&quot;};
+
+struct Valeur {
+  const char *ecriture;
+  Type type;
+  int nombre;        // utile seulement si le type est ENTIER
+};
+const Valeur VALEURS[] = {
+  {&quot;3&quot;, ENTIER, 3}, {&quot;\&quot;cinq\&quot;&quot;, TEXTE, 0}, {&quot;5&quot;, ENTIER, 5}, {&quot;vrai&quot;, BOOLEEN, 0},
+};
+const int NB = 4;
+int a = 0, b = 1;
+
+// La signature : somme : Entier x Entier -&gt; Entier
+const Type ATTENDU_A = ENTIER;
+const Type ATTENDU_B = ENTIER;
+
+// Vérifie les types sans jamais faire l&#x27;addition.
+bool typesCorrects(Valeur x, Valeur y) {
+  return x.type == ATTENDU_A &amp;&amp; y.type == ATTENDU_B;
+}
+
+int somme(int x, int y) {
+  return x + y;
+}
+
+void setup() {
+  preparer();
+}
+
+void loop() {
+  if (appui(ARGUMENT_A)) a = (a + 1) % NB;
+  if (appui(ARGUMENT_B)) b = (b + 1) % NB;
+  Valeur x = VALEURS[a], y = VALEURS[b];
+  bool ok = typesCorrects(x, y);
+  digitalWrite(ACCEPTE, ok);
+  digitalWrite(REFUSE, !ok);
+
+  ecran.clearDisplay();
+  ecrire(0, &quot;somme(%s,%s)&quot;, x.ecriture, y.ecriture);
+  ecrire(14, &quot;a : %s&quot;, NOM_TYPE[x.type]);
+  ecrire(24, &quot;b : %s&quot;, NOM_TYPE[y.type]);
+  if (ok) {
+    ecrire(40, &quot;types corrects&quot;);
+    ecrire(52, &quot;resultat : %d&quot;, somme(x.nombre, y.nombre));
+  } else {
+    ecrire(40, &quot;type mismatch&quot;);
+    ecrire(52, &quot;%s n&#x27;est pas Entier&quot;, x.type != ENTIER ? &quot;a&quot; : &quot;b&quot;);
+  }
+  ecran.display();
+}
+</pre></details>
+<details><summary>Formules, notions et théorèmes à chaque étape</summary><h3>Rassemble les pièces</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">nombre de pièces = Σ quantités = 22 (fils compris)</td><td data-niveau="Notion">Somme, dénombrement</td><td data-niveau="Niveau">Collège</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">U en volts, I en ampères, R en ohms</td><td data-niveau="Notion">Grandeurs et unités</td><td data-niveau="Niveau">Collège</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">Cu (fils), Si (puces)</td><td data-niveau="Notion">Symboles des éléments, conducteur et semi-conducteur</td><td data-niveau="Niveau">Collège, lycée</td></tr></tbody></table></div><h3>Étape 1 : Enfonce la carte ESP32</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">xₙ = x₁ + (n − 1) × 2,54 mm</td><td data-niveau="Notion">Suite arithmétique</td><td data-niveau="Niveau">Première</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">« être relié à » : réflexive, symétrique, transitive</td><td data-niveau="Notion">Relation d’équivalence : 5 trous reliés = une classe</td><td data-niveau="Niveau">Licence</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">deux trous reliés : U = 0 V entre eux</td><td data-niveau="Notion">Équipotentielle</td><td data-niveau="Niveau">Lycée</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">Cu : cations dans un nuage d’électrons libres</td><td data-niveau="Notion">Liaison métallique</td><td data-niveau="Niveau">Lycée</td></tr></tbody></table></div><h3>Étape 2 : Alimente les deux lignes</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">U(AC) = U(AB) + U(BC)</td><td data-niveau="Notion">Même règle que la relation de Chasles</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">V(ligne +) = 3,3 V ; V(ligne −) = 0 V</td><td data-niveau="Notion">Potentiels, choix d’une référence</td><td data-niveau="Niveau">Lycée</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">Σ I entrants = Σ I sortants</td><td data-niveau="Notion">Loi des nœuds</td><td data-niveau="Niveau">Quatrième</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">les électrons ne se créent ni ne se perdent</td><td data-niveau="Notion">Conservation de la charge</td><td data-niveau="Niveau">Lycée</td></tr></tbody></table></div><h3>Étape 3 : Pose les 2 boutons</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">appui ⟼ 0 ; relâché ⟼ 1</td><td data-niveau="Notion">Fonction à deux valeurs, variable booléenne</td><td data-niveau="Niveau">Collège, seconde</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">I = 3,3 ÷ 45 000 ≈ 73 µA</td><td data-niveau="Notion">Loi d’Ohm dans la résistance de tirage interne de la carte (45 kΩ environ)</td><td data-niveau="Niveau">Quatrième</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">électrons libres du métal</td><td data-niveau="Notion">Conducteur : le contact ferme le circuit</td><td data-niveau="Niveau">Collège</td></tr></tbody></table></div><h3>Étape 4 : Pose les 2 LED et résistances</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">I = (3,3 − 2,1) ÷ 330 ≈ 3,6 mA</td><td data-niveau="Notion">Équation du premier degré</td><td data-niveau="Niveau">Quatrième</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">U = R × I dans la résistance de 330 Ω</td><td data-niveau="Notion">Loi des mailles et loi d’Ohm : la résistance protège la LED</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">E = h·c ÷ λ ≈ 2,19 eV pour λ ≈ 565 nm</td><td data-niveau="Notion">Photon : l’électricité devient lumière</td><td data-niveau="Niveau">Première</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">composés de gallium (Ga, As, P…)</td><td data-niveau="Notion">Semi-conducteur ; sa composition fixe la couleur</td><td data-niveau="Niveau">Supérieur</td></tr></tbody></table></div><h3>Étape 5 : Relie l’écran</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">128 × 64 = 2⁷ × 2⁶ = 2¹³ = 8 192 pixels</td><td data-niveau="Notion">Puissances de 2, produit</td><td data-niveau="Niveau">Quatrième</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">pixel = (x, y), avec 0 ≤ x ≤ 127 et 0 ≤ y ≤ 63</td><td data-niveau="Notion">Repérage dans le plan (axe y vers le bas)</td><td data-niveau="Niveau">Collège</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">un bit de donnée à chaque battement d’horloge</td><td data-niveau="Notion">Signal numérique, transmission série I2C</td><td data-niveau="Niveau">Lycée</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">couche organique : carbone, hydrogène, azote</td><td data-niveau="Notion">Molécules qui émettent de la lumière sous tension</td><td data-niveau="Niveau">Supérieur</td></tr></tbody></table></div><h3>Étape 6 : Branche le câble USB</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">3,3 ÷ 5 = 0,66 = 66 %</td><td data-niveau="Notion">Proportion, pourcentage</td><td data-niveau="Niveau">Cinquième</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">P perdue = (5 − 3,3) × I ; 0,17 W pour 100 mA</td><td data-niveau="Notion">Régulateur de la carte, effet Joule</td><td data-niveau="Niveau">Troisième, première</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">E = P × t</td><td data-niveau="Notion">Énergie électrique</td><td data-niveau="Niveau">Troisième</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">cuivre des fils, plastique de la gaine</td><td data-niveau="Notion">Conducteur et isolant</td><td data-niveau="Niveau">Collège</td></tr></tbody></table></div><h3>Étape 7 : Envoie le programme</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">somme : ℤ × ℤ → ℤ</td><td data-niveau="Notion">Fonction, ensemble de départ, produit cartésien</td><td data-niveau="Niveau">Seconde, licence</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">Entier ∧ Entier ⇒ Entier</td><td data-niveau="Notion">Implication ; correspondance de Curry-Howard : un type est un énoncé, un programme est sa preuve</td><td data-niveau="Niveau">Licence, master</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">(P ⇒ Q) ⇔ (non Q ⇒ non P)</td><td data-niveau="Notion">Contraposée : si le type est faux, l’appel est refusé</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">sortie à 1 : 3,3 V ; sortie à 0 : 0 V</td><td data-niveau="Notion">Deux niveaux de tension codent vrai et faux</td><td data-niveau="Niveau">Seconde</td></tr></tbody></table></div><h3>Étape 8 : Fais l’essai</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">4 × 4 = 16 appels possibles, 2 × 2 = 4 acceptés</td><td data-niveau="Notion">Dénombrement, produit cartésien</td><td data-niveau="Niveau">Collège, première</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">compile ⇒ types cohérents, et pas plus</td><td data-niveau="Notion">Implication sans réciproque : un programme accepté peut encore être faux</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">g ∘ f existe si l’arrivée de f est le départ de g</td><td data-niveau="Notion">Composition de fonctions</td><td data-niveau="Niveau">Terminale</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">λ rouge ≈ 630 nm, λ vert ≈ 565 nm</td><td data-niveau="Notion">Longueur d’onde et couleur</td><td data-niveau="Niveau">Seconde</td></tr></tbody></table></div></details>
+</section>
 <section class="recap" id="bilan"><div class="qlab">Bilan</div><h2>Vérifier un programme, c&#x27;est vérifier une démonstration</h2>
 <div class="chain"><span>énoncé</span><em>→</em><span>type</span><em>→</em><span>programme</span><em>→</em><span>vérification</span><em>→</em><span>accepté ou refusé</span></div>
 <table><thead><tr><th>Transformation</th><th>Ce qui est conservé</th><th>Ce qui change</th></tr></thead><tbody><tr><td>Énoncé → type</td><td>le sens logique</td><td>le langage : mots devient code</td></tr><tr><td>Preuve → programme</td><td>la validité du raisonnement</td><td>la forme : texte devient instructions</td></tr><tr><td>Composition</td><td>la cohérence des étapes</td><td>la longueur du raisonnement</td></tr><tr><td>Contraposée</td><td>la vérité de l&#x27;énoncé</td><td>le point de vue</td></tr></tbody></table>
@@ -207,5 +329,6 @@ window.addEventListener('scroll',upd,{passive:true});upd();
 </script>
 <script src="../famzak-progres.js" data-site="morphosite"></script>
 <script src="../assets/defi.js"></script>
+<script src="../assets/montage.js"></script>
 </body>
 </html>

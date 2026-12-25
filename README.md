@@ -17,6 +17,16 @@ Complément du livre *Les Mathématiques des Transformations* : 32 projets concr
 
 Progression liée au code élève : `famzak-progres.js` (même fichier sur les sites FamZakSites) envoie les progrès des jeux au serveur de suivi de RoutineSite (routes `/progres/…`, Worker 1.6) sous le code de l'élève, saisi une fois (bouton 👤 en bas à droite). Sans code, tout reste sur l'appareil.
 
+## Les montages (étape « Construis-le »)
+
+Chaque parcours se termine, avant le bilan, par un montage électronique autour d'une carte ESP32 : assemblage animé (boutons Retour, Pause, Avance, barre à faire glisser), composants en images, branchements, programme et formules de chaque étape. Une étiquette dit si le montage est réel, réduit, ou s'il s'agit d'une maquette ou d'un simulateur.
+
+- `montages/NN-….svg` : l'animation, autonome, affichée dans un cadre ; `montages/programmes/` : les programmes Arduino ; `assets/composants/` : les images ; `assets/montage.js` : commandes de la page.
+- `_source/montages.json` : composants, branchements et formules, lus par `build.py` (`render_montage`).
+- `_source/montages/` : générateur des montages 2 à 32 (une fiche par projet dans `proj/pNN.py`). Les écrans de l'animation viennent du vrai programme, exécuté sur l'ordinateur grâce aux remplaçants de `sim/`. Il faut `g++` et les bibliothèques Arduino Adafruit GFX et TinyGPSPlus (variable `ARDUINO_LIBS`), puis, une fois : `sh sim/compiler.sh`. Ensuite `python3 build.py`, `python3 export.py ../..` et, depuis `_source/`, `python3 build.py`.
+- Le montage 1 (thermomètre) a été dessiné à part : son SVG et son programme se modifient directement dans `montages/`.
+- Images : Espressif et Adafruit (CC BY-SA), Raspberry Pi Foundation (CC BY-SA 4.0), recadrées et parfois recolorées. `sim/qrgen.*` : Project Nayuki (MIT).
+
 ## Les défis (projets personnels corrigés par Claude)
 
 Chaque page de projet se termine par un **défi** : le « Projet personnel » du chapitre correspondant de l'annexe C du livre. L'élève écrit son travail et colle jusqu'à 5 liens (tableur, captures, dessin…), puis clique sur « Rendre mon défi et demander la correction ». Claude lit le texte et les liens, commente, propose des pistes et note sur 20.

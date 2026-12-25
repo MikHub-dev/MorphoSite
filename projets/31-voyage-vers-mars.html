@@ -26,7 +26,7 @@
 </div><div class="hero-art"><div class="hero-emoji">🚀</div></div></div>
 </div></section>
 <div class="wrap"><div class="layout">
-<aside class="rail"><h4>Le parcours</h4><ol id="rail"><li><a href="#q1"><span class="n">1</span>Pourquoi pas tout droit ?</a></li><li><a href="#q2"><span class="n">2</span>Les règles du ciel</a></li><li><a href="#q3"><span class="n">3</span>La route économe</a></li><li><a href="#q4"><span class="n">4</span>La taille de l&#x27;ellipse</a></li><li><a href="#q5"><span class="n">5</span>Combien de temps ?</a></li><li><a href="#q6"><span class="n">6</span>Aller un peu plus vite</a></li><li><a href="#q7"><span class="n">7</span>Plusieurs points de vue</a></li><li><a href="#q8"><span class="n">8</span>Le coup de pouce gratuit</a></li><li><a href="#bilan"><span class="n">✓</span>Bilan</a></li></ol>
+<aside class="rail"><h4>Le parcours</h4><ol id="rail"><li><a href="#q1"><span class="n">1</span>Pourquoi pas tout droit ?</a></li><li><a href="#q2"><span class="n">2</span>Les règles du ciel</a></li><li><a href="#q3"><span class="n">3</span>La route économe</a></li><li><a href="#q4"><span class="n">4</span>La taille de l&#x27;ellipse</a></li><li><a href="#q5"><span class="n">5</span>Combien de temps ?</a></li><li><a href="#q6"><span class="n">6</span>Aller un peu plus vite</a></li><li><a href="#q7"><span class="n">7</span>Plusieurs points de vue</a></li><li><a href="#q8"><span class="n">8</span>Le coup de pouce gratuit</a></li><li><a href="#montage"><span class="n">9</span>Construis-le</a></li><li><a href="#bilan"><span class="n">✓</span>Bilan</a></li></ol>
 <div class="prog"><span id="progtxt"></span><div class="bar"><i id="progbar"></i></div></div></aside>
 <main>
 <article class="step" id="q1">
@@ -110,6 +110,134 @@
 </div>
 <div class="art"><svg viewBox="0 0 220 130" role="img" aria-label="illustration"><text x="22.0" y="70" font-size="40" text-anchor="middle" fill="#eef1fb" font-family="Jost,sans-serif">🛰️</text><text x="22.0" y="107.8" fill="#aab2d3" font-size="11" font-family="Jost,sans-serif" text-anchor="middle">arrivée</text><text x="66.0" y="70" font-size="40" text-anchor="middle" fill="#eef1fb" font-family="Jost,sans-serif">↷</text><text x="110.0" y="70" font-size="40" text-anchor="middle" fill="#eef1fb" font-family="Jost,sans-serif">🪐</text><text x="110.0" y="107.8" fill="#aab2d3" font-size="11" font-family="Jost,sans-serif" text-anchor="middle">survol</text><text x="154.0" y="66" fill="#c4b5fd" font-size="26" font-family="Jost,sans-serif" text-anchor="middle">→</text><text x="198.0" y="70" font-size="40" text-anchor="middle" fill="#eef1fb" font-family="Jost,sans-serif">🚀</text><text x="198.0" y="101.2" fill="#aab2d3" font-size="11" font-family="Jost,sans-serif" text-anchor="middle">plus</text><text x="198.0" y="114.5" fill="#aab2d3" font-size="11" font-family="Jost,sans-serif" text-anchor="middle">vite</text></svg><div class="cap">Emprunter l&#x27;élan d&#x27;une planète</div></div>
 </article>
+<section class="step montage" id="montage">
+<div class="qhead"><div class="qnum">9</div><div><div class="qlab">Montage</div><h2>Construis-le avec une carte ESP32</h2></div></div>
+<p class="answer"><span class="genre">Simulateur</span> La fusée reste à inventer : l’équivalent est un <b>simulateur de fenêtre de tir</b>. Le potentiomètre règle l’avance de Mars au départ, le bouton lance la sonde sur sa demi-ellipse. Si la date est bonne, elle arrive en même temps que Mars, 259 jours plus tard.</p>
+<div class="mt-cmd"><button type="button" data-nav="retour">◀ Retour</button><button type="button" data-nav="pause">Pause / lecture</button><button type="button" data-nav="avance">Avance ▶</button><button type="button" class="mt-plein">⤢ Agrandir</button></div>
+<div class="mt-cadre"><iframe src="../montages/31-voyage-vers-mars.svg" title="Montage animé, étape par étape" loading="lazy" allowfullscreen></iframe></div>
+<p class="cap">Clique sur une étape, ou fais glisser la barre orange. Au clavier, après un clic dans le montage : flèches et espace.</p>
+<details><summary>Les composants</summary><ul class="mt-comp"><li><img src="../assets/composants/esp.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Carte ESP32 à 38 broches (NodeMCU-32S ou DevKitC)</span></li><li><img src="../assets/composants/plaque.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Plaque de montage 400 points</span></li><li><img src="../assets/composants/mm.jpg" alt="" width="110" height="110" loading="lazy"><span><b>8 ×</b> Câbles de connexion mâle-mâle</span></li><li><img src="../assets/composants/mf.jpg" alt="" width="110" height="110" loading="lazy"><span><b>4 ×</b> Câbles de connexion mâle-femelle</span></li><li><img src="../assets/composants/usb.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Câble USB vers micro-USB (données)</span></li><li><img src="../assets/composants/oled.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Écran OLED 0,96&quot; I2C, 128 × 64 (SSD1306)</span></li><li><img src="../assets/composants/btn.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Bouton-poussoir à 4 broches</span></li><li><img src="../assets/composants/pot.svg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Potentiomètre ajustable 10 kΩ, 3 broches en ligne</span></li><li><img src="../assets/composants/verte.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> LED verte 5 mm</span></li><li><img src="../assets/composants/r330.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Résistance 330 Ω (orange, orange, marron)</span></li></ul>
+<p class="mt-credits">Images : Espressif, Adafruit (CC BY-SA) et Raspberry Pi Foundation (CC BY-SA 4.0), recadrées et parfois recolorées ; dessins maison pour le potentiomètre et le condensateur.</p></details>
+<details><summary>Les branchements</summary><p>Les lettres et les numéros sont ceux imprimés sur la plaque. La broche 3V3 de la carte est dans la colonne 12.</p><table><thead><tr><th>De</th><th>Vers</th><th>Avec</th></tr></thead><tbody><tr><td>a12 (3V3)</td><td>ligne +</td><td>rouge</td></tr><tr><td>a25 (GND)</td><td>ligne −</td><td>noir</td></tr><tr><td>a1</td><td>ligne +</td><td>rouge</td></tr><tr><td>a2</td><td>a16 (broche 34)</td><td>jaune</td></tr><tr><td>a3</td><td>ligne −</td><td>noir</td></tr><tr><td>a5</td><td>a18 (broche 32)</td><td>vert</td></tr><tr><td>a7</td><td>ligne −</td><td>noir</td></tr><tr><td>a8</td><td>a19 (broche 33)</td><td>bleu</td></tr><tr><td>ligne −</td><td>GND</td><td>noir, mâle-femelle</td></tr><tr><td>ligne +</td><td>VCC</td><td>rouge, mâle-femelle</td></tr><tr><td>a23 (broche 14)</td><td>SCL</td><td>orange, mâle-femelle</td></tr><tr><td>a22 (broche 27)</td><td>SDA</td><td>violet, mâle-femelle</td></tr><tr><td>b9</td><td>ligne −</td><td>résistance 330 Ω (Rendez-vous)</td></tr></tbody></table></details>
+<details><summary>Le programme de la carte</summary><p>À installer dans Arduino IDE : cartes « esp32 » 4.0.0 ou plus, Adafruit SSD1306, Adafruit GFX. Ce programme a été compilé, mais pas encore essayé sur une vraie carte.</p>
+<div class="mt-cmd2"><button type="button" class="mt-copier">Copier le programme</button><a href="../montages/programmes/31-voyage-vers-mars.ino" download>Télécharger le fichier .ino</a></div><pre class="mt-code" tabindex="0">/*
+  Construire un planificateur de voyage vers Mars (MorphoSite, projet 31)
+  Trajet de Hohmann : il faut partir quand Mars a 44 degrés d&#x27;avance.
+
+  Branchements :
+    3V3 -&gt; ligne +    GND -&gt; ligne -
+    Avance -&gt; broche 34
+    Lancer -&gt; broche 32 (autre patte sur ligne -)
+    Rendez-vous -&gt; broche 33 (puis 330 ohms vers ligne -)
+    écran OLED : GND -&gt; ligne -, VCC -&gt; ligne +, SCL -&gt; 14, SDA -&gt; 27
+
+  À installer dans Arduino IDE : cartes « esp32 » 4.0.0 ou plus, Adafruit SSD1306, Adafruit GFX.
+*/
+
+#include &lt;Wire.h&gt;
+#include &lt;Adafruit_GFX.h&gt;
+#include &lt;Adafruit_SSD1306.h&gt;
+
+const int AVANCE = 34;
+const int LANCER = 32;
+const int ARRIVE = 33;
+
+Adafruit_SSD1306 ecran(128, 64, &amp;Wire, -1);
+
+// Écrit une ligne de texte (21 caractères au plus) à la hauteur y.
+void ecrire(int y, const char *modele, ...) {
+  char texte[40];
+  va_list valeurs;
+  va_start(valeurs, modele);
+  vsnprintf(texte, sizeof(texte), modele, valeurs);
+  va_end(valeurs);
+  ecran.setCursor(0, y);
+  ecran.print(texte);
+}
+
+// Vrai une seule fois, quand le bouton est pressé puis relâché.
+bool appui(int broche) {
+  if (digitalRead(broche) == HIGH) return false;
+  delay(20);
+  while (digitalRead(broche) == LOW) delay(5);
+  return true;
+}
+
+void preparer() {
+  Serial.begin(115200);
+  Wire.begin(27, 14);                       // SDA, SCL
+  ecran.begin(SSD1306_SWITCHCAPVCC, 0x3C);
+  ecran.setTextColor(SSD1306_WHITE);
+  ecran.setTextWrap(false);
+  pinMode(LANCER, INPUT_PULLUP);
+  pinMode(ARRIVE, OUTPUT);
+}
+
+const float R_TERRE = 1, R_MARS = 1.524;               // en unités astronomiques
+const float A_ = (R_TERRE + R_MARS) / 2;               // demi-grand axe : 1,262
+const float EXC = (R_MARS - R_TERRE) / (R_MARS + R_TERRE);
+const float VOYAGE = 0.5 * pow(A_, 1.5) * 365.25;      // Kepler : environ 259 jours
+const float ANNEE_MARS = pow(R_MARS, 1.5) * 365.25;    // 687 jours
+const float PIXELS = 20;                               // 1 UA = 20 pixels
+bool enVol = false;
+float jour = 0, avanceMars = 0;
+
+// Position angulaire de la sonde après t jours : on résout l&#x27;équation de Kepler.
+float angleSonde(float t, float &amp;rayon) {
+  float moyenne = PI * t / VOYAGE, e = moyenne;
+  for (int i = 0; i &lt; 8; i++) e -= (e - EXC * sin(e) - moyenne) / (1 - EXC * cos(e));   // Newton
+  rayon = A_ * (1 - EXC * cos(e));
+  return 2 * atan2(sqrt(1 + EXC) * sin(e / 2), sqrt(1 - EXC) * cos(e / 2));
+}
+
+void placer(float rayon, float angle, int taille) {
+  int x = 96 + PIXELS * rayon * cos(angle), y = 32 - PIXELS * rayon * sin(angle);
+  if (taille) ecran.fillCircle(x, y, taille, SSD1306_WHITE);
+  else ecran.drawPixel(x, y, SSD1306_WHITE);
+}
+
+float marsA(float t) { return avanceMars * PI / 180 + TWO_PI * t / ANNEE_MARS; }
+
+void setup() {
+  preparer();
+}
+
+void loop() {
+  if (!enVol &amp;&amp; jour == 0) avanceMars = round(120.0 * analogRead(AVANCE) / 4095);
+  if (appui(LANCER)) {
+    if (jour &gt; 0) { jour = 0; enVol = false; }         // retour au départ
+    else enVol = true;
+  }
+  if (enVol) {
+    jour = min(jour + 3, VOYAGE);
+    if (jour &gt;= VOYAGE) enVol = false;
+    delay(60);
+  }
+  float rayon, angle = angleSonde(jour, rayon);
+  float ecart = (marsA(jour) - angle) * 180 / PI;
+  bool fini = jour &gt;= VOYAGE;
+  digitalWrite(ARRIVE, fini &amp;&amp; fabs(ecart) &lt; 3);
+
+  ecran.clearDisplay();
+  ecrire(0, &quot;avance&quot;);
+  ecrire(9, &quot;%.0f deg&quot;, avanceMars);
+  ecrire(24, &quot;jour %.0f&quot;, jour);
+  if (fini) {
+    ecrire(38, fabs(ecart) &lt; 3 ? &quot;RENDEZ-VOUS&quot; : &quot;RATE de&quot;);
+    if (fabs(ecart) &gt;= 3) ecrire(48, &quot;%.0f Mkm&quot;, 2 * R_MARS * sin(fabs(ecart) * PI / 360) * 149.6);
+  }
+  ecran.fillCircle(96, 32, 3, SSD1306_WHITE);          // le Soleil
+  for (int d = 0; d &lt; 360; d += 8) placer(R_TERRE, d * PI / 180, 0);
+  for (int d = 0; d &lt; 360; d += 6) placer(R_MARS, d * PI / 180, 0);
+  for (float t = 0; t &lt; jour; t += 4) { float r, a = angleSonde(t, r); placer(r, a, 0); }
+  placer(R_TERRE, TWO_PI * jour / 365.25, 1);
+  placer(R_MARS, marsA(jour), 2);
+  if (jour &gt; 0) placer(rayon, angle, 1);
+  ecran.display();
+}
+</pre></details>
+<details><summary>Formules, notions et théorèmes à chaque étape</summary><h3>Rassemble les pièces</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">nombre de pièces = Σ quantités = 20 (fils compris)</td><td data-niveau="Notion">Somme, dénombrement</td><td data-niveau="Niveau">Collège</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">U en volts, I en ampères, R en ohms</td><td data-niveau="Notion">Grandeurs et unités</td><td data-niveau="Niveau">Collège</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">Cu (fils), Si (puces)</td><td data-niveau="Notion">Symboles des éléments, conducteur et semi-conducteur</td><td data-niveau="Niveau">Collège, lycée</td></tr></tbody></table></div><h3>Étape 1 : Enfonce la carte ESP32</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">xₙ = x₁ + (n − 1) × 2,54 mm</td><td data-niveau="Notion">Suite arithmétique</td><td data-niveau="Niveau">Première</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">« être relié à » : réflexive, symétrique, transitive</td><td data-niveau="Notion">Relation d’équivalence : 5 trous reliés = une classe</td><td data-niveau="Niveau">Licence</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">deux trous reliés : U = 0 V entre eux</td><td data-niveau="Notion">Équipotentielle</td><td data-niveau="Niveau">Lycée</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">Cu : cations dans un nuage d’électrons libres</td><td data-niveau="Notion">Liaison métallique</td><td data-niveau="Niveau">Lycée</td></tr></tbody></table></div><h3>Étape 2 : Alimente les deux lignes</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">U(AC) = U(AB) + U(BC)</td><td data-niveau="Notion">Même règle que la relation de Chasles</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">V(ligne +) = 3,3 V ; V(ligne −) = 0 V</td><td data-niveau="Notion">Potentiels, choix d’une référence</td><td data-niveau="Niveau">Lycée</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">Σ I entrants = Σ I sortants</td><td data-niveau="Notion">Loi des nœuds</td><td data-niveau="Niveau">Quatrième</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">les électrons ne se créent ni ne se perdent</td><td data-niveau="Notion">Conservation de la charge</td><td data-niveau="Niveau">Lycée</td></tr></tbody></table></div><h3>Étape 3 : Pose le potentiomètre</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">U = 3,3 × x, avec 0 ≤ x ≤ 1</td><td data-niveau="Notion">Fonction linéaire, proportionnalité</td><td data-niveau="Niveau">Troisième</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">N = arrondi(4 095 × U ÷ 3,3)</td><td data-niveau="Notion">Arrondi : 2¹² = 4 096 valeurs possibles</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">U = 3,3 × R₂ ÷ (R₁ + R₂)</td><td data-niveau="Notion">Pont diviseur de tension</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">cermet : céramique et métal</td><td data-niveau="Notion">Matériau composite conducteur</td><td data-niveau="Niveau">Supérieur</td></tr></tbody></table></div><h3>Étape 4 : Pose le bouton</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">appui ⟼ 0 ; relâché ⟼ 1</td><td data-niveau="Notion">Fonction à deux valeurs, variable booléenne</td><td data-niveau="Niveau">Collège, seconde</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">I = 3,3 ÷ 45 000 ≈ 73 µA</td><td data-niveau="Notion">Loi d’Ohm dans la résistance de tirage interne de la carte (45 kΩ environ)</td><td data-niveau="Niveau">Quatrième</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">électrons libres du métal</td><td data-niveau="Notion">Conducteur : le contact ferme le circuit</td><td data-niveau="Niveau">Collège</td></tr></tbody></table></div><h3>Étape 5 : Pose la LED et sa résistance</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">I = (3,3 − 2,1) ÷ 330 ≈ 3,6 mA</td><td data-niveau="Notion">Équation du premier degré</td><td data-niveau="Niveau">Quatrième</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">U = R × I dans la résistance de 330 Ω</td><td data-niveau="Notion">Loi des mailles et loi d’Ohm : la résistance protège la LED</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">E = h·c ÷ λ ≈ 2,19 eV pour λ ≈ 565 nm</td><td data-niveau="Notion">Photon : l’électricité devient lumière</td><td data-niveau="Niveau">Première</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">composés de gallium (Ga, As, P…)</td><td data-niveau="Notion">Semi-conducteur ; sa composition fixe la couleur</td><td data-niveau="Niveau">Supérieur</td></tr></tbody></table></div><h3>Étape 6 : Relie l’écran</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">128 × 64 = 2⁷ × 2⁶ = 2¹³ = 8 192 pixels</td><td data-niveau="Notion">Puissances de 2, produit</td><td data-niveau="Niveau">Quatrième</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">pixel = (x, y), avec 0 ≤ x ≤ 127 et 0 ≤ y ≤ 63</td><td data-niveau="Notion">Repérage dans le plan (axe y vers le bas)</td><td data-niveau="Niveau">Collège</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">un bit de donnée à chaque battement d’horloge</td><td data-niveau="Notion">Signal numérique, transmission série I2C</td><td data-niveau="Niveau">Lycée</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">couche organique : carbone, hydrogène, azote</td><td data-niveau="Notion">Molécules qui émettent de la lumière sous tension</td><td data-niveau="Niveau">Supérieur</td></tr></tbody></table></div><h3>Étape 7 : Branche le câble USB</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">3,3 ÷ 5 = 0,66 = 66 %</td><td data-niveau="Notion">Proportion, pourcentage</td><td data-niveau="Niveau">Cinquième</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">P perdue = (5 − 3,3) × I ; 0,17 W pour 100 mA</td><td data-niveau="Notion">Régulateur de la carte, effet Joule</td><td data-niveau="Niveau">Troisième, première</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">E = P × t</td><td data-niveau="Notion">Énergie électrique</td><td data-niveau="Niveau">Troisième</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">cuivre des fils, plastique de la gaine</td><td data-niveau="Notion">Conducteur et isolant</td><td data-niveau="Niveau">Collège</td></tr></tbody></table></div><h3>Étape 8 : Envoie le programme</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">xₙ₊₁ = xₙ − f(xₙ) ÷ f′(xₙ)</td><td data-niveau="Notion">Méthode de Newton, dérivée</td><td data-niveau="Niveau">Terminale, supérieur</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">x = r cos θ ; y = r sin θ</td><td data-niveau="Notion">Coordonnées polaires, trigonométrie</td><td data-niveau="Niveau">Première</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">T² ÷ a³ = constante</td><td data-niveau="Notion">Troisième loi de Kepler</td><td data-niveau="Niveau">Terminale</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">une planète va plus vite près du Soleil</td><td data-niveau="Notion">Deuxième loi de Kepler (loi des aires)</td><td data-niveau="Niveau">Terminale</td></tr></tbody></table></div><h3>Étape 9 : Fais l’essai</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">180 − 360 × 258,9 ÷ 687 ≈ 44,3°</td><td data-niveau="Notion">Proportionnalité, angles</td><td data-niveau="Niveau">Collège</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">a = (1 + 1,524) ÷ 2 = 1,262 UA</td><td data-niveau="Notion">Moyenne ; grand axe d’une ellipse</td><td data-niveau="Niveau">Collège, supérieur</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">1 ÷ (1 ÷ 365,25 − 1 ÷ 687) ≈ 780 jours</td><td data-niveau="Notion">Période synodique : une fenêtre tous les 26 mois</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">v/Soleil = v/planète + v planète/Soleil</td><td data-niveau="Notion">Composition des vitesses, référentiel</td><td data-niveau="Niveau">Seconde, terminale</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">2 H₂ + O₂ → 2 H₂O</td><td data-niveau="Notion">Combustion dans un moteur-fusée</td><td data-niveau="Niveau">Quatrième, seconde</td></tr></tbody></table></div></details>
+</section>
 <section class="recap" id="bilan"><div class="qlab">Bilan</div><h2>Laisser la gravité faire le travail</h2>
 <div class="chain"><span>orbite Terre</span><em>→</em><span>poussée</span><em>→</em><span>demi-ellipse</span><em>→</em><span>poussée</span><em>→</em><span>orbite Mars</span></div>
 <table><thead><tr><th>Transformation</th><th>Ce qui est conservé</th><th>Ce qui change</th></tr></thead><tbody><tr><td>Transfert de Hohmann</td><td>l&#x27;énergie (entre les poussées)</td><td>l&#x27;orbite</td></tr><tr><td>Changement de référentiel</td><td>la trajectoire physique</td><td>sa description</td></tr><tr><td>Assistance gravitationnelle</td><td>la vitesse vue de la planète</td><td>la vitesse vue du Soleil</td></tr></tbody></table>
@@ -210,5 +338,6 @@ window.addEventListener('scroll',upd,{passive:true});upd();
 </script>
 <script src="../famzak-progres.js" data-site="morphosite"></script>
 <script src="../assets/defi.js"></script>
+<script src="../assets/montage.js"></script>
 </body>
 </html>

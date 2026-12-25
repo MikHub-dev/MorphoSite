@@ -50,7 +50,7 @@
         </svg></div></div>
 </div></section>
 <div class="wrap"><div class="layout">
-<aside class="rail"><h4>Le parcours</h4><ol id="rail"><li><a href="#q1"><span class="n">1</span>Qu&#x27;est-ce qui le fait tenir en l&#x27;air ?</a></li><li><a href="#q2"><span class="n">2</span>Comment avance-t-il et tourne-t-il ?</a></li><li><a href="#q3"><span class="n">3</span>Comment décrire où il est ?</a></li><li><a href="#q4"><span class="n">4</span>Comment décrire de quel côté il penche ?</a></li><li><a href="#q5"><span class="n">5</span>Pourquoi trois angles ne suffisent pas ?</a></li><li><a href="#q6"><span class="n">6</span>Comment sent-il qu&#x27;il penche ?</a></li><li><a href="#q7"><span class="n">7</span>Comment nettoyer des mesures qui tremblent ?</a></li><li><a href="#q8"><span class="n">8</span>Comment se redresse-t-il tout seul ?</a></li><li><a href="#q9"><span class="n">9</span>Comment sait-il où il est dehors ?</a></li><li><a href="#q10"><span class="n">10</span>Un capteur dit n&#x27;importe quoi : que faire ?</a></li><li><a href="#bilan"><span class="n">✓</span>Bilan</a></li></ol>
+<aside class="rail"><h4>Le parcours</h4><ol id="rail"><li><a href="#q1"><span class="n">1</span>Qu&#x27;est-ce qui le fait tenir en l&#x27;air ?</a></li><li><a href="#q2"><span class="n">2</span>Comment avance-t-il et tourne-t-il ?</a></li><li><a href="#q3"><span class="n">3</span>Comment décrire où il est ?</a></li><li><a href="#q4"><span class="n">4</span>Comment décrire de quel côté il penche ?</a></li><li><a href="#q5"><span class="n">5</span>Pourquoi trois angles ne suffisent pas ?</a></li><li><a href="#q6"><span class="n">6</span>Comment sent-il qu&#x27;il penche ?</a></li><li><a href="#q7"><span class="n">7</span>Comment nettoyer des mesures qui tremblent ?</a></li><li><a href="#q8"><span class="n">8</span>Comment se redresse-t-il tout seul ?</a></li><li><a href="#q9"><span class="n">9</span>Comment sait-il où il est dehors ?</a></li><li><a href="#q10"><span class="n">10</span>Un capteur dit n&#x27;importe quoi : que faire ?</a></li><li><a href="#montage"><span class="n">11</span>Construis-le</a></li><li><a href="#bilan"><span class="n">✓</span>Bilan</a></li></ol>
 <div class="prog"><span id="progtxt"></span><div class="bar"><i id="progbar"></i></div></div></aside>
 <main>
 <article class="step" id="q1">
@@ -182,6 +182,107 @@
         <circle cx="100" cy="118" r="24" fill="#2a1830" stroke="#f0719a" stroke-width="2"/><text x="100" y="122" fill="#f0719a">cause ?</text></g>
         <g stroke="#7c85ab" stroke-width="2"><line x1="35" y1="40" x2="88" y2="98"/><line x1="100" y1="40" x2="100" y2="92"/><line x1="165" y1="40" x2="112" y2="98"/></g></svg><div class="cap">Croiser les indices</div></div>
 </article>
+<section class="step montage" id="montage">
+<div class="qhead"><div class="qnum">11</div><div><div class="qlab">Montage</div><h2>Construis-le avec une carte ESP32</h2></div></div>
+<p class="answer"><span class="genre">Version réduite</span> Un vrai drone (moteurs, batterie lithium, hélices) est dangereux sans expérience et sa télécommande demande un autre matériel. Voici sa <b>partie la plus intéressante, sans risque</b> : la centrale de capteurs et la boucle qui redresse. Penchez la plaque : le bras du servo reste horizontal. L’écran affiche l’angle et le quaternion.</p>
+<div class="mt-cmd"><button type="button" data-nav="retour">◀ Retour</button><button type="button" data-nav="pause">Pause / lecture</button><button type="button" data-nav="avance">Avance ▶</button><button type="button" class="mt-plein">⤢ Agrandir</button></div>
+<div class="mt-cadre"><iframe src="../montages/06-drone.svg" title="Montage animé, étape par étape" loading="lazy" allowfullscreen></iframe></div>
+<p class="cap">Clique sur une étape, ou fais glisser la barre orange. Au clavier, après un clic dans le montage : flèches et espace.</p>
+<details><summary>Les composants</summary><ul class="mt-comp"><li><img src="../assets/composants/esp.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Carte ESP32 à 38 broches (NodeMCU-32S ou DevKitC)</span></li><li><img src="../assets/composants/plaque.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Plaque de montage 400 points</span></li><li><img src="../assets/composants/mm.jpg" alt="" width="110" height="110" loading="lazy"><span><b>5 ×</b> Câbles de connexion mâle-mâle</span></li><li><img src="../assets/composants/mf.jpg" alt="" width="110" height="110" loading="lazy"><span><b>8 ×</b> Câbles de connexion mâle-femelle</span></li><li><img src="../assets/composants/usb.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Câble USB vers micro-USB (données)</span></li><li><img src="../assets/composants/oled.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Écran OLED 0,96&quot; I2C, 128 × 64 (SSD1306)</span></li><li><img src="../assets/composants/mpu.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Module MPU6050 (accéléromètre et gyroscope)</span></li><li><img src="../assets/composants/servo.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Servomoteur 9 g (SG90 ou FS90)</span></li></ul><p>À prévoir aussi : de l’adhésif double face pour fixer le module MPU6050 à plat sur la plaque.</p>
+<p class="mt-credits">Images : Espressif, Adafruit (CC BY-SA) et Raspberry Pi Foundation (CC BY-SA 4.0), recadrées et parfois recolorées ; dessins maison pour le potentiomètre et le condensateur.</p></details>
+<details><summary>Les branchements</summary><p>Les lettres et les numéros sont ceux imprimés sur la plaque. La broche 3V3 de la carte est dans la colonne 12.</p><table><thead><tr><th>De</th><th>Vers</th><th>Avec</th></tr></thead><tbody><tr><td>a12 (3V3)</td><td>ligne +</td><td>rouge</td></tr><tr><td>a25 (GND)</td><td>ligne −</td><td>noir</td></tr><tr><td>ligne +</td><td>VCC</td><td>rouge, mâle-femelle</td></tr><tr><td>ligne −</td><td>GND</td><td>noir, mâle-femelle</td></tr><tr><td>a21 (broche 26)</td><td>SCL</td><td>jaune, mâle-femelle</td></tr><tr><td>a20 (broche 25)</td><td>SDA</td><td>vert, mâle-femelle</td></tr><tr><td>ligne −</td><td>fil marron</td><td>noir</td></tr><tr><td>a30 (5V)</td><td>fil rouge</td><td>rouge</td></tr><tr><td>a26 (broche 13)</td><td>fil orange</td><td>bleu</td></tr><tr><td>ligne −</td><td>GND</td><td>noir, mâle-femelle</td></tr><tr><td>ligne +</td><td>VCC</td><td>rouge, mâle-femelle</td></tr><tr><td>a23 (broche 14)</td><td>SCL</td><td>orange, mâle-femelle</td></tr><tr><td>a22 (broche 27)</td><td>SDA</td><td>violet, mâle-femelle</td></tr></tbody></table></details>
+<details><summary>Le programme de la carte</summary><p>À installer dans Arduino IDE : cartes « esp32 » 4.0.0 ou plus, Adafruit SSD1306, Adafruit GFX, Adafruit MPU6050, ESP32Servo. Ce programme a été compilé, mais pas encore essayé sur une vraie carte.</p>
+<div class="mt-cmd2"><button type="button" class="mt-copier">Copier le programme</button><a href="../montages/programmes/06-drone.ino" download>Télécharger le fichier .ino</a></div><pre class="mt-code" tabindex="0">/*
+  Construire le stabilisateur d’un drone (MorphoSite, projet 6)
+  Une nacelle : le servo compense l&#x27;inclinaison mesurée, comme un drone se redresse.
+
+  Branchements :
+    3V3 -&gt; ligne +    GND -&gt; ligne -
+    MPU6050 : VCC -&gt; ligne +, GND -&gt; ligne -, SCL -&gt; 26, SDA -&gt; 25
+    servo : marron -&gt; ligne -, rouge -&gt; 5V, orange -&gt; 13
+    écran OLED : GND -&gt; ligne -, VCC -&gt; ligne +, SCL -&gt; 14, SDA -&gt; 27
+
+  À installer dans Arduino IDE : cartes « esp32 » 4.0.0 ou plus, Adafruit SSD1306, Adafruit GFX, Adafruit MPU6050, ESP32Servo.
+*/
+
+#include &lt;Wire.h&gt;
+#include &lt;Adafruit_GFX.h&gt;
+#include &lt;Adafruit_SSD1306.h&gt;
+#include &lt;Adafruit_MPU6050.h&gt;
+#include &lt;ESP32Servo.h&gt;
+
+const int SERVO = 13;
+
+Adafruit_SSD1306 ecran(128, 64, &amp;Wire, -1);
+
+// Écrit une ligne de texte (21 caractères au plus) à la hauteur y.
+void ecrire(int y, const char *modele, ...) {
+  char texte[40];
+  va_list valeurs;
+  va_start(valeurs, modele);
+  vsnprintf(texte, sizeof(texte), modele, valeurs);
+  va_end(valeurs);
+  ecran.setCursor(0, y);
+  ecran.print(texte);
+}
+
+void preparer() {
+  Serial.begin(115200);
+  Wire.begin(27, 14);                       // SDA, SCL
+  ecran.begin(SSD1306_SWITCHCAPVCC, 0x3C);
+  ecran.setTextColor(SSD1306_WHITE);
+  ecran.setTextWrap(false);
+}
+
+Adafruit_MPU6050 centrale;
+Servo servo;
+float angle = 0;                 // roulis estimé, en degrés
+unsigned long avant = 0;
+const float CONFIANCE = 0.96;    // part du gyroscope : filtre le tremblement des moteurs
+const float K = 1.0;             // gain de la correction : 1 = compensation exacte
+
+void setup() {
+  preparer();
+  Wire1.begin(25, 26);           // SDA, SCL du capteur
+  if (!centrale.begin(0x68, &amp;Wire1)) {
+    ecrire(0, &quot;MPU6050 absent&quot;);
+    ecran.display();
+    while (true) delay(100);
+  }
+  centrale.setFilterBandwidth(MPU6050_BAND_21_HZ);
+  servo.setPeriodHertz(50);
+  servo.attach(SERVO, 500, 2400);
+  avant = millis();
+}
+
+void loop() {
+  sensors_event_t a, g, t;
+  centrale.getEvent(&amp;a, &amp;g, &amp;t);
+  float dt = (millis() - avant) / 1000.0;
+  avant = millis();
+
+  // L&#x27;accéléromètre donne le bas, le gyroscope la vitesse de rotation.
+  float parLePoids = degrees(atan2(a.acceleration.y, a.acceleration.z));
+  float parLeGyro = angle + degrees(g.gyro.x) * dt;
+  angle = CONFIANCE * parLeGyro + (1 - CONFIANCE) * parLePoids;
+
+  float ecart = 0 - angle;                          // consigne : 0 degré
+  int commande = constrain(lround(90 + K * ecart), 0, 180); // 90 = bras au centre
+  servo.write(commande);
+
+  float demi = radians(angle) / 2;                  // quaternion de la rotation autour de x
+  ecran.clearDisplay();
+  ecrire(0, &quot;angle   %6.1f deg&quot;, angle);
+  ecrire(10, &quot;servo   %6d deg&quot;, commande);
+  ecrire(20, &quot;q=%.2f%+.2f i&quot;, cos(demi), sin(demi));
+  float c = 30 * cos(radians(angle)), s = 14 * sin(radians(angle));
+  ecran.drawLine(64 - c, 46 + s, 64 + c, 46 - s, SSD1306_WHITE);   // la plaque penche
+  ecran.drawFastHLine(44, 45, 40, SSD1306_WHITE);                  // le bras reste horizontal
+  ecran.display();
+}
+</pre></details>
+<details><summary>Formules, notions et théorèmes à chaque étape</summary><h3>Rassemble les pièces</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">nombre de pièces = Σ quantités = 19 (fils compris)</td><td data-niveau="Notion">Somme, dénombrement</td><td data-niveau="Niveau">Collège</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">U en volts, I en ampères, R en ohms</td><td data-niveau="Notion">Grandeurs et unités</td><td data-niveau="Niveau">Collège</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">Cu (fils), Si (puces)</td><td data-niveau="Notion">Symboles des éléments, conducteur et semi-conducteur</td><td data-niveau="Niveau">Collège, lycée</td></tr></tbody></table></div><h3>Étape 1 : Enfonce la carte ESP32</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">xₙ = x₁ + (n − 1) × 2,54 mm</td><td data-niveau="Notion">Suite arithmétique</td><td data-niveau="Niveau">Première</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">« être relié à » : réflexive, symétrique, transitive</td><td data-niveau="Notion">Relation d’équivalence : 5 trous reliés = une classe</td><td data-niveau="Niveau">Licence</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">deux trous reliés : U = 0 V entre eux</td><td data-niveau="Notion">Équipotentielle</td><td data-niveau="Niveau">Lycée</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">Cu : cations dans un nuage d’électrons libres</td><td data-niveau="Notion">Liaison métallique</td><td data-niveau="Niveau">Lycée</td></tr></tbody></table></div><h3>Étape 2 : Alimente les deux lignes</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">U(AC) = U(AB) + U(BC)</td><td data-niveau="Notion">Même règle que la relation de Chasles</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">V(ligne +) = 3,3 V ; V(ligne −) = 0 V</td><td data-niveau="Notion">Potentiels, choix d’une référence</td><td data-niveau="Niveau">Lycée</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">Σ I entrants = Σ I sortants</td><td data-niveau="Notion">Loi des nœuds</td><td data-niveau="Niveau">Quatrième</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">les électrons ne se créent ni ne se perdent</td><td data-niveau="Notion">Conservation de la charge</td><td data-niveau="Niveau">Lycée</td></tr></tbody></table></div><h3>Étape 3 : Relie le capteur de mouvement</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">θ = atan2(aᵧ, a_z)</td><td data-niveau="Notion">Trigonométrie : tangente et sa réciproque</td><td data-niveau="Niveau">Troisième, supérieur</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">‖a‖ = √(aₓ² + aᵧ² + a_z²)</td><td data-niveau="Notion">Norme d’un vecteur, Pythagore</td><td data-niveau="Niveau">Seconde, terminale</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">au repos, le capteur mesure 9,81 m/s²</td><td data-niveau="Notion">Poids, réaction du support</td><td data-niveau="Niveau">Lycée</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">silicium gravé (MEMS)</td><td data-niveau="Notion">Cristal covalent : solide et élastique</td><td data-niveau="Niveau">Supérieur</td></tr></tbody></table></div><h3>Étape 4 : Relie le servomoteur</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">durée = 1,5 ms + angle ÷ 90 × 0,5 ms environ</td><td data-niveau="Notion">Fonction affine</td><td data-niveau="Niveau">Troisième</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">un moteur, un réducteur et une boucle interne</td><td data-niveau="Notion">Couple × vitesse conservé aux pertes près</td><td data-niveau="Niveau">Lycée, supérieur</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">cuivre des bobines, alliage de fer de l’aimant</td><td data-niveau="Notion">Métaux conducteurs et ferromagnétiques</td><td data-niveau="Niveau">Lycée</td></tr></tbody></table></div><h3>Étape 5 : Relie l’écran</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">128 × 64 = 2⁷ × 2⁶ = 2¹³ = 8 192 pixels</td><td data-niveau="Notion">Puissances de 2, produit</td><td data-niveau="Niveau">Quatrième</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">pixel = (x, y), avec 0 ≤ x ≤ 127 et 0 ≤ y ≤ 63</td><td data-niveau="Notion">Repérage dans le plan (axe y vers le bas)</td><td data-niveau="Niveau">Collège</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">un bit de donnée à chaque battement d’horloge</td><td data-niveau="Notion">Signal numérique, transmission série I2C</td><td data-niveau="Niveau">Lycée</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">couche organique : carbone, hydrogène, azote</td><td data-niveau="Notion">Molécules qui émettent de la lumière sous tension</td><td data-niveau="Niveau">Supérieur</td></tr></tbody></table></div><h3>Étape 6 : Branche le câble USB</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">3,3 ÷ 5 = 0,66 = 66 %</td><td data-niveau="Notion">Proportion, pourcentage</td><td data-niveau="Niveau">Cinquième</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">P perdue = (5 − 3,3) × I ; 0,17 W pour 100 mA</td><td data-niveau="Notion">Régulateur de la carte, effet Joule</td><td data-niveau="Niveau">Troisième, première</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">E = P × t</td><td data-niveau="Notion">Énergie électrique</td><td data-niveau="Niveau">Troisième</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">cuivre des fils, plastique de la gaine</td><td data-niveau="Notion">Conducteur et isolant</td><td data-niveau="Niveau">Collège</td></tr></tbody></table></div><h3>Étape 7 : Envoie le programme</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">θ = atan2(aᵧ, a_z)</td><td data-niveau="Notion">Trigonométrie, fonction réciproque</td><td data-niveau="Niveau">Troisième, supérieur</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">q = cos(θ/2) + sin(θ/2) i</td><td data-niveau="Notion">Quaternion de longueur 1</td><td data-niveau="Niveau">Supérieur</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">θₙ₊₁ = 0,96 (θₙ + ω Δt) + 0,04 θ poids</td><td data-niveau="Notion">Moyenne pondérée, suite récurrente (filtre complémentaire)</td><td data-niveau="Niveau">Première, supérieur</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">θ = ∫ ω dt</td><td data-niveau="Notion">Vitesse angulaire, primitive</td><td data-niveau="Niveau">Terminale</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">correction = K × (consigne − mesure)</td><td data-niveau="Notion">Boucle de régulation proportionnelle</td><td data-niveau="Niveau">Supérieur</td></tr></tbody></table></div><h3>Étape 8 : Fais l’essai</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">servo = 90 − θ</td><td data-niveau="Notion">Fonction affine de pente −1, symétrie</td><td data-niveau="Niveau">Troisième</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">Σ F = 0 ⟹ immobile en l’air</td><td data-niveau="Notion">Première loi de Newton (principe d’inertie)</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">F = K × écart : trop grand, ça oscille</td><td data-niveau="Notion">Stabilité d’une boucle</td><td data-niveau="Niveau">Supérieur</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">signal = lent (inclinaison) + rapide (vibrations)</td><td data-niveau="Notion">Filtrage, transformée de Fourier</td><td data-niveau="Niveau">Supérieur</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">Li⁺ + e⁻ + accepteur → composé inséré</td><td data-niveau="Notion">Oxydoréduction dans une batterie lithium-ion de drone (absente de ce montage)</td><td data-niveau="Niveau">Première, terminale</td></tr></tbody></table></div></details>
+</section>
 <section class="recap" id="bilan"><div class="qlab">Bilan</div><h2>Un drone, c&#x27;est une chaîne de transformations</h2>
 <div class="chain"><span>mouvement</span><em>→</em><span>mesure</span><em>→</em><span>filtrage</span><em>→</em><span>orientation (quaternion)</span><em>→</em><span>écart</span><em>→</em><span>correction</span><em>→</em><span>moteurs</span><em>↺</em></div>
 <table><thead><tr><th>Transformation</th><th>Ce qui est conservé</th><th>Ce qui change</th></tr></thead><tbody><tr><td>Déplacer (ch. 5)</td><td>les distances, la forme du drone</td><td>la position</td></tr><tr><td>Tourner (ch. 6)</td><td>les longueurs</td><td>l&#x27;orientation</td></tr><tr><td>Mesurer (ch. 1)</td><td>l&#x27;ordre des valeurs</td><td>la précision (arrondis)</td></tr><tr><td>Filtrer (ch. 20)</td><td>le mouvement lent</td><td>la vibration disparaît</td></tr><tr><td>Réguler (ch. 13)</td><td>la consigne visée</td><td>l&#x27;écart se réduit</td></tr><tr><td>Pivoter (ch. 21)</td><td>la quantité de rotation totale</td><td>la répartition hélices / corps</td></tr></tbody></table>
@@ -282,5 +383,6 @@ window.addEventListener('scroll',upd,{passive:true});upd();
 </script>
 <script src="../famzak-progres.js" data-site="morphosite"></script>
 <script src="../assets/defi.js"></script>
+<script src="../assets/montage.js"></script>
 </body>
 </html>
