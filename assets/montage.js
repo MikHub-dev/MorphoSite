@@ -1,9 +1,8 @@
-/* Montage animé d'une page projet. Le SVG a ses propres boutons ; ici, ceux de la page (utiles sur téléphone),
+/* Montages et petites constructions animés d'une page projet. Le SVG a ses propres boutons ; ici, ceux de la page (utiles sur téléphone),
    le plein écran, la copie du programme, et la pause automatique quand le montage n'est pas à l'écran. */
 (function () {
   "use strict";
-  var sec = document.getElementById("montage");
-  if (!sec) return;
+  document.querySelectorAll(".montage").forEach(function (sec) {
   var cadre = sec.querySelector(".mt-cadre"), f = cadre.querySelector("iframe");
   function svg() {
     try { var e = f.contentDocument && f.contentDocument.documentElement; return e && e.setCurrentTime ? e : null; } catch (_) { return null; }
@@ -38,10 +37,11 @@
       if (v !== visible) { visible = v; regler(); }
     }, { threshold: 0.15 }).observe(cadre);
   var copier = sec.querySelector(".mt-copier"), code = sec.querySelector(".mt-code");
-  copier.addEventListener("click", function () {
+  if (copier) copier.addEventListener("click", function () {
     function dire(t) { copier.textContent = t; setTimeout(function () { copier.textContent = "Copier le programme"; }, 2500); }
     navigator.clipboard.writeText(code.textContent).then(function () { dire("Programme copié ✓"); }, function () {
       getSelection().selectAllChildren(code); dire("Sélectionné : Ctrl + C");
     });
+  });
   });
 })();

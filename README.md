@@ -17,9 +17,11 @@ Complément du livre *Les Mathématiques des Transformations* : 32 projets concr
 
 Progression liée au code élève : `famzak-progres.js` (même fichier sur les sites FamZakSites) envoie les progrès des jeux au serveur de suivi de RoutineSite (routes `/progres/…`, Worker 1.6) sous le code de l'élève, saisi une fois (bouton 👤 en bas à droite). Sans code, tout reste sur l'appareil.
 
-## Les montages (étape « Construis-le »)
+## Les anciens montages ESP32 (un par projet)
 
-Chaque parcours se termine, avant le bilan, par un montage électronique autour d'une carte ESP32 : assemblage animé (boutons Retour, Pause, Avance, barre à faire glisser), composants en images, branchements, programme et formules de chaque étape. Une étiquette dit si le montage est réel, réduit, ou s'il s'agit d'une maquette ou d'un simulateur.
+Remplacés dans les pages par les constructions par question (section suivante). Les fichiers restent là ; seul le montage 1, le vrai thermomètre, est encore relié, depuis la question 2 du projet 1.
+
+Chaque parcours se terminait, avant le bilan, par un montage électronique autour d'une carte ESP32 : assemblage animé (boutons Retour, Pause, Avance, barre à faire glisser), composants en images, branchements, programme et formules de chaque étape. Une étiquette dit si le montage est réel, réduit, ou s'il s'agit d'une maquette ou d'un simulateur.
 
 - `montages/NN-….svg` : l'animation, autonome, affichée dans un cadre ; `montages/programmes/` : les programmes Arduino ; `assets/composants/` : les images ; `assets/montage.js` : commandes de la page.
 - `_source/montages.json` : composants, branchements et formules, lus par `build.py` (`render_montage`).
@@ -34,3 +36,13 @@ Chaque page de projet se termine par un **défi** : le « Projet personnel » du
 - Énoncés : `defis.json` (32 entrées, `n` = numéro du chapitre). Page : `_source/build.py` (`render_defi`), script : `assets/defi.js`.
 - Circuit (le même que « Préparations aux autres matières » de MathSite) : page → Worker `routinesite-suivi` (routes `/defi/envoyer`, `/defi/etat`, code `RoutineSite/worker/src/defis.js`) → dépôt privé `RoutineSite-audio` (`defis-morphosite/reponses/…`) → Action « Corriger les défis MorphoSite » → `defis-morphosite/corrections/…` → affichage sur la page.
 - Il faut le code élève (bouton 👤). Le brouillon reste dans l'onglet (clé `morphodefi:brouillon:<n>`).
+
+## Une construction par question
+
+Chaque question a sa propre petite construction animée, à la place du montage unique en fin de parcours.
+Les 32 projets sont faits : 260 constructions. Un projet présent dans `_source/constructions.json` n'affiche plus l'ancien montage unique.
+
+
+- `_source/montages/constructions/kit.py` : moteur des scènes (onglets, pause, retour, avance, version téléphone) et objets dessinés.
+- `_source/montages/constructions/pNN.py` : une fonction par question, dans l'ordre, réunies dans `CONSTRUCTIONS`.
+- `python3 exporter.py NN` puis `python3 build.py` : écrit `constructions/NN-qK.svg`, la fiche JSON et la page.

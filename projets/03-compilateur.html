@@ -26,7 +26,7 @@
 </div><div class="hero-art"><div class="hero-emoji">🧑‍💻</div></div></div>
 </div></section>
 <div class="wrap"><div class="layout">
-<aside class="rail"><h4>Le parcours</h4><ol id="rail"><li><a href="#q1"><span class="n">1</span>Le bug qu&#x27;on peut attraper tôt</a></li><li><a href="#q2"><span class="n">2</span>Qu&#x27;est-ce qu&#x27;un type ?</a></li><li><a href="#q3"><span class="n">3</span>Lire une signature comme une phrase</a></li><li><a href="#q4"><span class="n">4</span>Réciproque et contraposée</a></li><li><a href="#q5"><span class="n">5</span>Enchaîner sans se tromper</a></li><li><a href="#q6"><span class="n">6</span>Une preuve = un programme</a></li><li><a href="#q7"><span class="n">7</span>Compiler, est-ce être sans bug ?</a></li><li><a href="#q8"><span class="n">8</span>Aller plus loin : la preuve formelle</a></li><li><a href="#montage"><span class="n">9</span>Construis-le</a></li><li><a href="#bilan"><span class="n">✓</span>Bilan</a></li></ol>
+<aside class="rail"><h4>Le parcours</h4><ol id="rail"><li><a href="#q1"><span class="n">1</span>Le bug qu&#x27;on peut attraper tôt</a></li><li><a href="#q2"><span class="n">2</span>Qu&#x27;est-ce qu&#x27;un type ?</a></li><li><a href="#q3"><span class="n">3</span>Lire une signature comme une phrase</a></li><li><a href="#q4"><span class="n">4</span>Réciproque et contraposée</a></li><li><a href="#q5"><span class="n">5</span>Enchaîner sans se tromper</a></li><li><a href="#q6"><span class="n">6</span>Une preuve = un programme</a></li><li><a href="#q7"><span class="n">7</span>Compiler, est-ce être sans bug ?</a></li><li><a href="#q8"><span class="n">8</span>Aller plus loin : la preuve formelle</a></li><li><a href="#bilan"><span class="n">✓</span>Bilan</a></li></ol>
 <div class="prog"><span id="progtxt"></span><div class="bar"><i id="progbar"></i></div></div></aside>
 <main>
 <article class="step" id="q1">
@@ -39,6 +39,13 @@
 
 </div>
 <div class="art"><svg viewBox="0 0 220 130" role="img" aria-label="illustration"><text x="22.0" y="70" font-size="40" text-anchor="middle" fill="#eef1fb" font-family="Jost,sans-serif">3</text><text x="22.0" y="107.8" fill="#aab2d3" font-size="11" font-family="Jost,sans-serif" text-anchor="middle">Entier</text><text x="66.0" y="66" fill="#c4b5fd" font-size="26" font-family="Jost,sans-serif" text-anchor="middle">+</text><text x="110.0" y="64" font-size="16" text-anchor="middle" fill="#eef1fb" font-family="Jost,sans-serif">« cinq »</text><text x="110.0" y="107.8" fill="#aab2d3" font-size="11" font-family="Jost,sans-serif" text-anchor="middle">Texte</text><text x="154.0" y="66" fill="#c4b5fd" font-size="26" font-family="Jost,sans-serif" text-anchor="middle">→</text><text x="198.0" y="70" font-size="40" text-anchor="middle" fill="#eef1fb" font-family="Jost,sans-serif">❌</text><text x="198.0" y="107.8" fill="#aab2d3" font-size="11" font-family="Jost,sans-serif" text-anchor="middle">refusé</text></svg><div class="cap">Refusé avant toute exécution</div></div>
+<div class="montage cons">
+<div class="cons-tete"><span class="genre">À construire</span> <b>La boîte à formes qui dit non</b></div>
+<div class="mt-cadre"><iframe src="../constructions/03-q1.svg" title="Construction animée : La boîte à formes qui dit non" loading="lazy" allowfullscreen></iframe></div>
+<div class="mt-cmd"><button type="button" data-nav="retour">◀ Retour</button><button type="button" data-nav="pause">Pause / lecture</button><button type="button" data-nav="avance">Avance ▶</button><button type="button" class="mt-plein">⤢ Agrandir</button></div>
+<p class="cap">La boîte ne sait pas compter : elle vérifie seulement la forme. C’est déjà beaucoup.</p>
+<details><summary>Le matériel et les étapes en texte</summary><p>boîte en carton, 2 × forme ronde (nombre), forme en étoile (mot), cutter (avec un adulte).</p><ol><li><b>Découpe deux trous ronds.</b> La fonction additionner attend deux nombres. Rond veut dire « nombre » : deux trous ronds, rien d’autre.</li><li><b>Glisse le 3.</b> Le jeton 3 est rond : il passe. Premier argument accepté.</li><li><b>Essaie d’enfoncer « cinq ».</b> C’est un mot, donc une étoile. Elle ne passe pas, même en forçant. Refusé avant même d’appuyer sur « lancer ».</li><li><b>Remplace par le chiffre 5.</b> Un rond marqué 5, et tout s’emboîte. La boîte peut enfin calculer : 8.</li></ol></details>
+</div>
 </article><article class="step" id="q2">
 <div>
 <div class="qhead"><div class="qnum">2</div><div><div class="qlab">Question 2</div><h2>Qu&#x27;est-ce qu&#x27;un « type » ?</h2></div></div>
@@ -49,6 +56,13 @@
 
 </div>
 <div class="art"><svg viewBox="0 0 220 120" role="img" aria-label="schéma"><rect x="4.0" y="38" width="56.0" height="44" rx="9" fill="#121839" stroke="#5fd4f0" stroke-width="1.6"/><text x="32.0" y="57.1" fill="#eef1fb" font-size="11.5" font-family="Jost,sans-serif" text-anchor="middle">Entier,</text><text x="32.0" y="70.9" fill="#eef1fb" font-size="11.5" font-family="Jost,sans-serif" text-anchor="middle">Entier</text><path d="M63.0 60 L75.0 60" stroke="#5fd1b3" stroke-width="2.2"/><path d="M73.0 55 L80.0 60 L73.0 65Z" fill="#5fd1b3"/><rect x="82.0" y="38" width="56.0" height="44" rx="9" fill="#121839" stroke="#5fd4f0" stroke-width="1.6"/><text x="110.0" y="64.0" fill="#eef1fb" font-size="11.5" font-family="Jost,sans-serif" text-anchor="middle">additionner</text><path d="M141.0 60 L153.0 60" stroke="#5fd1b3" stroke-width="2.2"/><path d="M151.0 55 L158.0 60 L151.0 65Z" fill="#5fd1b3"/><rect x="160.0" y="38" width="56.0" height="44" rx="9" fill="#121839" stroke="#5fd4f0" stroke-width="1.6"/><text x="188.0" y="64.0" fill="#eef1fb" font-size="11.5" font-family="Jost,sans-serif" text-anchor="middle">Entier</text></svg><div class="cap">Les types s&#x27;emboîtent</div></div>
+<div class="montage cons">
+<div class="cons-tete"><span class="genre">À construire</span> <b>Les pièces de puzzle étiquetées</b></div>
+<div class="mt-cadre"><iframe src="../constructions/03-q2.svg" title="Construction animée : Les pièces de puzzle étiquetées" loading="lazy" allowfullscreen></iframe></div>
+<div class="mt-cmd"><button type="button" data-nav="retour">◀ Retour</button><button type="button" data-nav="pause">Pause / lecture</button><button type="button" data-nav="avance">Avance ▶</button><button type="button" class="mt-plein">⤢ Agrandir</button></div>
+<p class="cap">Dans un vrai programme, les étiquettes s’écrivent après deux-points : a: Entier.</p>
+<details><summary>Le matériel et les étapes en texte</summary><p>4 × pièce de carton, 6 × étiquettes de type, ciseaux, feutre.</p><ol><li><b>Choisis une forme par type.</b> Encoche ronde : Entier. Encoche carrée : Texte. La forme est l’étiquette de nature de la valeur.</li><li><b>Découpe trois fonctions.</b> « doubler » : Entier vers Entier. « écrire » : Entier vers Texte. « crier » : Texte vers Texte.</li><li><b>Emboîte de gauche à droite.</b> doubler, puis écrire, puis crier : chaque sortie a la forme de l’entrée suivante.</li><li><b>Essaie un autre ordre.</b> crier avant doubler : un carré face à un rond. Les pièces ne s’emboîtent pas. Le compilateur s’arrête là.</li></ol></details>
+</div>
 </article><article class="step" id="q3">
 <div>
 <div class="qhead"><div class="qnum">3</div><div><div class="qlab">Question 3</div><h2>Que « dit » une signature de fonction ?</h2></div></div>
@@ -59,6 +73,13 @@
 
 </div>
 <div class="art"><svg viewBox="0 0 220 148" role="img" aria-label="tableau"><text x="39.0" y="15" fill="#aab2d3" font-size="11" font-family="Jost,sans-serif" text-anchor="middle">P</text><text x="109.0" y="15" fill="#aab2d3" font-size="11" font-family="Jost,sans-serif" text-anchor="middle">Q</text><text x="179.0" y="15" fill="#aab2d3" font-size="11" font-family="Jost,sans-serif" text-anchor="middle">P ⇒ Q</text><rect x="5.0" y="23.0" width="68.0" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="39.0" y="41.5" fill="#d6daf0" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">V</text><rect x="75.0" y="23.0" width="68.0" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="109.0" y="41.5" fill="#d6daf0" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">V</text><rect x="145.0" y="23.0" width="68.0" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="179.0" y="41.5" fill="#d6daf0" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">V</text><rect x="5.0" y="53.0" width="68.0" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="39.0" y="71.5" fill="#d6daf0" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">V</text><rect x="75.0" y="53.0" width="68.0" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="109.0" y="71.5" fill="#d6daf0" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">F</text><rect x="145.0" y="53.0" width="68.0" height="28.0" rx="4" fill="rgba(95,212,240,.22)" stroke="#5fd4f0"/><text x="179.0" y="71.5" fill="#fff" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">F</text><rect x="5.0" y="83.0" width="68.0" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="39.0" y="101.5" fill="#d6daf0" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">F</text><rect x="75.0" y="83.0" width="68.0" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="109.0" y="101.5" fill="#d6daf0" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">V</text><rect x="145.0" y="83.0" width="68.0" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="179.0" y="101.5" fill="#d6daf0" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">V</text><rect x="5.0" y="113.0" width="68.0" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="39.0" y="131.5" fill="#d6daf0" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">F</text><rect x="75.0" y="113.0" width="68.0" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="109.0" y="131.5" fill="#d6daf0" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">F</text><rect x="145.0" y="113.0" width="68.0" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="179.0" y="131.5" fill="#d6daf0" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">V</text></svg><div class="cap">La table de vérité de l&#x27;implication</div></div>
+<div class="montage cons">
+<div class="cons-tete"><span class="genre">À construire</span> <b>Le distributeur logique</b></div>
+<div class="mt-cadre"><iframe src="../constructions/03-q3.svg" title="Construction animée : Le distributeur logique" loading="lazy" allowfullscreen></iframe></div>
+<div class="mt-cmd"><button type="button" data-nav="retour">◀ Retour</button><button type="button" data-nav="pause">Pause / lecture</button><button type="button" data-nav="avance">Avance ▶</button><button type="button" class="mt-plein">⤢ Agrandir</button></div>
+<p class="cap">Une machine qui promettrait un éléphant contre deux pièces serait impossible à construire : sa phrase est fausse.</p>
+<details><summary>Le matériel et les étapes en texte</summary><p>boîte haute, 2 × pièce, petite brique de jus, carton pour la rampe.</p><ol><li><b>Fabrique la façade.</b> Deux fentes en haut, une sortie en bas. Écris la promesse dessus : « un entier et un entier donnent un entier ».</li><li><b>Mets une seule pièce.</b> Rien ne sort. La promesse demande les deux. L’oubli d’un argument est une erreur que le compilateur voit.</li><li><b>Ajoute la seconde.</b> Le corps de la machine montre comment on obtient le résultat : a + b. La machine est la démonstration de sa phrase.</li><li><b>Lis la signature à voix haute.</b> additionner(a : Entier, b : Entier) → Entier. « Si j’ai un entier et un entier, alors j’ai un entier. »</li></ol></details>
+</div>
 </article><article class="step" id="q4">
 <div>
 <div class="qhead"><div class="qnum">4</div><div><div class="qlab">Question 4</div><h2>Si « P entraîne Q », a-t-on aussi « Q entraîne P » ?</h2></div></div>
@@ -69,6 +90,13 @@
 
 </div>
 <div class="art"><svg viewBox="0 0 220 130" role="img" aria-label="illustration"><text x="36.7" y="70" font-size="40" text-anchor="middle" fill="#eef1fb" font-family="Jost,sans-serif">🌧️</text><text x="36.7" y="107.8" fill="#aab2d3" font-size="11" font-family="Jost,sans-serif" text-anchor="middle">il pleut</text><text x="110.0" y="66" fill="#c4b5fd" font-size="26" font-family="Jost,sans-serif" text-anchor="middle">⇒</text><text x="183.3" y="64" font-size="16" text-anchor="middle" fill="#eef1fb" font-family="Jost,sans-serif">🛣️💧</text><text x="183.3" y="101.2" fill="#aab2d3" font-size="11" font-family="Jost,sans-serif" text-anchor="middle">route</text><text x="183.3" y="114.5" fill="#aab2d3" font-size="11" font-family="Jost,sans-serif" text-anchor="middle">mouillée</text></svg><div class="cap">La flèche ne se retourne pas</div></div>
+<div class="montage cons">
+<div class="cons-tete"><span class="genre">À construire</span> <b>L’enquête de la route mouillée</b></div>
+<div class="mt-cadre"><iframe src="../constructions/03-q4.svg" title="Construction animée : L’enquête de la route mouillée" loading="lazy" allowfullscreen></iframe></div>
+<div class="mt-cmd"><button type="button" data-nav="retour">◀ Retour</button><button type="button" data-nav="pause">Pause / lecture</button><button type="button" data-nav="avance">Avance ▶</button><button type="button" class="mt-plein">⤢ Agrandir</button></div>
+<p class="cap">En maths, on prouve souvent la contraposée parce qu’elle est plus facile.</p>
+<details><summary>Le matériel et les étapes en texte</summary><p>bac ou plateau, arrosoir, coton pour le nuage, 4 × fiche.</p><ol><li><b>Fais pleuvoir.</b> S’il pleut (P), la route est mouillée (Q). Vrai à tous les coups.</li><li><b>Arrose sans pluie.</b> La route est mouillée, le ciel est bleu. « Si c’est mouillé, il pleut » est faux. Un seul contre-exemple suffit.</li><li><b>Laisse sécher.</b> Route sèche ? Alors il ne pleut pas. Impossible autrement.</li><li><b>Retourne la fiche.</b> Au recto, la règle. Au verso, la contraposée. C’est la même information, dite autrement.</li></ol></details>
+</div>
 </article><article class="step" id="q5">
 <div>
 <div class="qhead"><div class="qnum">5</div><div><div class="qlab">Question 5</div><h2>Comment enchaîner deux fonctions sans erreur ?</h2></div></div>
@@ -79,6 +107,13 @@
 
 </div>
 <div class="art"><svg viewBox="0 0 220 120" role="img" aria-label="schéma"><rect x="4.0" y="38" width="56.0" height="44" rx="9" fill="#121839" stroke="#5fd4f0" stroke-width="1.6"/><text x="32.0" y="64.0" fill="#eef1fb" font-size="11.5" font-family="Jost,sans-serif" text-anchor="middle">P</text><path d="M63.0 60 L75.0 60" stroke="#5fd1b3" stroke-width="2.2"/><path d="M73.0 55 L80.0 60 L73.0 65Z" fill="#5fd1b3"/><text x="71.0" y="103.8" fill="#5fd1b3" font-size="11" font-family="Jost,sans-serif" text-anchor="middle">f</text><rect x="82.0" y="38" width="56.0" height="44" rx="9" fill="#121839" stroke="#5fd4f0" stroke-width="1.6"/><text x="110.0" y="64.0" fill="#eef1fb" font-size="11.5" font-family="Jost,sans-serif" text-anchor="middle">Q</text><path d="M141.0 60 L153.0 60" stroke="#5fd1b3" stroke-width="2.2"/><path d="M151.0 55 L158.0 60 L151.0 65Z" fill="#5fd1b3"/><text x="149.0" y="103.8" fill="#5fd1b3" font-size="11" font-family="Jost,sans-serif" text-anchor="middle">g</text><rect x="160.0" y="38" width="56.0" height="44" rx="9" fill="#121839" stroke="#5fd4f0" stroke-width="1.6"/><text x="188.0" y="64.0" fill="#eef1fb" font-size="11.5" font-family="Jost,sans-serif" text-anchor="middle">R</text></svg><div class="cap">g ∘ f : de P à R</div></div>
+<div class="montage cons">
+<div class="cons-tete"><span class="genre">À construire</span> <b>Les tuyaux qui se raccordent</b></div>
+<div class="mt-cadre"><iframe src="../constructions/03-q5.svg" title="Construction animée : Les tuyaux qui se raccordent" loading="lazy" allowfullscreen></iframe></div>
+<div class="mt-cmd"><button type="button" data-nav="retour">◀ Retour</button><button type="button" data-nav="pause">Pause / lecture</button><button type="button" data-nav="avance">Avance ▶</button><button type="button" class="mt-plein">⤢ Agrandir</button></div>
+<p class="cap">L’ordre d’écriture surprend : dans g ∘ f, c’est f qui agit en premier.</p>
+<details><summary>Le matériel et les étapes en texte</summary><p>2 × tube de carton large, 2 × tube de carton fin, 2 × réducteur en papier, bille, ruban adhésif.</p><ol><li><b>Prépare deux raccords.</b> f va de P vers Q, g va de Q vers R. Q est le diamètre commun.</li><li><b>Emboîte f et g.</b> Même diamètre des deux côtés : un tour de ruban, et c’est étanche.</li><li><b>Lance la bille.</b> Elle entre en P et sort en R, sans qu’on voie le passage par Q. Le tuyau entier est une nouvelle fonction.</li><li><b>Force un autre diamètre.</b> !Une fuite au raccord : ici le programme serait refusé. Deux preuves aussi ne s’enchaînent que si la conclusion de l’une est l’hypothèse de l’autre.</li></ol></details>
+</div>
 </article><article class="step" id="q6">
 <div>
 <div class="qhead"><div class="qnum">6</div><div><div class="qlab">Question 6</div><h2>Comment le compilateur « sait-il » que le programme est correct ?</h2></div></div>
@@ -89,6 +124,13 @@
 
 </div>
 <div class="art"><svg viewBox="0 0 220 148" role="img" aria-label="tableau"><text x="56.5" y="15" fill="#aab2d3" font-size="11" font-family="Jost,sans-serif" text-anchor="middle">Logique</text><text x="161.5" y="15" fill="#aab2d3" font-size="11" font-family="Jost,sans-serif" text-anchor="middle">Programme</text><rect x="5.0" y="23.0" width="103.0" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="56.5" y="41.5" fill="#d6daf0" font-size="10.5" font-family="Jost,sans-serif" text-anchor="middle">proposition</text><rect x="110.0" y="23.0" width="103.0" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="161.5" y="41.5" fill="#d6daf0" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">type</text><rect x="5.0" y="53.0" width="103.0" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="56.5" y="71.5" fill="#d6daf0" font-size="10.5" font-family="Jost,sans-serif" text-anchor="middle">preuve</text><rect x="110.0" y="53.0" width="103.0" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="161.5" y="71.5" fill="#d6daf0" font-size="10.5" font-family="Jost,sans-serif" text-anchor="middle">programme</text><rect x="5.0" y="83.0" width="103.0" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="56.5" y="101.5" fill="#d6daf0" font-size="10.5" font-family="Jost,sans-serif" text-anchor="middle">P ⇒ Q</text><rect x="110.0" y="83.0" width="103.0" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="161.5" y="101.5" fill="#d6daf0" font-size="10.5" font-family="Jost,sans-serif" text-anchor="middle">fonction P → Q</text><rect x="5.0" y="113.0" width="103.0" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="56.5" y="131.5" fill="#d6daf0" font-size="10.5" font-family="Jost,sans-serif" text-anchor="middle">P et Q</text><rect x="110.0" y="113.0" width="103.0" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="161.5" y="131.5" fill="#d6daf0" font-size="10.5" font-family="Jost,sans-serif" text-anchor="middle">paire (P, Q)</text></svg><div class="cap">Deux langues, une même structure</div></div>
+<div class="montage cons">
+<div class="cons-tete"><span class="genre">À construire</span> <b>Le tampon du correcteur</b></div>
+<div class="mt-cadre"><iframe src="../constructions/03-q6.svg" title="Construction animée : Le tampon du correcteur" loading="lazy" allowfullscreen></iframe></div>
+<div class="mt-cmd"><button type="button" data-nav="retour">◀ Retour</button><button type="button" data-nav="pause">Pause / lecture</button><button type="button" data-nav="avance">Avance ▶</button><button type="button" class="mt-plein">⤢ Agrandir</button></div>
+<p class="cap">Vérifier une preuve est facile, la trouver est difficile : c’est pourquoi la machine vérifie et l’humain cherche.</p>
+<details><summary>Le matériel et les étapes en texte</summary><p>copie à vérifier, tampon « OK », tampon « erreur », liste des types.</p><ol><li><b>Écris un programme sur la feuille.</b> Une ligne, une affirmation. Chaque ligne doit découler des précédentes, comme dans une démonstration.</li><li><b>Tamponne ligne par ligne.</b> a est un entier, b aussi, donc a + b aussi. Tu ne calcules rien : tu vérifies.</li><li><b>La dernière ligne.</b> &quot;cinq&quot; est du texte. L’addition exige un entier. Refusé, avec le numéro de la ligne.</li><li><b>Relis avec deux paires de lunettes.</b> Côté logique : énoncé, démonstration. Côté programme : type, programme. Les deux colonnes disent la même chose.</li></ol></details>
+</div>
 </article><article class="step" id="q7">
 <div>
 <div class="qhead"><div class="qnum">7</div><div><div class="qlab">Question 7</div><h2>Un programme qui compile est-il garanti sans bug ?</h2></div></div>
@@ -99,6 +141,13 @@
 
 </div>
 <div class="art"><svg viewBox="0 0 220 180" role="img" aria-label="diagramme"><line x1="14" y1="140" x2="206" y2="140" stroke="#7c85ab"/><rect x="65.0" y="38.2" width="40.0" height="101.8" rx="4" fill="#5fd1b3" opacity=".85"/><text x="85.0" y="32.2" fill="#5fd1b3" font-size="11" font-family="Jost,sans-serif" text-anchor="middle">100 %</text><text x="85.0" y="153.4" fill="#aab2d3" font-size="10.5" font-family="Jost,sans-serif" text-anchor="middle">erreurs</text><text x="85.0" y="166.0" fill="#aab2d3" font-size="10.5" font-family="Jost,sans-serif" text-anchor="middle">de type</text><rect x="115.0" y="140.0" width="40.0" height="0.0" rx="4" fill="#f5a65b" opacity=".85"/><text x="135.0" y="134.0" fill="#f5a65b" font-size="11" font-family="Jost,sans-serif" text-anchor="middle">0 %</text><text x="135.0" y="147.1" fill="#aab2d3" font-size="10.5" font-family="Jost,sans-serif" text-anchor="middle">erreurs</text><text x="135.0" y="159.7" fill="#aab2d3" font-size="10.5" font-family="Jost,sans-serif" text-anchor="middle">de</text><text x="135.0" y="172.3" fill="#aab2d3" font-size="10.5" font-family="Jost,sans-serif" text-anchor="middle">logique</text></svg><div class="cap">Ce que le typage attrape</div></div>
+<div class="montage cons">
+<div class="cons-tete"><span class="genre">À construire</span> <b>Le pont solide qui va au mauvais endroit</b></div>
+<div class="mt-cadre"><iframe src="../constructions/03-q7.svg" title="Construction animée : Le pont solide qui va au mauvais endroit" loading="lazy" allowfullscreen></iframe></div>
+<div class="mt-cmd"><button type="button" data-nav="retour">◀ Retour</button><button type="button" data-nav="pause">Pause / lecture</button><button type="button" data-nav="avance">Avance ▶</button><button type="button" class="mt-plein">⤢ Agrandir</button></div>
+<p class="cap">additionner(a, b) qui rendrait a − b compile parfaitement : les types sont bons, le calcul non.</p>
+<details><summary>Le matériel et les étapes en texte</summary><p>20 × bâtonnet de bois, 12 × attache parisienne, petite voiture, poids.</p><ol><li><b>Assemble des triangles.</b> Chaque jonction est vérifiée : pas d’attache oubliée, pas de bâton trop court. C’est le contrôle des types.</li><li><b>Pose le poids.</b> Il tient. Le compilateur dit « tout va bien ».</li><li><b>Fais rouler la voiture.</b> Elle traverse sans souci, puis tombe sur une pancarte. On voulait aller à l’école, pas à la piscine.</li><li><b>Écris aussi ce que tu veux.</b> Ajoute une fiche « le pont mène à l’école » et teste-la. Les types garantissent la solidité, pas la destination.</li></ol></details>
+</div>
 </article><article class="step" id="q8">
 <div>
 <div class="qhead"><div class="qnum">8</div><div><div class="qlab">Question 8</div><h2>Peut-on aller plus loin, pour un avion ou un train ?</h2></div></div>
@@ -109,129 +158,15 @@
 
 </div>
 <div class="art"><svg viewBox="0 0 220 130" role="img" aria-label="illustration"><text x="22.0" y="70" font-size="40" text-anchor="middle" fill="#eef1fb" font-family="Jost,sans-serif">📜</text><text x="22.0" y="107.8" fill="#aab2d3" font-size="11" font-family="Jost,sans-serif" text-anchor="middle">règles</text><text x="66.0" y="66" fill="#c4b5fd" font-size="26" font-family="Jost,sans-serif" text-anchor="middle">→</text><text x="110.0" y="70" font-size="40" text-anchor="middle" fill="#eef1fb" font-family="Jost,sans-serif">🖥️</text><text x="110.0" y="107.8" fill="#aab2d3" font-size="11" font-family="Jost,sans-serif" text-anchor="middle">programme</text><text x="154.0" y="66" fill="#c4b5fd" font-size="26" font-family="Jost,sans-serif" text-anchor="middle">→</text><text x="198.0" y="70" font-size="40" text-anchor="middle" fill="#eef1fb" font-family="Jost,sans-serif">✅</text><text x="198.0" y="107.8" fill="#aab2d3" font-size="11" font-family="Jost,sans-serif" text-anchor="middle">prouvé</text></svg><div class="cap">Prouver plutôt que tester</div></div>
-</article>
-<section class="step montage" id="montage">
-<div class="qhead"><div class="qnum">9</div><div><div class="qlab">Montage</div><h2>Construis-le avec une carte ESP32</h2></div></div>
-<p class="answer"><span class="genre">Maquette équivalente</span> Un compilateur est un programme, pas un appareil. L’équivalent est un <b>vérificateur à deux voyants</b> : deux boutons choisissent les arguments de la fonction <code>somme</code>. La carte regarde seulement leurs types. LED verte, le calcul est fait ; LED rouge, il est refusé sans avoir été lancé.</p>
+<div class="montage cons">
+<div class="cons-tete"><span class="genre">À construire</span> <b>L’aiguillage qui interdit l’accident</b></div>
+<div class="mt-cadre"><iframe src="../constructions/03-q8.svg" title="Construction animée : L’aiguillage qui interdit l’accident" loading="lazy" allowfullscreen></iframe></div>
 <div class="mt-cmd"><button type="button" data-nav="retour">◀ Retour</button><button type="button" data-nav="pause">Pause / lecture</button><button type="button" data-nav="avance">Avance ▶</button><button type="button" class="mt-plein">⤢ Agrandir</button></div>
-<div class="mt-cadre"><iframe src="../montages/03-compilateur.svg" title="Montage animé, étape par étape" loading="lazy" allowfullscreen></iframe></div>
-<p class="cap">Clique sur une étape, ou fais glisser la barre orange. Au clavier, après un clic dans le montage : flèches et espace.</p>
-<details><summary>Les composants</summary><ul class="mt-comp"><li><img src="../assets/composants/esp.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Carte ESP32 à 38 broches (NodeMCU-32S ou DevKitC)</span></li><li><img src="../assets/composants/plaque.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Plaque de montage 400 points</span></li><li><img src="../assets/composants/mm.jpg" alt="" width="110" height="110" loading="lazy"><span><b>8 ×</b> Câbles de connexion mâle-mâle</span></li><li><img src="../assets/composants/mf.jpg" alt="" width="110" height="110" loading="lazy"><span><b>4 ×</b> Câbles de connexion mâle-femelle</span></li><li><img src="../assets/composants/usb.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Câble USB vers micro-USB (données)</span></li><li><img src="../assets/composants/oled.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Écran OLED 0,96&quot; I2C, 128 × 64 (SSD1306)</span></li><li><img src="../assets/composants/btn.jpg" alt="" width="110" height="110" loading="lazy"><span><b>2 ×</b> Bouton-poussoir à 4 broches</span></li><li><img src="../assets/composants/rouge.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> LED rouge 5 mm</span></li><li><img src="../assets/composants/verte.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> LED verte 5 mm</span></li><li><img src="../assets/composants/r330.jpg" alt="" width="110" height="110" loading="lazy"><span><b>2 ×</b> Résistance 330 Ω (orange, orange, marron)</span></li></ul>
-<p class="mt-credits">Images : Espressif, Adafruit (CC BY-SA) et Raspberry Pi Foundation (CC BY-SA 4.0), recadrées et parfois recolorées ; dessins maison pour le potentiomètre et le condensateur.</p></details>
-<details><summary>Les branchements</summary><p>Les lettres et les numéros sont ceux imprimés sur la plaque. La broche 3V3 de la carte est dans la colonne 12.</p><table><thead><tr><th>De</th><th>Vers</th><th>Avec</th></tr></thead><tbody><tr><td>a12 (3V3)</td><td>ligne +</td><td>rouge</td></tr><tr><td>a25 (GND)</td><td>ligne −</td><td>noir</td></tr><tr><td>a1</td><td>a18 (broche 32)</td><td>jaune</td></tr><tr><td>a3</td><td>ligne −</td><td>noir</td></tr><tr><td>a4</td><td>a19 (broche 33)</td><td>vert</td></tr><tr><td>a6</td><td>ligne −</td><td>noir</td></tr><tr><td>a7</td><td>a20 (broche 25)</td><td>bleu</td></tr><tr><td>a9</td><td>a21 (broche 26)</td><td>orange</td></tr><tr><td>ligne −</td><td>GND</td><td>noir, mâle-femelle</td></tr><tr><td>ligne +</td><td>VCC</td><td>rouge, mâle-femelle</td></tr><tr><td>a23 (broche 14)</td><td>SCL</td><td>violet, mâle-femelle</td></tr><tr><td>a22 (broche 27)</td><td>SDA</td><td>blanc, mâle-femelle</td></tr><tr><td>b8</td><td>ligne −</td><td>résistance 330 Ω (Accepté)</td></tr><tr><td>b10</td><td>ligne −</td><td>résistance 330 Ω (Refusé)</td></tr></tbody></table></details>
-<details><summary>Le programme de la carte</summary><p>À installer dans Arduino IDE : cartes « esp32 » 4.0.0 ou plus, Adafruit SSD1306, Adafruit GFX. Ce programme a été compilé, mais pas encore essayé sur une vraie carte.</p>
-<div class="mt-cmd2"><button type="button" class="mt-copier">Copier le programme</button><a href="../montages/programmes/03-compilateur.ino" download>Télécharger le fichier .ino</a></div><pre class="mt-code" tabindex="0">/*
-  Construire un vérificateur de types (MorphoSite, projet 3)
-  Refuse somme(3, &quot;cinq&quot;) avant de l&#x27;exécuter, comme un compilateur.
+<p class="cap">La ligne 14 du métro parisien a été construite ainsi, avec une méthode de preuve appelée B.</p>
+<details><summary>Le matériel et les étapes en texte</summary><p>6 × rail en carton, 2 × petit train, jeton unique, 2 × fiche de règles.</p><ol><li><b>Pose les rails.</b> Deux voies se rejoignent en une seule, puis repartent. L’accident n’est possible qu’au milieu.</li><li><b>Écris deux règles.</b> Un : il n’existe qu’un seul jeton. Deux : sans jeton, on n’entre pas sur la voie commune.</li><li><b>Fais rouler les deux trains.</b> Le bleu prend le jeton et passe. Le rouge attend, car le jeton n’est plus là. Puis on échange.</li><li><b>Déduis, sans essayer.</b> Un seul jeton, donc un seul train au milieu, donc jamais de collision. On n’a pas testé mille cas : on les a tous couverts.</li></ol></details>
+</div>
+</article>
 
-  Branchements :
-    3V3 -&gt; ligne +    GND -&gt; ligne -
-    a -&gt; broche 32 (autre patte sur ligne -)
-    b -&gt; broche 33 (autre patte sur ligne -)
-    Accepté -&gt; broche 25 (puis 330 ohms vers ligne -)
-    Refusé -&gt; broche 26 (puis 330 ohms vers ligne -)
-    écran OLED : GND -&gt; ligne -, VCC -&gt; ligne +, SCL -&gt; 14, SDA -&gt; 27
-
-  À installer dans Arduino IDE : cartes « esp32 » 4.0.0 ou plus, Adafruit SSD1306, Adafruit GFX.
-*/
-
-#include &lt;Wire.h&gt;
-#include &lt;Adafruit_GFX.h&gt;
-#include &lt;Adafruit_SSD1306.h&gt;
-
-const int ARGUMENT_A = 32;
-const int ARGUMENT_B = 33;
-const int ACCEPTE = 25;
-const int REFUSE = 26;
-
-Adafruit_SSD1306 ecran(128, 64, &amp;Wire, -1);
-
-// Écrit une ligne de texte (21 caractères au plus) à la hauteur y.
-void ecrire(int y, const char *modele, ...) {
-  char texte[40];
-  va_list valeurs;
-  va_start(valeurs, modele);
-  vsnprintf(texte, sizeof(texte), modele, valeurs);
-  va_end(valeurs);
-  ecran.setCursor(0, y);
-  ecran.print(texte);
-}
-
-// Vrai une seule fois, quand le bouton est pressé puis relâché.
-bool appui(int broche) {
-  if (digitalRead(broche) == HIGH) return false;
-  delay(20);
-  while (digitalRead(broche) == LOW) delay(5);
-  return true;
-}
-
-void preparer() {
-  Serial.begin(115200);
-  Wire.begin(27, 14);                       // SDA, SCL
-  ecran.begin(SSD1306_SWITCHCAPVCC, 0x3C);
-  ecran.setTextColor(SSD1306_WHITE);
-  ecran.setTextWrap(false);
-  pinMode(ARGUMENT_A, INPUT_PULLUP);
-  pinMode(ARGUMENT_B, INPUT_PULLUP);
-  pinMode(ACCEPTE, OUTPUT);
-  pinMode(REFUSE, OUTPUT);
-}
-
-enum Type { ENTIER, TEXTE, BOOLEEN };
-const char *NOM_TYPE[] = {&quot;Entier&quot;, &quot;Texte&quot;, &quot;Booleen&quot;};
-
-struct Valeur {
-  const char *ecriture;
-  Type type;
-  int nombre;        // utile seulement si le type est ENTIER
-};
-const Valeur VALEURS[] = {
-  {&quot;3&quot;, ENTIER, 3}, {&quot;\&quot;cinq\&quot;&quot;, TEXTE, 0}, {&quot;5&quot;, ENTIER, 5}, {&quot;vrai&quot;, BOOLEEN, 0},
-};
-const int NB = 4;
-int a = 0, b = 1;
-
-// La signature : somme : Entier x Entier -&gt; Entier
-const Type ATTENDU_A = ENTIER;
-const Type ATTENDU_B = ENTIER;
-
-// Vérifie les types sans jamais faire l&#x27;addition.
-bool typesCorrects(Valeur x, Valeur y) {
-  return x.type == ATTENDU_A &amp;&amp; y.type == ATTENDU_B;
-}
-
-int somme(int x, int y) {
-  return x + y;
-}
-
-void setup() {
-  preparer();
-}
-
-void loop() {
-  if (appui(ARGUMENT_A)) a = (a + 1) % NB;
-  if (appui(ARGUMENT_B)) b = (b + 1) % NB;
-  Valeur x = VALEURS[a], y = VALEURS[b];
-  bool ok = typesCorrects(x, y);
-  digitalWrite(ACCEPTE, ok);
-  digitalWrite(REFUSE, !ok);
-
-  ecran.clearDisplay();
-  ecrire(0, &quot;somme(%s,%s)&quot;, x.ecriture, y.ecriture);
-  ecrire(14, &quot;a : %s&quot;, NOM_TYPE[x.type]);
-  ecrire(24, &quot;b : %s&quot;, NOM_TYPE[y.type]);
-  if (ok) {
-    ecrire(40, &quot;types corrects&quot;);
-    ecrire(52, &quot;resultat : %d&quot;, somme(x.nombre, y.nombre));
-  } else {
-    ecrire(40, &quot;type mismatch&quot;);
-    ecrire(52, &quot;%s n&#x27;est pas Entier&quot;, x.type != ENTIER ? &quot;a&quot; : &quot;b&quot;);
-  }
-  ecran.display();
-}
-</pre></details>
-<details><summary>Formules, notions et théorèmes à chaque étape</summary><h3>Rassemble les pièces</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">nombre de pièces = Σ quantités = 22 (fils compris)</td><td data-niveau="Notion">Somme, dénombrement</td><td data-niveau="Niveau">Collège</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">U en volts, I en ampères, R en ohms</td><td data-niveau="Notion">Grandeurs et unités</td><td data-niveau="Niveau">Collège</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">Cu (fils), Si (puces)</td><td data-niveau="Notion">Symboles des éléments, conducteur et semi-conducteur</td><td data-niveau="Niveau">Collège, lycée</td></tr></tbody></table></div><h3>Étape 1 : Enfonce la carte ESP32</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">xₙ = x₁ + (n − 1) × 2,54 mm</td><td data-niveau="Notion">Suite arithmétique</td><td data-niveau="Niveau">Première</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">« être relié à » : réflexive, symétrique, transitive</td><td data-niveau="Notion">Relation d’équivalence : 5 trous reliés = une classe</td><td data-niveau="Niveau">Licence</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">deux trous reliés : U = 0 V entre eux</td><td data-niveau="Notion">Équipotentielle</td><td data-niveau="Niveau">Lycée</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">Cu : cations dans un nuage d’électrons libres</td><td data-niveau="Notion">Liaison métallique</td><td data-niveau="Niveau">Lycée</td></tr></tbody></table></div><h3>Étape 2 : Alimente les deux lignes</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">U(AC) = U(AB) + U(BC)</td><td data-niveau="Notion">Même règle que la relation de Chasles</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">V(ligne +) = 3,3 V ; V(ligne −) = 0 V</td><td data-niveau="Notion">Potentiels, choix d’une référence</td><td data-niveau="Niveau">Lycée</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">Σ I entrants = Σ I sortants</td><td data-niveau="Notion">Loi des nœuds</td><td data-niveau="Niveau">Quatrième</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">les électrons ne se créent ni ne se perdent</td><td data-niveau="Notion">Conservation de la charge</td><td data-niveau="Niveau">Lycée</td></tr></tbody></table></div><h3>Étape 3 : Pose les 2 boutons</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">appui ⟼ 0 ; relâché ⟼ 1</td><td data-niveau="Notion">Fonction à deux valeurs, variable booléenne</td><td data-niveau="Niveau">Collège, seconde</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">I = 3,3 ÷ 45 000 ≈ 73 µA</td><td data-niveau="Notion">Loi d’Ohm dans la résistance de tirage interne de la carte (45 kΩ environ)</td><td data-niveau="Niveau">Quatrième</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">électrons libres du métal</td><td data-niveau="Notion">Conducteur : le contact ferme le circuit</td><td data-niveau="Niveau">Collège</td></tr></tbody></table></div><h3>Étape 4 : Pose les 2 LED et résistances</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">I = (3,3 − 2,1) ÷ 330 ≈ 3,6 mA</td><td data-niveau="Notion">Équation du premier degré</td><td data-niveau="Niveau">Quatrième</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">U = R × I dans la résistance de 330 Ω</td><td data-niveau="Notion">Loi des mailles et loi d’Ohm : la résistance protège la LED</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">E = h·c ÷ λ ≈ 2,19 eV pour λ ≈ 565 nm</td><td data-niveau="Notion">Photon : l’électricité devient lumière</td><td data-niveau="Niveau">Première</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">composés de gallium (Ga, As, P…)</td><td data-niveau="Notion">Semi-conducteur ; sa composition fixe la couleur</td><td data-niveau="Niveau">Supérieur</td></tr></tbody></table></div><h3>Étape 5 : Relie l’écran</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">128 × 64 = 2⁷ × 2⁶ = 2¹³ = 8 192 pixels</td><td data-niveau="Notion">Puissances de 2, produit</td><td data-niveau="Niveau">Quatrième</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">pixel = (x, y), avec 0 ≤ x ≤ 127 et 0 ≤ y ≤ 63</td><td data-niveau="Notion">Repérage dans le plan (axe y vers le bas)</td><td data-niveau="Niveau">Collège</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">un bit de donnée à chaque battement d’horloge</td><td data-niveau="Notion">Signal numérique, transmission série I2C</td><td data-niveau="Niveau">Lycée</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">couche organique : carbone, hydrogène, azote</td><td data-niveau="Notion">Molécules qui émettent de la lumière sous tension</td><td data-niveau="Niveau">Supérieur</td></tr></tbody></table></div><h3>Étape 6 : Branche le câble USB</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">3,3 ÷ 5 = 0,66 = 66 %</td><td data-niveau="Notion">Proportion, pourcentage</td><td data-niveau="Niveau">Cinquième</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">P perdue = (5 − 3,3) × I ; 0,17 W pour 100 mA</td><td data-niveau="Notion">Régulateur de la carte, effet Joule</td><td data-niveau="Niveau">Troisième, première</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">E = P × t</td><td data-niveau="Notion">Énergie électrique</td><td data-niveau="Niveau">Troisième</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">cuivre des fils, plastique de la gaine</td><td data-niveau="Notion">Conducteur et isolant</td><td data-niveau="Niveau">Collège</td></tr></tbody></table></div><h3>Étape 7 : Envoie le programme</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">somme : ℤ × ℤ → ℤ</td><td data-niveau="Notion">Fonction, ensemble de départ, produit cartésien</td><td data-niveau="Niveau">Seconde, licence</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">Entier ∧ Entier ⇒ Entier</td><td data-niveau="Notion">Implication ; correspondance de Curry-Howard : un type est un énoncé, un programme est sa preuve</td><td data-niveau="Niveau">Licence, master</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">(P ⇒ Q) ⇔ (non Q ⇒ non P)</td><td data-niveau="Notion">Contraposée : si le type est faux, l’appel est refusé</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">sortie à 1 : 3,3 V ; sortie à 0 : 0 V</td><td data-niveau="Notion">Deux niveaux de tension codent vrai et faux</td><td data-niveau="Niveau">Seconde</td></tr></tbody></table></div><h3>Étape 8 : Fais l’essai</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">4 × 4 = 16 appels possibles, 2 × 2 = 4 acceptés</td><td data-niveau="Notion">Dénombrement, produit cartésien</td><td data-niveau="Niveau">Collège, première</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">compile ⇒ types cohérents, et pas plus</td><td data-niveau="Notion">Implication sans réciproque : un programme accepté peut encore être faux</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">g ∘ f existe si l’arrivée de f est le départ de g</td><td data-niveau="Notion">Composition de fonctions</td><td data-niveau="Niveau">Terminale</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">λ rouge ≈ 630 nm, λ vert ≈ 565 nm</td><td data-niveau="Notion">Longueur d’onde et couleur</td><td data-niveau="Niveau">Seconde</td></tr></tbody></table></div></details>
-</section>
 <section class="recap" id="bilan"><div class="qlab">Bilan</div><h2>Vérifier un programme, c&#x27;est vérifier une démonstration</h2>
 <div class="chain"><span>énoncé</span><em>→</em><span>type</span><em>→</em><span>programme</span><em>→</em><span>vérification</span><em>→</em><span>accepté ou refusé</span></div>
 <table><thead><tr><th>Transformation</th><th>Ce qui est conservé</th><th>Ce qui change</th></tr></thead><tbody><tr><td>Énoncé → type</td><td>le sens logique</td><td>le langage : mots devient code</td></tr><tr><td>Preuve → programme</td><td>la validité du raisonnement</td><td>la forme : texte devient instructions</td></tr><tr><td>Composition</td><td>la cohérence des étapes</td><td>la longueur du raisonnement</td></tr><tr><td>Contraposée</td><td>la vérité de l&#x27;énoncé</td><td>le point de vue</td></tr></tbody></table>
@@ -294,7 +229,7 @@ function majScore(){const v=Object.values(etat.devine),ok=v.filter(Boolean).leng
 score.innerHTML=v.length?'<b>'+ok+' / '+v.length+'</b> trouvées en devinant'+(v.length===qs.length&&ok===qs.length?' · sans faute 🏆':''):'';}
 qs.forEach(a=>{
   const id=a.id,box=document.createElement('div');box.className='devine';
-  box.innerHTML='<p>🤔 <b>Devine d’abord</b> : réfléchis à ta réponse, puis découvre la nôtre.</p><button type="button" class="dv-voir">Voir la réponse</button>';
+  box.innerHTML='<p>🤔 <b>Devine d’abord</b> : réfléchis à ta réponse, puis découvre la nôtre.</p><button type="button" class="dv-voir">Voir la réponse'+(a.querySelector('.cons')?' et la construction':'')+'</button>';
   const juge=document.createElement('div');juge.className='devine-juge';
   juge.innerHTML='<span>Ta réponse ressemblait-elle à la nôtre ?</span><button type="button" data-v="1">✓ Oui, j’avais trouvé</button><button type="button" data-v="0">✗ Non, pas trouvé</button>';
   const q=a.querySelector('.qhead');q.after(box);

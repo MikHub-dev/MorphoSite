@@ -17,8 +17,10 @@ def anim(attr,pts,tag='animate',extra='',spline=False):
     if spline: sp=' calcMode="spline" keySplines="'+';'.join(['.3 0 .3 1']*(len(pts)-1))+'"'
     return f'<{tag} attributeName="{attr}" {extra} dur="{T}s" repeatCount="indefinite"{sp} keyTimes="{";".join(k(t) for t,_ in pts)}" values="{";".join(str(v) for _,v in pts)}"/>'
 def appear(t,end=None,fade=.35):
+    out=.25
+    if end: fade=min(fade,(end-t)/2); out=min(out,(end-t)/2)
     pts=[(0,0),(t,0),(t+fade,1)]
-    if end: pts+=[(end-.25,1),(end,0)]
+    if end: pts+=[(end-out,1),(end,0)]
     return anim('opacity',pts)
 def drop(body,t,dx=0,dy=-150,dur=1.6):
     return (f'<g>{appear(t)}<g>'+anim('transform',[(0,f'{dx} {dy}'),(t+.5,f'{dx} {dy}'),(t+.5+dur,'0 0')],'animateTransform','type="translate"',True)+body+'</g></g>')

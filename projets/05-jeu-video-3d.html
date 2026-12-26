@@ -26,7 +26,7 @@
 </div><div class="hero-art"><div class="hero-emoji">🎮</div></div></div>
 </div></section>
 <div class="wrap"><div class="layout">
-<aside class="rail"><h4>Le parcours</h4><ol id="rail"><li><a href="#q1"><span class="n">1</span>Un personnage dans l&#x27;ordinateur</a></li><li><a href="#q2"><span class="n">2</span>Avancer d&#x27;un pas</a></li><li><a href="#q3"><span class="n">3</span>Bouger sans déformer</a></li><li><a href="#q4"><span class="n">4</span>Tourner et grandir</a></li><li><a href="#q5"><span class="n">5</span>Le problème de la translation</a></li><li><a href="#q6"><span class="n">6</span>L&#x27;astuce de la 4e coordonnée</a></li><li><a href="#q7"><span class="n">7</span>Tourner puis avancer</a></li><li><a href="#q8"><span class="n">8</span>Du monde 3D à l&#x27;écran</a></li><li><a href="#montage"><span class="n">9</span>Construis-le</a></li><li><a href="#bilan"><span class="n">✓</span>Bilan</a></li></ol>
+<aside class="rail"><h4>Le parcours</h4><ol id="rail"><li><a href="#q1"><span class="n">1</span>Un personnage dans l&#x27;ordinateur</a></li><li><a href="#q2"><span class="n">2</span>Avancer d&#x27;un pas</a></li><li><a href="#q3"><span class="n">3</span>Bouger sans déformer</a></li><li><a href="#q4"><span class="n">4</span>Tourner et grandir</a></li><li><a href="#q5"><span class="n">5</span>Le problème de la translation</a></li><li><a href="#q6"><span class="n">6</span>L&#x27;astuce de la 4e coordonnée</a></li><li><a href="#q7"><span class="n">7</span>Tourner puis avancer</a></li><li><a href="#q8"><span class="n">8</span>Du monde 3D à l&#x27;écran</a></li><li><a href="#bilan"><span class="n">✓</span>Bilan</a></li></ol>
 <div class="prog"><span id="progtxt"></span><div class="bar"><i id="progbar"></i></div></div></aside>
 <main>
 <article class="step" id="q1">
@@ -39,6 +39,13 @@
 
 </div>
 <div class="art"><svg viewBox="0 0 220 180" role="img" aria-label="graphe"><line x1="107.0" y1="35.2" x2="79.0" y2="83.1" stroke="#a78bfa" stroke-width="2"/><line x1="113.0" y1="35.2" x2="141.0" y2="83.1" stroke="#a78bfa" stroke-width="2"/><line x1="81.0" y1="90.0" x2="137.0" y2="90.0" stroke="#a78bfa" stroke-width="2"/><line x1="76.3" y1="95.8" x2="88.2" y2="147.2" stroke="#a78bfa" stroke-width="2"/><line x1="143.7" y1="95.8" x2="131.8" y2="147.2" stroke="#a78bfa" stroke-width="2"/><line x1="96.0" y1="155.0" x2="122.0" y2="155.0" stroke="#a78bfa" stroke-width="2"/><circle cx="110" cy="30" r="6" fill="#121839" stroke="#a78bfa" stroke-width="2"/><text x="110.0" y="34.5" fill="#eef1fb" font-size="13" font-family="Jost,sans-serif" text-anchor="middle"></text><circle cx="75" cy="90" r="6" fill="#121839" stroke="#a78bfa" stroke-width="2"/><text x="75.0" y="94.5" fill="#eef1fb" font-size="13" font-family="Jost,sans-serif" text-anchor="middle"></text><circle cx="145" cy="90" r="6" fill="#121839" stroke="#a78bfa" stroke-width="2"/><text x="145.0" y="94.5" fill="#eef1fb" font-size="13" font-family="Jost,sans-serif" text-anchor="middle"></text><circle cx="90" cy="155" r="6" fill="#121839" stroke="#a78bfa" stroke-width="2"/><text x="90.0" y="159.6" fill="#eef1fb" font-size="13" font-family="Jost,sans-serif" text-anchor="middle"></text><circle cx="130" cy="155" r="6" fill="#121839" stroke="#a78bfa" stroke-width="2"/><text x="130.0" y="159.6" fill="#eef1fb" font-size="13" font-family="Jost,sans-serif" text-anchor="middle"></text></svg><div class="cap">Un modèle 3D : des sommets et des arêtes</div></div>
+<div class="montage cons">
+<div class="cons-tete"><span class="genre">À construire</span> <b>Le héros en pailles</b></div>
+<div class="mt-cadre"><iframe src="../constructions/05-q1.svg" title="Construction animée : Le héros en pailles" loading="lazy" allowfullscreen></iframe></div>
+<div class="mt-cmd"><button type="button" data-nav="retour">◀ Retour</button><button type="button" data-nav="pause">Pause / lecture</button><button type="button" data-nav="avance">Avance ▶</button><button type="button" class="mt-plein">⤢ Agrandir</button></div>
+<p class="cap">Un cube demande 12 triangles, deux par face. Un héros moderne en demande 100 000.</p>
+<details><summary>Le matériel et les étapes en texte</summary><p>11 × paille, 8 × boule de pâte à modeler, ciseaux, papier quadrillé.</p><ol><li><b>Pose huit boules.</b> Une boule par sommet : tête, épaules, ventre, mains, pieds. Un vrai personnage en a des dizaines de milliers.</li><li><b>Relie avec des pailles.</b> Trois pailles font un triangle, et un triangle est toujours plat et rigide. C’est pour cela que les jeux n’utilisent que lui.</li><li><b>Repère une boule.</b> La main levée : 3 carreaux à droite, 9 en haut, 2 vers toi. Trois nombres suffisent.</li><li><b>Habille les triangles.</b> Colle du papier sur chaque triangle : la peau, la cape, l’épée. La machine garde les points et recolorie les faces.</li></ol></details>
+</div>
 </article><article class="step" id="q2">
 <div>
 <div class="qhead"><div class="qnum">2</div><div><div class="qlab">Question 2</div><h2>Comment le faire avancer d&#x27;un pas ?</h2></div></div>
@@ -49,6 +56,13 @@
 
 </div>
 <div class="art"><svg viewBox="0 0 220 170" aria-label="Translation"><g stroke="#7c85ab" stroke-width="1.3"><line x1="20" y1="150" x2="210" y2="150"/><line x1="20" y1="150" x2="20" y2="10"/></g><circle cx="70" cy="60" r="9" fill="none" stroke="#7c85ab" stroke-dasharray="3 3"/><rect x="60" y="72" width="20" height="40" rx="5" fill="none" stroke="#7c85ab" stroke-dasharray="3 3"/><circle cx="150" cy="60" r="9" fill="none" stroke="#5fd4f0" stroke-width="2"/><rect x="140" y="72" width="20" height="40" rx="5" fill="none" stroke="#5fd4f0" stroke-width="2"/><line x1="82" y1="128" x2="134" y2="128" stroke="#a78bfa" stroke-width="2.5"/><path d="M130 122 L142 128 L130 134Z" fill="#a78bfa"/><text x="112" y="146" fill="#c4b5fd" font-size="12" font-family="Jost" text-anchor="middle">+ (1, 0, −2)</text></svg><div class="cap">La même flèche pour chaque point</div></div>
+<div class="montage cons">
+<div class="cons-tete"><span class="genre">À construire</span> <b>Le pion et la flèche</b></div>
+<div class="mt-cadre"><iframe src="../constructions/05-q2.svg" title="Construction animée : Le pion et la flèche" loading="lazy" allowfullscreen></iframe></div>
+<div class="mt-cmd"><button type="button" data-nav="retour">◀ Retour</button><button type="button" data-nav="pause">Pause / lecture</button><button type="button" data-nav="avance">Avance ▶</button><button type="button" class="mt-plein">⤢ Agrandir</button></div>
+<p class="cap">Pour courir, le jeu applique cette petite addition 60 fois par seconde.</p>
+<details><summary>Le matériel et les étapes en texte</summary><p>damier, pion, flèche en carton.</p><ol><li><b>Numérote le damier.</b> x va vers la droite, z vient vers toi. La hauteur y reste à 0 : le héros marche au sol.</li><li><b>Pose le pion en (2, 0, 5).</b> 2 à droite, 0 en haut, 5 vers toi.</li><li><b>Applique la flèche.</b> Un pas : 1 à droite, 0 en haut, 2 vers le fond. On note (1, 0, −2).</li><li><b>Rejoue la même flèche.</b> Même flèche, nouvelle case : (4, 0, 1). La flèche ne dépend pas de l’endroit où l’on se trouve.</li></ol></details>
+</div>
 </article><article class="step" id="q3">
 <div>
 <div class="qhead"><div class="qnum">3</div><div><div class="qlab">Question 3</div><h2>Pourquoi le personnage ne se déforme-t-il pas ?</h2></div></div>
@@ -59,6 +73,13 @@
 
 </div>
 <div class="art"><svg viewBox="0 0 220 130" role="img" aria-label="illustration"><text x="36.7" y="70" font-size="40" text-anchor="middle" fill="#eef1fb" font-family="Jost,sans-serif">🧍</text><text x="36.7" y="107.8" fill="#aab2d3" font-size="11" font-family="Jost,sans-serif" text-anchor="middle">avant</text><text x="110.0" y="66" fill="#c4b5fd" font-size="26" font-family="Jost,sans-serif" text-anchor="middle">→</text><text x="110.0" y="107.8" fill="#aab2d3" font-size="11" font-family="Jost,sans-serif" text-anchor="middle">même forme</text><text x="183.3" y="70" font-size="40" text-anchor="middle" fill="#eef1fb" font-family="Jost,sans-serif">🧍</text><text x="183.3" y="107.8" fill="#aab2d3" font-size="11" font-family="Jost,sans-serif" text-anchor="middle">après</text></svg><div class="cap">Changer de place, pas de forme</div></div>
+<div class="montage cons">
+<div class="cons-tete"><span class="genre">À construire</span> <b>Le pantin et le compas</b></div>
+<div class="mt-cadre"><iframe src="../constructions/05-q3.svg" title="Construction animée : Le pantin et le compas" loading="lazy" allowfullscreen></iframe></div>
+<div class="mt-cmd"><button type="button" data-nav="retour">◀ Retour</button><button type="button" data-nav="pause">Pause / lecture</button><button type="button" data-nav="avance">Avance ▶</button><button type="button" class="mt-plein">⤢ Agrandir</button></div>
+<p class="cap">Isométrie vient du grec : « même mesure ».</p>
+<details><summary>Le matériel et les étapes en texte</summary><p>pantin de carton, compas, règle.</p><ol><li><b>Mesure main et épaule.</b> Ouvre le compas de l’épaule à la main. Ne touche plus à son écartement.</li><li><b>Fais glisser le pantin.</b> Tous ses points reçoivent la même flèche : aucun ne prend d’avance.</li><li><b>Repose le compas.</b> Il tombe pile sur l’épaule et la main. La distance n’a pas bougé.</li><li><b>Étire un pantin élastique.</b> Si chaque point recevait une flèche différente, le héros fondrait. Le jeu n’a donc jamais à recalculer la forme.</li></ol></details>
+</div>
 </article><article class="step" id="q4">
 <div>
 <div class="qhead"><div class="qnum">4</div><div><div class="qlab">Question 4</div><h2>Et pour le faire tourner ou grandir ?</h2></div></div>
@@ -69,6 +90,13 @@
 
 </div>
 <div class="art"><svg viewBox="0 0 220 70" role="img" aria-label="matrice de rotation d&#x27;un quart de tour"><rect x="5.0" y="5.0" width="103.0" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="56.5" y="23.5" fill="#d6daf0" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">0</text><rect x="110.0" y="5.0" width="103.0" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="161.5" y="23.5" fill="#d6daf0" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">−1</text><rect x="5.0" y="35.0" width="103.0" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="56.5" y="53.5" fill="#d6daf0" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">1</text><rect x="110.0" y="35.0" width="103.0" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="161.5" y="53.5" fill="#d6daf0" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">0</text></svg><div class="cap">La matrice du quart de tour</div></div>
+<div class="montage cons">
+<div class="cons-tete"><span class="genre">À construire</span> <b>Le pantographe</b></div>
+<div class="mt-cadre"><iframe src="../constructions/05-q4.svg" title="Construction animée : Le pantographe" loading="lazy" allowfullscreen></iframe></div>
+<div class="mt-cmd"><button type="button" data-nav="retour">◀ Retour</button><button type="button" data-nav="pause">Pause / lecture</button><button type="button" data-nav="avance">Avance ▶</button><button type="button" class="mt-plein">⤢ Agrandir</button></div>
+<p class="cap">Les cartographes ont utilisé cet outil pendant trois siècles pour copier des cartes.</p>
+<details><summary>Le matériel et les étapes en texte</summary><p>4 × baguette percée, 4 × attache parisienne, punaise, crayon, pointe lisse.</p><ol><li><b>Assemble les quatre baguettes.</b> Deux longues, deux courtes, une attache à chaque croisement. La punaise fixe le coin en bas à gauche.</li><li><b>Suis le petit triangle.</b> La pointe lisse va au milieu, le crayon au bout. Le bout est toujours deux fois plus loin de la punaise.</li><li><b>Regarde le crayon.</b> Pendant que tu suis le petit, le crayon trace le même triangle, deux fois plus grand.</li><li><b>Écris-le en matrice.</b> Doubler : 2, 0, 0, 2. Quart de tour : (x, y) devient (−y, x), soit 0, −1, 1, 0. Une matrice, une transformation.</li></ol></details>
+</div>
 </article><article class="step" id="q5">
 <div>
 <div class="qhead"><div class="qnum">5</div><div><div class="qlab">Question 5</div><h2>Peut-on aussi écrire « avancer » avec une matrice ?</h2></div></div>
@@ -79,6 +107,13 @@
 
 </div>
 <div class="art"><svg viewBox="0 0 220 180" role="img" aria-label="courbe"><line x1="30" y1="150" x2="210" y2="150" stroke="#7c85ab" stroke-width="1.3"/><line x1="30" y1="12" x2="30" y2="150" stroke="#7c85ab" stroke-width="1.3"/><clipPath id="cp"><rect x="30" y="8" width="184" height="142"/></clipPath><polyline clip-path="url(#cp)" points="30.0,187.6 31.5,186.1 33.0,184.5 34.5,182.9 36.0,181.4 37.5,179.8 39.0,178.2 40.5,176.7 42.0,175.1 43.5,173.5 45.0,172.0 46.5,170.4 48.0,168.8 49.5,167.2 51.0,165.7 52.5,164.1 54.0,162.5 55.5,161.0 57.0,159.4 58.5,157.8 60.0,156.3 61.5,154.7 63.0,153.1 64.5,151.6 66.0,150.0 67.5,148.4 69.0,146.9 70.5,145.3 72.0,143.7 73.5,142.2 75.0,140.6 76.5,139.0 78.0,137.5 79.5,135.9 81.0,134.3 82.5,132.8 84.0,131.2 85.5,129.6 87.0,128.0 88.5,126.5 90.0,124.9 91.5,123.3 93.0,121.8 94.5,120.2 96.0,118.6 97.5,117.1 99.0,115.5 100.5,113.9 102.0,112.4 103.5,110.8 105.0,109.2 106.5,107.7 108.0,106.1 109.5,104.5 111.0,103.0 112.5,101.4 114.0,99.8 115.5,98.2 117.0,96.7 118.5,95.1 120.0,93.5 121.5,92.0 123.0,90.4 124.5,88.8 126.0,87.3 127.5,85.7 129.0,84.1 130.5,82.6 132.0,81.0 133.5,79.4 135.0,77.9 136.5,76.3 138.0,74.7 139.5,73.2 141.0,71.6 142.5,70.0 144.0,68.5 145.5,66.9 147.0,65.3 148.5,63.8 150.0,62.2 151.5,60.6 153.0,59.0 154.5,57.5 156.0,55.9 157.5,54.3 159.0,52.8 160.5,51.2 162.0,49.6 163.5,48.1 165.0,46.5 166.5,44.9 168.0,43.4 169.5,41.8 171.0,40.2 172.5,38.7 174.0,37.1 175.5,35.5 177.0,34.0 178.5,32.4 180.0,30.8 181.5,29.2 183.0,27.7 184.5,26.1 186.0,24.5 187.5,23.0 189.0,21.4 190.5,19.8 192.0,18.3 193.5,16.7 195.0,15.1 196.5,13.6 198.0,12.0 199.5,10.4 201.0,8.9 202.5,7.3 204.0,5.7 205.5,4.2 207.0,2.6 208.5,1.0 210.0,-0.5" fill="none" stroke="#5fd4f0" stroke-width="2.6"/><text x="188.4" y="16.0" fill="#5fd4f0" font-size="11" font-family="Jost,sans-serif" text-anchor="end">3x</text><clipPath id="cp"><rect x="30" y="8" width="184" height="142"/></clipPath><polyline clip-path="url(#cp)" points="30.0,162.5 31.5,161.0 33.0,159.4 34.5,157.8 36.0,156.3 37.5,154.7 39.0,153.1 40.5,151.6 42.0,150.0 43.5,148.4 45.0,146.9 46.5,145.3 48.0,143.7 49.5,142.2 51.0,140.6 52.5,139.0 54.0,137.5 55.5,135.9 57.0,134.3 58.5,132.8 60.0,131.2 61.5,129.6 63.0,128.0 64.5,126.5 66.0,124.9 67.5,123.3 69.0,121.8 70.5,120.2 72.0,118.6 73.5,117.1 75.0,115.5 76.5,113.9 78.0,112.4 79.5,110.8 81.0,109.2 82.5,107.7 84.0,106.1 85.5,104.5 87.0,103.0 88.5,101.4 90.0,99.8 91.5,98.2 93.0,96.7 94.5,95.1 96.0,93.5 97.5,92.0 99.0,90.4 100.5,88.8 102.0,87.3 103.5,85.7 105.0,84.1 106.5,82.6 108.0,81.0 109.5,79.4 111.0,77.9 112.5,76.3 114.0,74.7 115.5,73.2 117.0,71.6 118.5,70.0 120.0,68.5 121.5,66.9 123.0,65.3 124.5,63.8 126.0,62.2 127.5,60.6 129.0,59.0 130.5,57.5 132.0,55.9 133.5,54.3 135.0,52.8 136.5,51.2 138.0,49.6 139.5,48.1 141.0,46.5 142.5,44.9 144.0,43.4 145.5,41.8 147.0,40.2 148.5,38.7 150.0,37.1 151.5,35.5 153.0,34.0 154.5,32.4 156.0,30.8 157.5,29.2 159.0,27.7 160.5,26.1 162.0,24.5 163.5,23.0 165.0,21.4 166.5,19.8 168.0,18.3 169.5,16.7 171.0,15.1 172.5,13.6 174.0,12.0 175.5,10.4 177.0,8.9 178.5,7.3 180.0,5.7 181.5,4.2 183.0,2.6 184.5,1.0 186.0,-0.5 187.5,-2.1 189.0,-3.7 190.5,-5.2 192.0,-6.8 193.5,-8.4 195.0,-10.0 196.5,-11.5 198.0,-13.1 199.5,-14.7 201.0,-16.2 202.5,-17.8 204.0,-19.4 205.5,-20.9 207.0,-22.5 208.5,-24.1 210.0,-25.6" fill="none" stroke="#f5a65b" stroke-width="2.6"/><text x="159.6" y="21.1" fill="#f5a65b" font-size="11" font-family="Jost,sans-serif" text-anchor="end">3x + 2</text><circle cx="102.0" cy="112.4" r="4" fill="#f3cf7a"/><text x="108.0" y="106.4" fill="#f3cf7a" font-size="11" font-family="Jost,sans-serif" text-anchor="start">origine</text></svg><div class="cap">La droite affine ne passe pas par l&#x27;origine</div></div>
+<div class="montage cons">
+<div class="cons-tete"><span class="genre">À construire</span> <b>La feuille épinglée</b></div>
+<div class="mt-cadre"><iframe src="../constructions/05-q5.svg" title="Construction animée : La feuille épinglée" loading="lazy" allowfullscreen></iframe></div>
+<div class="mt-cmd"><button type="button" data-nav="retour">◀ Retour</button><button type="button" data-nav="pause">Pause / lecture</button><button type="button" data-nav="avance">Avance ▶</button><button type="button" class="mt-plein">⤢ Agrandir</button></div>
+<p class="cap">C’est le problème que la question 6 contourne avec une astuce de prestidigitateur.</p>
+<details><summary>Le matériel et les étapes en texte</summary><p>feuille transparente, punaise, planche, feutre.</p><ol><li><b>Plante la punaise en O.</b> Dessine le héros sur la feuille, à côté. La punaise tient le point O = (0, 0).</li><li><b>Tourne la feuille.</b> Le héros voyage, O ne bouge pas.</li><li><b>Agrandis à la photocopieuse.</b> Tout s’éloigne de O, sauf O lui-même. Toute matrice garde l’origine en place.</li><li><b>Essaie de glisser la feuille.</b> !La punaise bloque tout. Pour avancer, il faut l’arracher : la translation déplace aussi O. Elle est affine, pas linéaire.</li></ol></details>
+</div>
 </article><article class="step" id="q6">
 <div>
 <div class="qhead"><div class="qnum">6</div><div><div class="qlab">Question 6</div><h2>Comment les moteurs de jeu s&#x27;en sortent-ils ?</h2></div></div>
@@ -89,6 +124,13 @@
 
 </div>
 <div class="art"><svg viewBox="0 0 220 130" role="img" aria-label="tableau"><rect x="5.0" y="5.0" width="50.5" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="30.2" y="23.5" fill="#d6daf0" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">1</text><rect x="57.5" y="5.0" width="50.5" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="82.8" y="23.5" fill="#d6daf0" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">0</text><rect x="110.0" y="5.0" width="50.5" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="135.2" y="23.5" fill="#d6daf0" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">0</text><rect x="162.5" y="5.0" width="50.5" height="28.0" rx="4" fill="rgba(95,212,240,.22)" stroke="#5fd4f0"/><text x="187.8" y="23.5" fill="#fff" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">a</text><rect x="5.0" y="35.0" width="50.5" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="30.2" y="53.5" fill="#d6daf0" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">0</text><rect x="57.5" y="35.0" width="50.5" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="82.8" y="53.5" fill="#d6daf0" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">1</text><rect x="110.0" y="35.0" width="50.5" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="135.2" y="53.5" fill="#d6daf0" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">0</text><rect x="162.5" y="35.0" width="50.5" height="28.0" rx="4" fill="rgba(95,212,240,.22)" stroke="#5fd4f0"/><text x="187.8" y="53.5" fill="#fff" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">b</text><rect x="5.0" y="65.0" width="50.5" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="30.2" y="83.5" fill="#d6daf0" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">0</text><rect x="57.5" y="65.0" width="50.5" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="82.8" y="83.5" fill="#d6daf0" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">0</text><rect x="110.0" y="65.0" width="50.5" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="135.2" y="83.5" fill="#d6daf0" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">1</text><rect x="162.5" y="65.0" width="50.5" height="28.0" rx="4" fill="rgba(95,212,240,.22)" stroke="#5fd4f0"/><text x="187.8" y="83.5" fill="#fff" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">c</text><rect x="5.0" y="95.0" width="50.5" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="30.2" y="113.5" fill="#d6daf0" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">0</text><rect x="57.5" y="95.0" width="50.5" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="82.8" y="113.5" fill="#d6daf0" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">0</text><rect x="110.0" y="95.0" width="50.5" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="135.2" y="113.5" fill="#d6daf0" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">0</text><rect x="162.5" y="95.0" width="50.5" height="28.0" rx="4" fill="#121839" stroke="rgba(140,155,220,.25)"/><text x="187.8" y="113.5" fill="#d6daf0" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">1</text></svg><div class="cap">La matrice de translation 4 × 4</div></div>
+<div class="montage cons">
+<div class="cons-tete"><span class="genre">À construire</span> <b>Le jeu de cartes poussé</b></div>
+<div class="mt-cadre"><iframe src="../constructions/05-q6.svg" title="Construction animée : Le jeu de cartes poussé" loading="lazy" allowfullscreen></iframe></div>
+<div class="mt-cmd"><button type="button" data-nav="retour">◀ Retour</button><button type="button" data-nav="pause">Pause / lecture</button><button type="button" data-nav="avance">Avance ▶</button><button type="button" class="mt-plein">⤢ Agrandir</button></div>
+<p class="cap">En deux dimensions, il faut trois coordonnées ; en trois dimensions, il en faut quatre.</p>
+<details><summary>Le matériel et les étapes en texte</summary><p>jeu de cartes, feutre, petit héros de papier, règle.</p><ol><li><b>Pose le paquet bien droit.</b> La carte du bas est l’étage 0, celle du haut l’étage 1. Trace un trait vertical sur la tranche.</li><li><b>Pousse le haut, tiens le bas.</b> Chaque carte glisse un peu plus que celle du dessous. La carte du bas ne bouge pas : l’origine est sauve.</li><li><b>Regarde seulement la carte du haut.</b> Pour elle, w = 1 : elle a simplement avancé de a. Le héros se tient là, il croit avoir marché.</li><li><b>Range le pas dans la 4e colonne.</b> La diagonale garde le point, la dernière colonne ajoute le déplacement, le 1 en bas garde l’étage.</li></ol></details>
+</div>
 </article><article class="step" id="q7">
 <div>
 <div class="qhead"><div class="qnum">7</div><div><div class="qlab">Question 7</div><h2>Comment enchaîner « tourner » puis « avancer » ?</h2></div></div>
@@ -99,6 +141,13 @@
 
 </div>
 <div class="art"><svg viewBox="0 0 220 120" role="img" aria-label="schéma"><rect x="4.0" y="38" width="56.0" height="44" rx="9" fill="#121839" stroke="#5fd4f0" stroke-width="1.6"/><text x="32.0" y="57.1" fill="#eef1fb" font-size="11.5" font-family="Jost,sans-serif" text-anchor="middle">R :</text><text x="32.0" y="70.9" fill="#eef1fb" font-size="11.5" font-family="Jost,sans-serif" text-anchor="middle">tourner</text><path d="M63.0 60 L75.0 60" stroke="#5fd1b3" stroke-width="2.2"/><path d="M73.0 55 L80.0 60 L73.0 65Z" fill="#5fd1b3"/><rect x="82.0" y="38" width="56.0" height="44" rx="9" fill="#121839" stroke="#5fd4f0" stroke-width="1.6"/><text x="110.0" y="57.1" fill="#eef1fb" font-size="11.5" font-family="Jost,sans-serif" text-anchor="middle">T :</text><text x="110.0" y="70.9" fill="#eef1fb" font-size="11.5" font-family="Jost,sans-serif" text-anchor="middle">avancer</text><path d="M141.0 60 L153.0 60" stroke="#5fd1b3" stroke-width="2.2"/><path d="M151.0 55 L158.0 60 L151.0 65Z" fill="#5fd1b3"/><rect x="160.0" y="38" width="56.0" height="44" rx="9" fill="#121839" stroke="#5fd4f0" stroke-width="1.6"/><text x="188.0" y="57.1" fill="#eef1fb" font-size="11.5" font-family="Jost,sans-serif" text-anchor="middle">M = T ×</text><text x="188.0" y="70.9" fill="#eef1fb" font-size="11.5" font-family="Jost,sans-serif" text-anchor="middle">R</text></svg><div class="cap">Deux gestes, une seule matrice</div></div>
+<div class="montage cons">
+<div class="cons-tete"><span class="genre">À construire</span> <b>Les deux robots de papier</b></div>
+<div class="mt-cadre"><iframe src="../constructions/05-q7.svg" title="Construction animée : Les deux robots de papier" loading="lazy" allowfullscreen></iframe></div>
+<div class="mt-cmd"><button type="button" data-nav="retour">◀ Retour</button><button type="button" data-nav="pause">Pause / lecture</button><button type="button" data-nav="avance">Avance ▶</button><button type="button" class="mt-plein">⤢ Agrandir</button></div>
+<p class="cap">Mettre ses chaussettes puis ses chaussures : là aussi, l’ordre compte.</p>
+<details><summary>Le matériel et les étapes en texte</summary><p>2 × robot de papier, 2 × carte « tourne », 2 × carte « avance », quadrillage.</p><ol><li><b>Place les deux robots en O.</b> « Tourner » veut dire tourner autour de O. « Avancer » veut dire 3 cases vers la droite.</li><li><b>Tourne, puis avance.</b> Il tourne sur place, puis glisse de 3 à droite : il finit en (3, 0), le nez vers la gauche.</li><li><b>Avance, puis tourne.</b> Il glisse d’abord en (3, 0), puis tourne autour de O : il finit en (0, 3).</li><li><b>Multiplie les matrices une fois.</b> Le jeu calcule M = T × R une seule fois, puis l’applique à tous les sommets. Mais dans le bon ordre !</li></ol></details>
+</div>
 </article><article class="step" id="q8">
 <div>
 <div class="qhead"><div class="qnum">8</div><div><div class="qlab">Question 8</div><h2>Comment passer du monde du jeu à l&#x27;image sur l&#x27;écran ?</h2></div></div>
@@ -109,146 +158,15 @@
 
 </div>
 <div class="art"><svg viewBox="0 0 220 236" role="img" aria-label="schéma"><rect x="30" y="5" width="160" height="34" rx="9" fill="#121839" stroke="#5fd4f0" stroke-width="1.6"/><text x="110.0" y="26.4" fill="#eef1fb" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">Objet (son repère)</text><line x1="110" y1="42" x2="110" y2="60" stroke="#5fd1b3" stroke-width="2.2"/><path d="M104 58 L110 66 L116 58Z" fill="#5fd1b3"/><text x="120" y="58.0" fill="#5fd1b3" font-size="11.5" font-family="Jost,sans-serif">modèle</text><rect x="30" y="69" width="160" height="34" rx="9" fill="#121839" stroke="#5fd4f0" stroke-width="1.6"/><text x="110.0" y="90.4" fill="#eef1fb" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">Monde du jeu</text><line x1="110" y1="106" x2="110" y2="124" stroke="#5fd1b3" stroke-width="2.2"/><path d="M104 122 L110 130 L116 122Z" fill="#5fd1b3"/><text x="120" y="122.0" fill="#5fd1b3" font-size="11.5" font-family="Jost,sans-serif">vue</text><rect x="30" y="133" width="160" height="34" rx="9" fill="#121839" stroke="#5fd4f0" stroke-width="1.6"/><text x="110.0" y="154.4" fill="#eef1fb" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">Vue de la caméra</text><line x1="110" y1="170" x2="110" y2="188" stroke="#f5a65b" stroke-width="2.2"/><path d="M104 186 L110 194 L116 186Z" fill="#f5a65b"/><text x="120" y="186.0" fill="#f5a65b" font-size="11.5" font-family="Jost,sans-serif">projection</text><rect x="30" y="197" width="160" height="34" rx="9" fill="#121839" stroke="#5fd4f0" stroke-width="1.6"/><text x="110.0" y="218.4" fill="#eef1fb" font-size="12.5" font-family="Jost,sans-serif" text-anchor="middle">Écran 2D</text></svg><div class="cap">La projection, elle, aplatit</div></div>
-</article>
-<section class="step montage" id="montage">
-<div class="qhead"><div class="qnum">9</div><div><div class="qlab">Montage</div><h2>Construis-le avec une carte ESP32</h2></div></div>
-<p class="answer"><span class="genre">Montage réel</span> Ce projet se construit pour de vrai, en miniature : un <b>moteur 3D de poche</b>. Un potentiomètre fait tourner le héros, l’autre le fait avancer. Le bouton échange l’ordre des deux matrices, pour voir que T × R et R × T ne donnent pas la même chose.</p>
+<div class="montage cons">
+<div class="cons-tete"><span class="genre">À construire</span> <b>La vitre du peintre</b></div>
+<div class="mt-cadre"><iframe src="../constructions/05-q8.svg" title="Construction animée : La vitre du peintre" loading="lazy" allowfullscreen></iframe></div>
 <div class="mt-cmd"><button type="button" data-nav="retour">◀ Retour</button><button type="button" data-nav="pause">Pause / lecture</button><button type="button" data-nav="avance">Avance ▶</button><button type="button" class="mt-plein">⤢ Agrandir</button></div>
-<div class="mt-cadre"><iframe src="../montages/05-jeu-video-3d.svg" title="Montage animé, étape par étape" loading="lazy" allowfullscreen></iframe></div>
-<p class="cap">Clique sur une étape, ou fais glisser la barre orange. Au clavier, après un clic dans le montage : flèches et espace.</p>
-<details><summary>Les composants</summary><ul class="mt-comp"><li><img src="../assets/composants/esp.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Carte ESP32 à 38 broches (NodeMCU-32S ou DevKitC)</span></li><li><img src="../assets/composants/plaque.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Plaque de montage 400 points</span></li><li><img src="../assets/composants/mm.jpg" alt="" width="110" height="110" loading="lazy"><span><b>10 ×</b> Câbles de connexion mâle-mâle</span></li><li><img src="../assets/composants/mf.jpg" alt="" width="110" height="110" loading="lazy"><span><b>4 ×</b> Câbles de connexion mâle-femelle</span></li><li><img src="../assets/composants/usb.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Câble USB vers micro-USB (données)</span></li><li><img src="../assets/composants/oled.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Écran OLED 0,96&quot; I2C, 128 × 64 (SSD1306)</span></li><li><img src="../assets/composants/btn.jpg" alt="" width="110" height="110" loading="lazy"><span><b>1 ×</b> Bouton-poussoir à 4 broches</span></li><li><img src="../assets/composants/pot.svg" alt="" width="110" height="110" loading="lazy"><span><b>2 ×</b> Potentiomètre ajustable 10 kΩ, 3 broches en ligne</span></li></ul>
-<p class="mt-credits">Images : Espressif, Adafruit (CC BY-SA) et Raspberry Pi Foundation (CC BY-SA 4.0), recadrées et parfois recolorées ; dessins maison pour le potentiomètre et le condensateur.</p></details>
-<details><summary>Les branchements</summary><p>Les lettres et les numéros sont ceux imprimés sur la plaque. La broche 3V3 de la carte est dans la colonne 12.</p><table><thead><tr><th>De</th><th>Vers</th><th>Avec</th></tr></thead><tbody><tr><td>a12 (3V3)</td><td>ligne +</td><td>rouge</td></tr><tr><td>a25 (GND)</td><td>ligne −</td><td>noir</td></tr><tr><td>a1</td><td>ligne +</td><td>rouge</td></tr><tr><td>a2</td><td>a16 (broche 34)</td><td>jaune</td></tr><tr><td>a3</td><td>ligne −</td><td>noir</td></tr><tr><td>a5</td><td>ligne +</td><td>rouge</td></tr><tr><td>a6</td><td>a17 (broche 35)</td><td>vert</td></tr><tr><td>a7</td><td>ligne −</td><td>noir</td></tr><tr><td>a9</td><td>a18 (broche 32)</td><td>bleu</td></tr><tr><td>a11</td><td>ligne −</td><td>noir</td></tr><tr><td>ligne −</td><td>GND</td><td>noir, mâle-femelle</td></tr><tr><td>ligne +</td><td>VCC</td><td>rouge, mâle-femelle</td></tr><tr><td>a23 (broche 14)</td><td>SCL</td><td>orange, mâle-femelle</td></tr><tr><td>a22 (broche 27)</td><td>SDA</td><td>violet, mâle-femelle</td></tr></tbody></table></details>
-<details><summary>Le programme de la carte</summary><p>À installer dans Arduino IDE : cartes « esp32 » 4.0.0 ou plus, Adafruit SSD1306, Adafruit GFX. Ce programme a été compilé, mais pas encore essayé sur une vraie carte.</p>
-<div class="mt-cmd2"><button type="button" class="mt-copier">Copier le programme</button><a href="../montages/programmes/05-jeu-video-3d.ino" download>Télécharger le fichier .ino</a></div><pre class="mt-code" tabindex="0">/*
-  Faire bouger un héros en 3D (MorphoSite, projet 5)
-  Un petit moteur 3D : écran = Projection x Vue x (T x R) x point.
+<p class="cap">La gravure de Dürer date de 1525. Les cartes graphiques font ce calcul des milliards de fois par seconde.</p>
+<details><summary>Le matériel et les étapes en texte</summary><p>cadre et film transparent, feutre effaçable, cube de carton, fil, bouchon percé (l’œil).</p><ol><li><b>Pose le cube où tu veux.</b> Le cube a ses propres mesures. La première matrice le place dans la pièce.</li><li><b>Place l’œil.</b> Un bouchon percé fixe le point de vue. Bouger la caméra ou bouger le monde, c’est pareil.</li><li><b>Tends un fil par coin.</b> Du coin du cube jusqu’à l’œil. Marque l’endroit où le fil traverse la vitre.</li><li><b>Relie les points sur la vitre.</b> Un petit cube apparaît, plat et pourtant en relief. Plus l’objet est loin, plus il est petit.</li></ol></details>
+</div>
+</article>
 
-  Branchements :
-    3V3 -&gt; ligne +    GND -&gt; ligne -
-    Tourner -&gt; broche 34
-    Avancer -&gt; broche 35
-    Ordre -&gt; broche 32 (autre patte sur ligne -)
-    écran OLED : GND -&gt; ligne -, VCC -&gt; ligne +, SCL -&gt; 14, SDA -&gt; 27
-
-  À installer dans Arduino IDE : cartes « esp32 » 4.0.0 ou plus, Adafruit SSD1306, Adafruit GFX.
-*/
-
-#include &lt;Wire.h&gt;
-#include &lt;Adafruit_GFX.h&gt;
-#include &lt;Adafruit_SSD1306.h&gt;
-
-const int ANGLE = 34;
-const int PAS = 35;
-const int ORDRE = 32;
-
-Adafruit_SSD1306 ecran(128, 64, &amp;Wire, -1);
-
-// Écrit une ligne de texte (21 caractères au plus) à la hauteur y.
-void ecrire(int y, const char *modele, ...) {
-  char texte[40];
-  va_list valeurs;
-  va_start(valeurs, modele);
-  vsnprintf(texte, sizeof(texte), modele, valeurs);
-  va_end(valeurs);
-  ecran.setCursor(0, y);
-  ecran.print(texte);
-}
-
-// Vrai une seule fois, quand le bouton est pressé puis relâché.
-bool appui(int broche) {
-  if (digitalRead(broche) == HIGH) return false;
-  delay(20);
-  while (digitalRead(broche) == LOW) delay(5);
-  return true;
-}
-
-void preparer() {
-  Serial.begin(115200);
-  Wire.begin(27, 14);                       // SDA, SCL
-  ecran.begin(SSD1306_SWITCHCAPVCC, 0x3C);
-  ecran.setTextColor(SSD1306_WHITE);
-  ecran.setTextWrap(false);
-  pinMode(ORDRE, INPUT_PULLUP);
-}
-
-struct Matrice { float m[4][4]; };
-
-// Les sommets du héros : (x, y, z), en mètres. Corps, tête, bras, épée.
-const float SOMMETS[][3] = {
-  {-.4, 0, -.2}, {.4, 0, -.2}, {.4, 0, .2}, {-.4, 0, .2},              // pieds
-  {-.4, 1.2, -.2}, {.4, 1.2, -.2}, {.4, 1.2, .2}, {-.4, 1.2, .2},      // épaules
-  {0, 1.2, 0}, {-.2, 1.7, 0}, {.2, 1.7, 0}, {0, 1.45, .25},            // tête et nez
-  {.8, .8, .3}, {.8, 1.9, .7},                                         // main et pointe de l&#x27;épée
-};
-const int ARETES[][2] = {
-  {0,1},{1,2},{2,3},{3,0},{4,5},{5,6},{6,7},{7,4},{0,4},{1,5},{2,6},{3,7},
-  {8,9},{9,10},{10,8},{9,11},{10,11},{5,12},{12,13},
-};
-const int NB_SOMMETS = sizeof(SOMMETS) / sizeof(SOMMETS[0]);
-const int NB_ARETES = sizeof(ARETES) / sizeof(ARETES[0]);
-bool tournerDabord = true;
-
-Matrice identite() {
-  Matrice r = {};
-  for (int i = 0; i &lt; 4; i++) r.m[i][i] = 1;
-  return r;
-}
-Matrice produit(const Matrice &amp;a, const Matrice &amp;b) {
-  Matrice r = {};
-  for (int i = 0; i &lt; 4; i++)
-    for (int j = 0; j &lt; 4; j++)
-      for (int k = 0; k &lt; 4; k++) r.m[i][j] += a.m[i][k] * b.m[k][j];
-  return r;
-}
-Matrice rotationY(float t) {
-  Matrice r = identite();
-  r.m[0][0] = cos(t);  r.m[0][2] = sin(t);
-  r.m[2][0] = -sin(t); r.m[2][2] = cos(t);
-  return r;
-}
-Matrice translation(float a, float b, float c) {   // le déplacement est dans la dernière colonne
-  Matrice r = identite();
-  r.m[0][3] = a; r.m[1][3] = b; r.m[2][3] = c;
-  return r;
-}
-
-void setup() {
-  preparer();
-}
-
-void loop() {
-  if (appui(ORDRE)) tournerDabord = !tournerDabord;
-  float angle = TWO_PI * analogRead(ANGLE) / 4095.0;
-  float pas = 3.0 * analogRead(PAS) / 4095.0 - 1.5;          // de -1,5 m à +1,5 m
-
-  Matrice R = rotationY(angle), T = translation(pas, 0, 0);
-  Matrice modele = tournerDabord ? produit(T, R) : produit(R, T);
-  Matrice M = produit(translation(0, -.9, 4), modele);       // la vue : caméra à 4 m
-
-  int px[NB_SOMMETS], py[NB_SOMMETS];
-  for (int s = 0; s &lt; NB_SOMMETS; s++) {
-    float p[4] = {SOMMETS[s][0], SOMMETS[s][1], SOMMETS[s][2], 1}, q[3] = {};
-    for (int i = 0; i &lt; 3; i++)
-      for (int k = 0; k &lt; 4; k++) q[i] += M.m[i][k] * p[k];
-    px[s] = 64 + 95 * q[0] / q[2];                           // la projection : on divise par z
-    py[s] = 36 - 95 * q[1] / q[2];
-  }
-  ecran.clearDisplay();
-  for (int a = 0; a &lt; NB_ARETES; a++) {
-    int i = ARETES[a][0], j = ARETES[a][1];
-    ecran.drawLine(px[i], py[i], px[j], py[j], SSD1306_WHITE);
-  }
-  ecrire(0, tournerDabord ? &quot;T x R&quot; : &quot;R x T&quot;);
-  ecran.setCursor(86, 0);
-  ecran.printf(&quot;%3.0f deg&quot;, degrees(angle));
-  ecran.setCursor(98, 56);
-  ecran.printf(&quot;%+.1fm&quot;, pas);
-  ecran.display();
-}
-</pre></details>
-<details><summary>Formules, notions et théorèmes à chaque étape</summary><h3>Rassemble les pièces</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">nombre de pièces = Σ quantités = 21 (fils compris)</td><td data-niveau="Notion">Somme, dénombrement</td><td data-niveau="Niveau">Collège</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">U en volts, I en ampères, R en ohms</td><td data-niveau="Notion">Grandeurs et unités</td><td data-niveau="Niveau">Collège</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">Cu (fils), Si (puces)</td><td data-niveau="Notion">Symboles des éléments, conducteur et semi-conducteur</td><td data-niveau="Niveau">Collège, lycée</td></tr></tbody></table></div><h3>Étape 1 : Enfonce la carte ESP32</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">xₙ = x₁ + (n − 1) × 2,54 mm</td><td data-niveau="Notion">Suite arithmétique</td><td data-niveau="Niveau">Première</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">« être relié à » : réflexive, symétrique, transitive</td><td data-niveau="Notion">Relation d’équivalence : 5 trous reliés = une classe</td><td data-niveau="Niveau">Licence</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">deux trous reliés : U = 0 V entre eux</td><td data-niveau="Notion">Équipotentielle</td><td data-niveau="Niveau">Lycée</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">Cu : cations dans un nuage d’électrons libres</td><td data-niveau="Notion">Liaison métallique</td><td data-niveau="Niveau">Lycée</td></tr></tbody></table></div><h3>Étape 2 : Alimente les deux lignes</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">U(AC) = U(AB) + U(BC)</td><td data-niveau="Notion">Même règle que la relation de Chasles</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">V(ligne +) = 3,3 V ; V(ligne −) = 0 V</td><td data-niveau="Notion">Potentiels, choix d’une référence</td><td data-niveau="Niveau">Lycée</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">Σ I entrants = Σ I sortants</td><td data-niveau="Notion">Loi des nœuds</td><td data-niveau="Niveau">Quatrième</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">les électrons ne se créent ni ne se perdent</td><td data-niveau="Notion">Conservation de la charge</td><td data-niveau="Niveau">Lycée</td></tr></tbody></table></div><h3>Étape 3 : Pose les 2 potentiomètres</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">U = 3,3 × x, avec 0 ≤ x ≤ 1</td><td data-niveau="Notion">Fonction linéaire, proportionnalité</td><td data-niveau="Niveau">Troisième</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">N = arrondi(4 095 × U ÷ 3,3)</td><td data-niveau="Notion">Arrondi : 2¹² = 4 096 valeurs possibles</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">U = 3,3 × R₂ ÷ (R₁ + R₂)</td><td data-niveau="Notion">Pont diviseur de tension</td><td data-niveau="Niveau">Seconde</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">cermet : céramique et métal</td><td data-niveau="Notion">Matériau composite conducteur</td><td data-niveau="Niveau">Supérieur</td></tr></tbody></table></div><h3>Étape 4 : Pose le bouton</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">appui ⟼ 0 ; relâché ⟼ 1</td><td data-niveau="Notion">Fonction à deux valeurs, variable booléenne</td><td data-niveau="Niveau">Collège, seconde</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">I = 3,3 ÷ 45 000 ≈ 73 µA</td><td data-niveau="Notion">Loi d’Ohm dans la résistance de tirage interne de la carte (45 kΩ environ)</td><td data-niveau="Niveau">Quatrième</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">électrons libres du métal</td><td data-niveau="Notion">Conducteur : le contact ferme le circuit</td><td data-niveau="Niveau">Collège</td></tr></tbody></table></div><h3>Étape 5 : Relie l’écran</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">128 × 64 = 2⁷ × 2⁶ = 2¹³ = 8 192 pixels</td><td data-niveau="Notion">Puissances de 2, produit</td><td data-niveau="Niveau">Quatrième</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">pixel = (x, y), avec 0 ≤ x ≤ 127 et 0 ≤ y ≤ 63</td><td data-niveau="Notion">Repérage dans le plan (axe y vers le bas)</td><td data-niveau="Niveau">Collège</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">un bit de donnée à chaque battement d’horloge</td><td data-niveau="Notion">Signal numérique, transmission série I2C</td><td data-niveau="Niveau">Lycée</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">couche organique : carbone, hydrogène, azote</td><td data-niveau="Notion">Molécules qui émettent de la lumière sous tension</td><td data-niveau="Niveau">Supérieur</td></tr></tbody></table></div><h3>Étape 6 : Branche le câble USB</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">3,3 ÷ 5 = 0,66 = 66 %</td><td data-niveau="Notion">Proportion, pourcentage</td><td data-niveau="Niveau">Cinquième</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">P perdue = (5 − 3,3) × I ; 0,17 W pour 100 mA</td><td data-niveau="Notion">Régulateur de la carte, effet Joule</td><td data-niveau="Niveau">Troisième, première</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">E = P × t</td><td data-niveau="Notion">Énergie électrique</td><td data-niveau="Niveau">Troisième</td></tr><tr><td data-niveau="Domaine">Chimie</td><td data-niveau="Formule">cuivre des fils, plastique de la gaine</td><td data-niveau="Notion">Conducteur et isolant</td><td data-niveau="Niveau">Collège</td></tr></tbody></table></div><h3>Étape 7 : Envoie le programme</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">(x, y, z, 1) ⟼ (x + a, y + b, z + c, 1)</td><td data-niveau="Notion">Coordonnées homogènes : la translation devient linéaire</td><td data-niveau="Niveau">Supérieur</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">R : (x, z) ⟼ (x cos θ + z sin θ, −x sin θ + z cos θ)</td><td data-niveau="Notion">Rotation, matrice, trigonométrie</td><td data-niveau="Niveau">Terminale (maths expertes)</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">M = T × R ≠ R × T</td><td data-niveau="Notion">Produit de matrices, non commutatif</td><td data-niveau="Niveau">Terminale (maths expertes)</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">X = 95 × x ÷ z</td><td data-niveau="Notion">Projection : théorème de Thalès</td><td data-niveau="Niveau">Quatrième</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">les rayons vont en ligne droite jusqu’à l’œil</td><td data-niveau="Notion">Propagation rectiligne, principe de la chambre noire</td><td data-niveau="Niveau">Cinquième, seconde</td></tr></tbody></table></div><h3>Étape 8 : Fais l’essai</h3><div class="prog-table"><table><thead><tr><th>Domaine</th><th>Formule</th><th>Notion ou théorème</th><th>Niveau</th></tr></thead><tbody><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">d(f(A), f(B)) = d(A, B)</td><td data-niveau="Notion">Isométrie : rotation et translation conservent les longueurs</td><td data-niveau="Niveau">Cinquième, première</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">cos² θ + sin² θ = 1</td><td data-niveau="Notion">Pythagore dans le cercle trigonométrique</td><td data-niveau="Niveau">Première</td></tr><tr><td data-niveau="Domaine">Maths</td><td data-niveau="Formule">360° = 2π rad</td><td data-niveau="Notion">Radian, proportionnalité</td><td data-niveau="Niveau">Première</td></tr><tr><td data-niveau="Domaine">Physique</td><td data-niveau="Formule">v = d ÷ Δt entre deux images</td><td data-niveau="Notion">Vitesse moyenne</td><td data-niveau="Niveau">Cinquième, seconde</td></tr></tbody></table></div></details>
-</section>
 <section class="recap" id="bilan"><div class="qlab">Bilan</div><h2>Un moteur de jeu, c&#x27;est un multiplicateur de matrices</h2>
 <div class="chain"><span>sommets (x, y, z, 1)</span><em>→</em><span>matrice modèle</span><em>→</em><span>matrice vue</span><em>→</em><span>matrice projection</span><em>→</em><span>pixels</span></div>
 <table><thead><tr><th>Transformation</th><th>Ce qui est conservé</th><th>Ce qui change</th></tr></thead><tbody><tr><td>Translation</td><td>les distances, la forme</td><td>la position</td></tr><tr><td>Rotation</td><td>les distances, la forme</td><td>l&#x27;orientation</td></tr><tr><td>Mise à l&#x27;échelle</td><td>les proportions</td><td>la taille</td></tr><tr><td>Projection</td><td>l&#x27;alignement des points</td><td>une dimension disparaît</td></tr></tbody></table>
@@ -314,7 +232,7 @@ function majScore(){const v=Object.values(etat.devine),ok=v.filter(Boolean).leng
 score.innerHTML=v.length?'<b>'+ok+' / '+v.length+'</b> trouvées en devinant'+(v.length===qs.length&&ok===qs.length?' · sans faute 🏆':''):'';}
 qs.forEach(a=>{
   const id=a.id,box=document.createElement('div');box.className='devine';
-  box.innerHTML='<p>🤔 <b>Devine d’abord</b> : réfléchis à ta réponse, puis découvre la nôtre.</p><button type="button" class="dv-voir">Voir la réponse</button>';
+  box.innerHTML='<p>🤔 <b>Devine d’abord</b> : réfléchis à ta réponse, puis découvre la nôtre.</p><button type="button" class="dv-voir">Voir la réponse'+(a.querySelector('.cons')?' et la construction':'')+'</button>';
   const juge=document.createElement('div');juge.className='devine-juge';
   juge.innerHTML='<span>Ta réponse ressemblait-elle à la nôtre ?</span><button type="button" data-v="1">✓ Oui, j’avais trouvé</button><button type="button" data-v="0">✗ Non, pas trouvé</button>';
   const q=a.querySelector('.qhead');q.after(box);

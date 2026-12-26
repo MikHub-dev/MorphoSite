@@ -17,7 +17,9 @@ DEFIS = {d['n']: d for d in json.loads((OUT / 'defis.json').read_text(encoding='
 PROGRAMME = {int(k): v for k, v in json.loads((SRC / 'programme.json').read_text(encoding='utf-8')).items()}
 # Montages électroniques (composants, branchements, formules), écrits par _source/montages/export.py
 _MT = json.loads((SRC / 'montages.json').read_text(encoding='utf-8'))
-PIECES, MONTAGES = _MT['pieces'], {int(k): v for k, v in _MT['montages'].items()}
+# Une petite construction par question (les 32 projets), écrites par _source/montages/constructions/exporter.py
+CONSTRUCTIONS = {int(k): v for k, v in json.loads((SRC / 'constructions.json').read_text(encoding='utf-8')).items()}
+PIECES, MONTAGES = _MT['pieces'], {int(k): v for k, v in _MT['montages'].items() if int(k) not in CONSTRUCTIONS}
 GENRES = {"réel": "Montage réel", "réduit": "Version réduite", "maquette": "Maquette équivalente", "simulateur": "Simulateur"}
 
 COL = {"cyan": "#5fd4f0", "violet": "#a78bfa", "violet2": "#c4b5fd", "teal": "#5fd1b3", "orange": "#f5a65b",
@@ -370,7 +372,7 @@ function majScore(){const v=Object.values(etat.devine),ok=v.filter(Boolean).leng
 score.innerHTML=v.length?'<b>'+ok+' / '+v.length+'</b> trouvées en devinant'+(v.length===qs.length&&ok===qs.length?' · sans faute 🏆':''):'';}
 qs.forEach(a=>{
   const id=a.id,box=document.createElement('div');box.className='devine';
-  box.innerHTML='<p>🤔 <b>Devine d’abord</b> : réfléchis à ta réponse, puis découvre la nôtre.</p><button type="button" class="dv-voir">Voir la réponse</button>';
+  box.innerHTML='<p>🤔 <b>Devine d’abord</b> : réfléchis à ta réponse, puis découvre la nôtre.</p><button type="button" class="dv-voir">Voir la réponse'+(a.querySelector('.cons')?' et la construction':'')+'</button>';
   const juge=document.createElement('div');juge.className='devine-juge';
   juge.innerHTML='<span>Ta réponse ressemblait-elle à la nôtre ?</span><button type="button" data-v="1">✓ Oui, j’avais trouvé</button><button type="button" data-v="0">✗ Non, pas trouvé</button>';
   const q=a.querySelector('.qhead');q.after(box);
@@ -490,6 +492,28 @@ def render_programme(ch):
 </section>'''
 
 
+def render_construction(ch, i):
+    """La petite construction animée de la question i (SVG autonome dans un cadre)."""
+    if ch not in CONSTRUCTIONS:
+        return ""
+    k = CONSTRUCTIONS[ch][i]
+    prog = ""
+    if k.get("prog"):
+        code = (OUT / "constructions" / k["prog"]).read_text(encoding="utf-8")
+        prog = f'''<details><summary>Le programme de la carte</summary><div class="mt-cmd2"><button type="button" class="mt-copier">Copier le programme</button><a href="../constructions/{k["prog"]}" download>Télécharger le fichier .ino</a></div><pre class="mt-code" tabindex="0">{esc(code)}</pre></details>'''
+    if (ch, i) == (1, 1):  # seul projet monté pour de vrai : on garde l'assemblage complet à portée de main
+        prog += '<p class="cap">Pour aller plus loin : <a href="../montages/01-thermometre-connecte.svg">le vrai thermomètre, monté pas à pas sur une carte ESP32</a> et <a href="../montages/programmes/01-thermometre-connecte.ino" download>son programme</a>.</p>'
+    etapes = "".join(f"<li><b>{esc(t)}.</b> {esc(x)}</li>" for t, x in k["etapes"])
+    return f'''
+<div class="montage cons">
+<div class="cons-tete"><span class="genre">À construire</span> <b>{esc(k["titre"])}</b></div>
+<div class="mt-cadre"><iframe src="../constructions/{k["svg"]}" title="Construction animée : {esc(k["titre"])}" loading="lazy" allowfullscreen></iframe></div>
+<div class="mt-cmd"><button type="button" data-nav="retour">◀ Retour</button><button type="button" data-nav="pause">Pause / lecture</button><button type="button" data-nav="avance">Avance ▶</button><button type="button" class="mt-plein">⤢ Agrandir</button></div>
+<p class="cap">{esc(k["note"])}</p>
+<details><summary>Le matériel et les étapes en texte</summary><p>{esc(", ".join(k["pieces"]))}.</p><ol>{etapes}</ol></details>
+{prog}</div>'''
+
+
 def render_montage(ch, num):
     """Étape « Construis-le » : montage animé (SVG autonome dans un cadre), composants, branchements, programme, formules."""
     m = MONTAGES.get(ch)
@@ -571,7 +595,7 @@ def render_project(p, prev, nxt, all_projects):
 {book_chip(s.get("book", ch), ch)}
 {more}
 </div>
-{f'<div class="art">{art}<div class="cap">{esc(s.get("cap", ""))}</div></div>' if art else ''}
+{f'<div class="art">{art}<div class="cap">{esc(s.get("cap", ""))}</div></div>' if art else ''}{render_construction(ch, i)}
 </article>''')
     bl = p["bilan"]
     chain = "".join((f"<span>{esc(x)}</span>" if k % 2 == 0 else "") for k, x in enumerate(sum([[n, "→"] for n in bl["chain"]], [])[:-1]))
