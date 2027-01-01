@@ -562,6 +562,19 @@ def render_defi(ch):
 </section>'''
 
 
+def render_video(ch):
+    """La vidéo narrée du chapitre (videos/chapitre-NN.mp4 et son image .jpg), juste avant le parcours."""
+    nom = f"chapitre-{ch:02d}"
+    if not (OUT / "videos" / f"{nom}.mp4").exists():
+        return ""
+    titre = esc(DEFIS[ch]['chapitre'])
+    return f'''<div class="wrap"><section class="video-chap" id="video">
+<div class="qlab">La vidéo du chapitre {ch}</div><h2>{titre}</h2>
+<video controls preload="none" playsinline poster="../videos/{nom}.jpg" src="../videos/{nom}.mp4" title="Vidéo du chapitre {ch} : {titre}"></video>
+<p class="cap">Environ 5 minutes, en français, sous-titrée. Voix de synthèse Piper : siwis (CC BY 4.0), upmc (CC BY-SA 4.0), tom (AGPL v3).</p>
+</section></div>'''
+
+
 def render_project(p, prev, nxt, all_projects):
     ch = p["ch"]
     part = part_of(ch)
@@ -634,6 +647,7 @@ def render_project(p, prev, nxt, all_projects):
 <div class="facts"><div><b>{len(steps)}</b>questions</div><div><b>{len(chapters_used)}</b>chapitre{"s" if len(chapters_used) > 1 else ""} du livre</div><div><b>≈ {max(10, len(steps) * 3)} min</b>de lecture</div></div>
 </div><div class="hero-art">{hero_art}</div></div>
 </div></section>
+{render_video(ch)}
 <div class="wrap"><div class="layout">
 <aside class="rail"><h4>Le parcours</h4><ol id="rail">{rail}</ol>
 <div class="prog"><span id="progtxt"></span><div class="bar"><i id="progbar"></i></div></div></aside>

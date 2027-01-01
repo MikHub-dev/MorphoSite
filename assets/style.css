@@ -321,3 +321,11 @@ td:first-child{color:var(--acc)}
 .step>div{min-width:0}.step.cache>.cons{display:none}
 @media (max-width:980px){.cons .mt-cadre iframe{min-width:0}}
 @media (max-width:640px){.recap th,.recap td{padding:9px 6px;overflow-wrap:anywhere}.recap th{letter-spacing:0}.cons .mt-cadre iframe{aspect-ratio:680/1310}}
+
+/* vidéo du chapitre, entre l'en-tête et le parcours */
+.video-chap{max-width:920px;margin:34px auto 0;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 26px}
+.video-chap .qlab{color:var(--acc)}
+.video-chap h2{margin:2px 0 14px;font-size:24px;line-height:1.25}
+.video-chap video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#050a1c;border-radius:12px}
+.video-chap .cap{margin:10px 0 0;font-size:13.5px;color:var(--faint);text-align:left}
+@media (max-width:640px){.video-chap{padding:16px 14px;margin-top:22px}.video-chap h2{font-size:20px}}
