@@ -568,10 +568,12 @@ def render_video(ch):
     if not (OUT / "videos" / f"{nom}.mp4").exists():
         return ""
     titre = esc(DEFIS[ch]['chapitre'])
+    # chapitres 3 et 4 : voix créées avec l'offre gratuite d'ElevenLabs, « elevenlabs.io » doit figurer dans le titre
+    mention = " (voix elevenlabs.io)" if ch in (3, 4) else ""
     return f'''<div class="wrap"><section class="video-chap" id="video">
-<div class="qlab">La vidéo du chapitre {ch}</div><h2>{titre}</h2>
-<video controls preload="none" playsinline poster="../videos/{nom}.jpg" src="../videos/{nom}.mp4" title="Vidéo du chapitre {ch} : {titre}"></video>
-<p class="cap">Environ 5 minutes, en français, sous-titrée. Voix de synthèse Piper : siwis (CC BY 4.0) et upmc (CC BY-SA 4.0).</p>
+<div class="qlab">La vidéo du chapitre {ch}{mention}</div><h2>{titre}</h2>
+<video controls preload="none" playsinline poster="../videos/{nom}.jpg" src="../videos/{nom}.mp4" title="Vidéo du chapitre {ch} : {titre}{mention}"></video>
+<p class="cap">Environ 5 minutes, en français, sous-titrée. Voix de synthèse ElevenLabs (elevenlabs.io).</p>
 </section></div>'''
 
 
