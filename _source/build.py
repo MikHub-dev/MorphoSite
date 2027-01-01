@@ -571,7 +571,7 @@ def render_video(ch):
     return f'''<div class="wrap"><section class="video-chap" id="video">
 <div class="qlab">La vidéo du chapitre {ch}</div><h2>{titre}</h2>
 <video controls preload="none" playsinline poster="../videos/{nom}.jpg" src="../videos/{nom}.mp4" title="Vidéo du chapitre {ch} : {titre}"></video>
-<p class="cap">Environ 5 minutes, en français, sous-titrée. Voix de synthèse Piper : siwis (CC BY 4.0), upmc (CC BY-SA 4.0), tom (AGPL v3).</p>
+<p class="cap">Environ 5 minutes, en français, sous-titrée. Voix de synthèse Piper : siwis (CC BY 4.0) et upmc (CC BY-SA 4.0).</p>
 </section></div>'''
 
 
